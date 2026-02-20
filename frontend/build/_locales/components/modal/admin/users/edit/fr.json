@@ -1,0 +1,1 @@
+{"header":{"title":"Modifier l'utilisateur"},"body":{"form":[{"label":"Durée du plan (mois)","placeholder":""},{"label":"Montant payé ($)","placeholder":""},{"label":"Remise","placeholder":""},{"label":"Réinitialiser la limite de périphériques","placeholder":""}]},"footer":{"cancelButton":"Annuler","actionButton":"Terminé"}}

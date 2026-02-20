@@ -1,0 +1,23 @@
+{
+    "header": {
+      "title": "Conferma la tua password"
+    },
+    "body": {
+      "form": [
+        {
+          "label": "Password",
+          "placeholder": "Inserisci la tua password",
+          "wrongPassword": "Password errata"
+        }
+      ],
+      "tooltip": {
+        "showPassword": "Mostra password",
+        "hidePassword": "Nascondi password"
+      }
+    },
+    "footer": {
+      "cancelButton": "Annulla",
+      "actionButton": "Elimina"
+    }
+  }
+  

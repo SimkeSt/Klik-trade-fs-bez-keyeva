@@ -1,0 +1,11 @@
+{
+    "header": {
+        "title": "Bilinmeyen Hata"
+    },
+    "body": {
+        "text": "Bir şeyler yanlış gitti. Lütfen tekrar deneyin."
+    },
+    "footer": {
+        "actionButton": "Tamam"
+    }
+}

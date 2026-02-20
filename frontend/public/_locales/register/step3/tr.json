@@ -1,0 +1,33 @@
+{
+    "subheadline": {
+        "beforeUsernameInsert": "Hemen hemen tamam, "
+    },
+    "form": {
+        "password": {
+            "label": "Şifre",
+            "placeholder": "Şifrenizi girin"
+        },
+        "confirmPassword": {
+            "label": "Şifreyi onayla",
+            "placeholder": "Şifrenizi tekrar girin"
+        },
+        "signupButton": "Kaydol",
+        "tooltip": {
+            "showPassword": "Şifreyi göster",
+            "hidePassword": "Şifreyi gizle"
+        },
+        "errors": {
+            "passwordEmpty": "Lütfen şifreyi doldurun",
+            "passwordNoCharacter": "Şifre en az 8 karakter içermelidir",
+            "passwordNoNumber": "Şifre en az bir rakam içermelidir",
+            "passwordNoSpecialCharacter": "Şifre en az bir özel karakter içermelidir",
+            "confirmPasswordEmpty": "Lütfen şifrenizi tekrar girin",
+            "passwordsNoMatch": "Şifreler uyuşmuyor",
+            "network": "Ağ hatası"
+        }
+    },
+    "termsOfUse": {
+        "text": "Katılıyorum",
+        "link": "Klik-Trade Kullanım Koşulları'na"
+    }
+}

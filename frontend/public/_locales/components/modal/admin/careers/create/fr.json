@@ -1,0 +1,33 @@
+{
+  "header": {
+    "title": "Créer un poste"
+  },
+  "body": {
+    "form": [
+      {
+        "label": "Titre",
+        "placeholder": ""
+      },
+      {
+        "label": "Description",
+        "placeholder": ""
+      },
+      {
+        "label": "Emplacement",
+        "placeholder": ""
+      },
+      {
+        "label": "Date limite",
+        "placeholder": ""
+      },
+      {
+        "label": "Corps",
+        "placeholder": ""
+      }
+    ]
+  },
+  "footer": {
+    "cancelButton": "Annuler",
+    "actionButton": "Créer"
+  }
+}

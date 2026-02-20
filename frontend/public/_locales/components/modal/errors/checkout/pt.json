@@ -1,0 +1,11 @@
+{
+  "header": {
+    "title": "Falha no Checkout"
+  },
+  "body": {
+    "text": "Ocorreu um erro durante o checkout. Por favor, tente novamente."
+  },
+  "footer": {
+    "actionButton": "OK"
+  }
+}

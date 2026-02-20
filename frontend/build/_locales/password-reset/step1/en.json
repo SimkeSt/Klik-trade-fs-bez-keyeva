@@ -1,0 +1,1 @@
+{"subheadline":"Enter your email","form":{"email":{"label":"Email","placeholder":"Type your email address"},"continueButton":"Continue","errors":{"invalidEmail":"Please enter a valid email address","emailNotFound":"Email doesn't exist","network":"Network error"}},"loginButton":"Login"}

@@ -1,0 +1,24 @@
+{
+  "steps": [
+    {
+      "disableBeacon": true,
+      "target": "#total-earnings",
+      "content": "Veja seus ganhos totais ao compartilhar seu link de afiliado aqui",
+      "placement": "right"
+    },
+    {
+      "target": "#to-be-paid",
+      "content": "Acompanhe o valor pendente para pagamento - seus ganhos em fase de processamento",
+      "placement": "right"
+    },
+    {
+      "target": "#referal-count",
+      "content": "Acompanhe o número de pessoas que você indicou por meio do seu link de afiliado",
+      "placement": "right"
+    }
+  ],
+  "buttons": {
+    "next": "Próximo",
+    "last": "Finalizar"
+  }
+}

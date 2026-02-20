@@ -1,0 +1,17 @@
+{
+    "title": "FAQ",
+    "headline": "Klik-Trade FAQs",
+    "subheadline": "Welcome to Klik-Trade's FAQ page. Here, you'll find answers to common questions about our services. If you can't find the information you need, please contact us for further assistance.",
+    "Q-A": {
+        "Hva er Klikk-Trade, og hva tilbyr det?": "Klikk-Trade er et teknologiselskap spesialisert på kunstig intelligens. Vi er glade for å tilby tilgang til vår avanserte programvare for prediksjon av kryptovaluta, og bruker vår ekspertise innen AI for å tilby verdifulle innsikter og prognoser i kryptomarkedet.",
+        "Hvordan forutsier Klikk-Trade kryptopriser?": "Klikk-Trade sin programvare for prediksjon av kryptovaluta er et sofistikert AI-drevet verktøy som tilbyr en datadrevet tilnærming til å navigere det dynamiske og volatile kryptomarkedet. Den benytter avanserte maskinlæringsalgoritmer og analyse av historiske data for å identifisere komplekse mønstre og trender innenfor kryptovalutaøkosystemet.",
+        "Er Klikk-Trade.com trygt?": "Ja, Klikk-Trade.com prioriterer sikkerheten og personvernet til brukerdata. Vi har implementert strenge tiltak for å sikre at vi ikke lagrer noen data som ikke er nødvendige for kjernefunksjonaliteten til nettstedet vårt. Din informasjon og personvern er av aller største betydning for oss, og vi er forpliktet til å opprettholde et trygt og sikkert online miljø for alle våre brukere.",
+        "Hvordan kan Klikk-Trade hjelpe meg?": "Ved å bruke avanserte maskinlæringsalgoritmer og analyse av historiske data gir programvaren vår verdifulle innsikter i kryptomarkedet. Dette kan hjelpe deg med å ta mer informerte beslutninger når du kjøper eller selger kryptovaluta og redusere risiko.",
+        "Hvilke funksjoner får gratis brukere?": "Gratis brukere kan få tilgang til prognosen og motta spådommer for opptil 25 mynter opptil 1 dag i forveien.",
+        "Hvilke funksjoner får premium brukere?": "Premium brukere har ubegrenset tilgang til prognosen og kan motta spådommer for et ubegrenset antall mynter opptil 15 dager i forveien.",
+        "Hvor ofte oppdateres prognosen?": "Prognosen oppdateres kontinuerlig gjennom dagen for å gjenspeile endringer i kryptoprisene.",
+        "Hvordan får jeg tilgang til premium?": "Du kan få tilgang til premium ved å abonnere på en av våre betalingsplaner.",
+        "Hva får jeg med partnerprogrammet?": "Du tjener $5 for hver henvist person, og vi betaler ut til våre partnerne den 1. hver måned gjennom Stripe.",
+        "Hvordan mottar jeg betalinger med partnerprogrammet?": "For å starte utbetalinger trenger du minst 5 henvisninger. Når dette kravet er oppfylt, vil du motta en lenke til et skjema. Etter å ha gitt nødvendig informasjon for å koble deg til plattformen vår, vil du begynne å motta betalinger."
+    }
+}

@@ -1,0 +1,40 @@
+{
+    "title": "Tarife",
+    "headline": "Klik-Trade Premium-Pläne",
+    "benefits": {
+        "title": "Was bekomme ich mit dem Klik-Trade Premium-Konto?",
+        "list": [
+            "Erweiterte Premium-Funktionen",
+            "Bis zu 15 Tage Premium-Prognose",
+            "±3% Fehlermarge",
+            "Premium-Support"
+        ]
+    },    
+    "card": {
+        "subscribeButton": "Abonnieren",
+        "saveLabel": "sparen",
+        "mostPopularBadge": "Am Beliebtesten"
+    },
+    "checkout": {
+        "title": "Details",
+        "selectedPlan": "Ausgewählter Plan",
+        "planPrice": "Planpreis",
+        "backButton": "Zurück",
+        "checkoutButton": "Kasse",
+        "processingButton": "Verarbeitung...",
+        "durations": {
+            "1": "1 Monat",
+            "2": "2 Monate",
+            "3": "3 Monate",
+            "4": "4 Monate",
+            "5": "5 Monate",
+            "6": "6 Monate",
+            "7": "7 Monate",
+            "8": "8 Monate",
+            "9": "9 Monate",
+            "10": "10 Monate",
+            "11": "11 Monate",
+            "12": "12 Monate"
+        }          
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "table": {
+      "title": "Avoimet työpaikat",
+      "positionTitle": "Nimike",
+      "positionLocation": "Sijainti",
+      "positionDeadline": "Määräaika",
+      "totalApplications": "Yhteensä hakemuksia",
+      "actions": "Toiminnot",
+      "createPositionButton": "Uusi tehtävä",
+      "noPositions": "Ei avoimia tehtäviä."
+    }
+}  

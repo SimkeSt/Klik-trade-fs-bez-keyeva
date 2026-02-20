@@ -1,0 +1,1 @@
+{"header":{"title":"Vahvista salasana"},"body":{"form":[{"label":"Salasana","placeholder":"Kirjoita salasanasi","wrongPassword":"Väärä salasana"}],"tooltip":{"showPassword":"Näytä salasana","hidePassword":"Piilota salasana"}},"footer":{"cancelButton":"Peruuta","actionButton":"Poista"}}

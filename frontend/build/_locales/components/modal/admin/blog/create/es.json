@@ -1,0 +1,1 @@
+{"header":{"title":"Crear publicación"},"body":{"form":[{"label":"Categoría","placeholder":""},{"label":"Imagen de fondo","placeholder":""},{"label":"Título","placeholder":""},{"label":"Breve descripción","placeholder":""},{"label":"Medios","placeholder":""},{"label":"Contenido","placeholder":""}]},"footer":{"cancelButton":"Cancelar","actionButton":"Crear"}}

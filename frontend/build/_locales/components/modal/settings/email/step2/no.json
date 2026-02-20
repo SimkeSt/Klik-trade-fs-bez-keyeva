@@ -1,0 +1,1 @@
+{"header":{"title":"Bekreft din e-postadresse"},"body":{"text":{"beforeInsert":"Vi har sendt en e-post til ","afterInsert":" med en 4-sifret bekreftelseskode."},"form":[{"label":"Bekreftelseskode","placeholder":"4-sifret kode","wrongCode":"Feil kode"}]},"footer":{"cancelButton":"Avbryt","actionButton":"Fortsett"}}

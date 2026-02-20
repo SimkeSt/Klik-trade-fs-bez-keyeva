@@ -1,0 +1,13 @@
+{
+    "header": {
+      "title": "Position löschen"
+    },
+    "body": {
+      "text": "Sind Sie sicher, dass Sie diese Position löschen möchten?"
+    },
+    "footer": {
+      "cancelButton": "Abbrechen",
+      "actionButton": "Löschen"
+    }
+  }
+  

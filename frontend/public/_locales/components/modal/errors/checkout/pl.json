@@ -1,0 +1,12 @@
+{
+    "header": {
+      "title": "Nieudany zakup"
+    },
+    "body": {
+      "text": "Wystąpił błąd podczas zakupu. Proszę spróbuj ponownie."
+    },
+    "footer": {
+      "actionButton": "OK"
+    }
+  }
+  

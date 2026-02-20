@@ -1,0 +1,11 @@
+{
+    "header": {
+        "title": "E-postadress ändrad"
+    },
+    "body": {
+        "text": "E-postadressen har ändrats framgångsrikt."
+    },
+    "footer": {
+        "actionButton": "Slutför"
+    }
+}

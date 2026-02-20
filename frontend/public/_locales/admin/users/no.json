@@ -1,0 +1,37 @@
+{
+    "table": {
+        "title": "Brukere",
+        "columns": {
+            "id": "ID",
+            "username": "Brukernavn",
+            "email": "E-post",
+            "plan": "Abonnement",        
+            "noPlan": "Prøve",
+            "popustbool": "Rabatt",
+            "popustbools": {
+                "true": "Ja",
+                "false": "Nei"
+            },
+            "paidAmount": "Betalt Beløp",
+            "paymentDate": "Betalingsdato",
+            "planValidUntil": "Abonnement Gyldig Til",
+            "toBePaid": "Utbetaling",
+            "referralDate": "Henvisningsdato",
+            "referralId": "Henvisnings-ID",
+            "referralLink": "Henvisningslenke",
+            "lastLogin": "Siste pålogging",
+            "notAvailable": "Ikke tilgjengelig",
+            "actions": "Handlinger"
+        },
+        "deleteButton": "Slett",
+        "loadMoreButton": "Last mer",
+        "search": {
+            "placeholder": "Søk etter bruker"
+        }
+    },
+    "exportOptions": {
+        "toggle": "Eksporter",
+        "email": "E-poster",
+        "all": "Alle"
+    }
+}

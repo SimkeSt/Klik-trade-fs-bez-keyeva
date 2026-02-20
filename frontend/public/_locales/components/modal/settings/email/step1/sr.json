@@ -1,0 +1,29 @@
+{
+    "header": {
+        "title": "Промена е-поште"
+    },
+    "body": {
+        "form": [
+            { 
+                "label": "Е-пошта",
+                "placeholder": "Унесите нову адресу е-поште",
+                "invalidEmail": "Унесите исправну адресу е-поште",
+                "sameEmail": "Унесите нову адресу е-поште",
+                "emailExists": "Адреса е-поште већ постоји"
+            },
+            { 
+                "label": "Лозинка",
+                "placeholder": "Унесите вашу лозинку",
+                "wrongPassword": "Погрешна лозинка"
+            }
+        ],
+        "tooltip": {
+            "showPassword": "Прикажи лозинку",
+            "hidePassword": "Сакриј лозинку"
+        }
+    },
+    "footer": {
+        "cancelButton": "Откажи",
+        "actionButton": "Настави"
+    }
+}

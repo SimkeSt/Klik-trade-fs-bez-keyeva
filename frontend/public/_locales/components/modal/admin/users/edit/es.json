@@ -1,0 +1,29 @@
+{
+    "header": {
+        "title": "Editar usuario"
+    },
+    "body": {
+        "form": [
+            { 
+                "label": "Duración del plan (en meses)",
+                "placeholder": ""
+            },
+            { 
+                "label": "Monto del pago ($)",
+                "placeholder": ""
+            },
+            {
+                "label": "Descuento",
+                "placeholder": ""
+            },
+            {
+                "label": "Restablecer límite de dispositivos",
+                "placeholder": ""
+            }                      
+        ]
+    },
+    "footer": {
+        "cancelButton": "Cancelar",
+        "actionButton": "Finalizar"
+    }
+}

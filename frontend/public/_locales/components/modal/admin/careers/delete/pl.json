@@ -1,0 +1,12 @@
+{
+  "header": {
+    "title": "Usuń stanowisko"
+  },
+  "body": {
+    "text": "Czy na pewno chcesz usunąć to stanowisko?"
+  },
+  "footer": {
+    "cancelButton": "Anuluj",
+    "actionButton": "Usuń"
+  }
+}

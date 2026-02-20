@@ -1,0 +1,33 @@
+{
+  "header": {
+    "title": "Editar Posição"
+  },
+  "body": {
+    "form": [
+      {
+        "label": "Título",
+        "placeholder": ""
+      },
+      {
+        "label": "Descrição",
+        "placeholder": ""
+      },
+      {
+        "label": "Localização",
+        "placeholder": ""
+      },
+      {
+        "label": "Prazo",
+        "placeholder": ""
+      },
+      {
+        "label": "Corpo",
+        "placeholder": ""
+      }
+    ]
+  },
+  "footer": {
+    "cancelButton": "Cancelar",
+    "actionButton": "Concluído"
+  }
+}

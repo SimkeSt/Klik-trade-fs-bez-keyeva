@@ -1,0 +1,57 @@
+{
+    "title": "Klik Trade ile Yarının Kazançlarını Bugün Açın - Bugün Ücretsiz Başlayın",
+    "headline": {
+        "text": "Başarınızın Kapısı\nKripto Piyasasında!",
+        "highlight": "Başarı"
+    },
+    "liveForecast": {
+        "label": "Canlı Tahmin",
+        "daysButtonGroup": {
+            "1": "1 gün",
+            "2": "2 gün",
+            "3": "3 gün",
+            "7": "7 gün",
+            "15": "15 gün"
+        },
+        "watermark": "Klik-Trade AI tarafından desteklenmektedir"
+    },
+    "sections": {
+        "hero": [
+            {
+                "title": {
+                    "text": "Güçlü AI Görüşleri",
+                    "highlight": "Güçlü"
+                },
+                "infiniteTextScroll": {
+                    "right": "Doğru tahminler",
+                    "left": "Bilgilendirilmiş kararlar"
+                },
+                "description": "Klik-Trade'in AI görüşleriyle kripto oyununuzu bir üst seviyeye taşıyın. Daha akıllı kararlar, daha düşük riskler, mükemmel zamanlama ve sorunsuz çeşitlendirme deneyimleyin."
+            },            
+            {
+                "title": "Ortaklık Programı",
+                "subtitle": "Başkalarının başarılı olmasına yardım ederken kazanın"
+            }
+        ],
+        "reviews": {
+            "title": "Kullanıcılarımızdan",
+            "comments": {
+                "James D.": "If you need a tool that can give you a reliable advise on your crypto trades, then Klik-trade might just be the one for you. It’s worth a shot especially the upgraded version!",
+                "Natalie D.": "As a newbie, Klik-Trade's insights guided me, ensuring informed decisions. The affiliate program adds extra income—so glad I found this service!",
+                "Juliya P.": "Klik-Trade is the best crypto service I've tried. Accurate predictions, great support, and a seamless affiliate program. I'm thrilled with the results!"
+            }
+        },
+        "benefits": {
+            "title": "Klik-Trade hesabının avantajlarını keşfedin\n",
+            "list": {
+                "faChartLine": "Daha akıllı yatırım kararları almak için AI destekli yatırım içgörülerine erişim",
+                "faLightbulb": "İhtiyaçlarınız düşünülerek tasarlanmış sezgisel ve kullanıcı dostu platformumuzdan faydalanın",
+                "faMoneyCheckAlt": "Klik-Trade'nin\nortaklık programı aracılığıyla pasif gelir elde edin"
+            }
+        },
+        "notify": "Büyük Düşün, Bugün Başla."
+    },
+    "buttons": {
+        "register": "Başlamak için Kaydol"
+    }
+}

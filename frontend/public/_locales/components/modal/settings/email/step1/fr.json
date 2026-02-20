@@ -1,0 +1,29 @@
+{
+  "header": {
+    "title": "Changer d'email"
+  },
+  "body": {
+        "form": [
+            { 
+                "label": "Email",
+                "placeholder": "Saisissez votre nouvel adresse e-mail",
+                "invalidEmail": "Entrez une adresse e-mail valide",
+                "sameEmail": "Saisissez une nouvelle adresse e-mail",
+                "emailExists": "L'e-mail existe déjà"
+            },
+            { 
+                "label": "Mot de passe",
+                "placeholder": "Saisissez votre mot de passe",
+                "wrongPassword": "Mot de passe incorrect"
+            }
+        ],
+        "tooltip": {
+            "showPassword": "Afficher le mot de passe",
+            "hidePassword": "Masquer le mot de passe"
+            }
+  },
+  "footer": {
+    "cancelButton": "Annuler",
+    "actionButton": "Continuer"
+  }
+}

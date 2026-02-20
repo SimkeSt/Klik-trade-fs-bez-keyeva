@@ -1,0 +1,12 @@
+{
+    "header": {
+        "title": "Abmelden"
+    },
+    "body": {
+        "text": "Sind Sie sicher, dass Sie sich abmelden möchten?"
+    },
+    "footer": {
+        "cancelButton": "Abbrechen",
+        "actionButton": "Abmelden"
+    }
+}

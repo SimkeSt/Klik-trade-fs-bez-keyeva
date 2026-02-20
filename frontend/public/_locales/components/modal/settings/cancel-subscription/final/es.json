@@ -1,0 +1,11 @@
+{
+    "header": {
+        "title": "Suscripción cancelada"
+    },
+    "body": {
+        "text": "Suscripción cancelada. Al final del período de suscripción, no se te cobrará."
+    },
+    "footer": {
+        "actionButton": "Finalizado"
+    }
+}

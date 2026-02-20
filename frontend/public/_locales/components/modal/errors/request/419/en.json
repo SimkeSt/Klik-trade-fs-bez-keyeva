@@ -1,0 +1,11 @@
+{
+    "header": {
+        "title": "Session expired"
+    },
+    "body": {
+        "text": "Your session has expired. Please log in again."
+    },
+    "footer": {
+        "actionButton": "Login"
+    }
+}

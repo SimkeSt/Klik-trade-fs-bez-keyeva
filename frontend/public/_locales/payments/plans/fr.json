@@ -1,0 +1,41 @@
+{
+    "title": "Abonnements",
+    "headline": "Plans Premium Klik-Trade",
+    "benefits": {
+      "title": "Qu'est-ce que j'obtiens avec un compte premium Klik-Trade ?",
+      "list": [
+        "Fonctionnalités Premium Avancées",
+        "Prévisions premium jusqu'à 15 jours",
+        "Marge d'erreur de ±3%",
+        "Support premium"
+      ]
+    },
+    "card": {
+      "subscribeButton": "S'abonner",
+      "saveLabel": "Économisez",
+      "mostPopularBadge": "Le Plus Populaire"
+    },
+    "checkout": {
+      "title": "Détails",
+      "selectedPlan": "Plan sélectionné",
+      "planPrice": "Prix du plan",
+      "backButton": "Retour",
+      "checkoutButton": "Passer à la caisse",
+      "processingButton": "Traitement...",
+      "durations": {
+        "1": "1 mois",
+        "2": "2 mois",
+        "3": "3 mois",
+        "4": "4 mois",
+        "5": "5 mois",
+        "6": "6 mois",
+        "7": "7 mois",
+        "8": "8 mois",
+        "9": "9 mois",
+        "10": "10 mois",
+        "11": "11 mois",
+        "12": "12 mois"
+      }
+    }
+  }
+  

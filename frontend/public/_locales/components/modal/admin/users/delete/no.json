@@ -1,0 +1,12 @@
+{
+    "header": {
+        "title": "Slett bruker"
+    },
+    "body": {
+        "text": "Er du sikker på at du vil slette denne brukeren?"
+    },
+    "footer": {
+        "cancelButton": "Avbryt",
+        "actionButton": "Slett"
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "table": {
+      "title": "Postes",
+      "positionTitle": "Titre",
+      "positionLocation": "Emplacement",
+      "positionDeadline": "Date limite",
+      "totalApplications": "Total des candidatures",
+      "actions": "Actions",
+      "createPositionButton": "Nouveau poste",
+      "noPositions": "Il n'y a pas de postes ouverts."
+    }
+}  

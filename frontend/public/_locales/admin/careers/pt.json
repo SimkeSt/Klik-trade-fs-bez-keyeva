@@ -1,0 +1,13 @@
+{
+    "table": {
+      "title": "Posições",
+      "positionTitle": "Título",
+      "positionLocation": "Localização",
+      "positionDeadline": "Prazo",
+      "totalApplications": "Total de candidaturas",
+      "actions": "Ações",
+      "createPositionButton": "Nova Posição",
+      "noPositions": "Não há posições abertas."
+    }
+}
+  

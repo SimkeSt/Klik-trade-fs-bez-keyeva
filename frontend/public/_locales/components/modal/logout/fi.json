@@ -1,0 +1,12 @@
+{
+  "header": {
+    "title": "Kirjaudu ulos"
+  },
+  "body": {
+    "text": "Oletko varma, että haluat kirjautua ulos?"
+  },
+  "footer": {
+    "cancelButton": "Peruuta",
+    "actionButton": "Kirjaudu ulos"
+  }
+}

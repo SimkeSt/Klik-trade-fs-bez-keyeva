@@ -1,0 +1,11 @@
+{
+    "header": {
+        "title": "Sunucu Hatası"
+    },
+    "body": {
+        "text": "Sunucuda bir hata oluştu.\n Sorun devam ederse, lütfen info@klik-trade.com ile iletişime geçin ve bu hata mesajını ve nedenini belirtin."
+    },
+    "footer": {
+        "actionButton": "Tamam"
+    }
+}

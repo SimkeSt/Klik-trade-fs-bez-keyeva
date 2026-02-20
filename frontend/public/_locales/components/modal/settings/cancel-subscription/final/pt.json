@@ -1,0 +1,11 @@
+{
+  "header": {
+    "title": "Assinatura cancelada"
+  },
+  "body": {
+    "text": "Assinatura cancelada. No final do período da assinatura, você não será cobrado."
+  },
+  "footer": {
+    "actionButton": "Concluído"
+  }
+}

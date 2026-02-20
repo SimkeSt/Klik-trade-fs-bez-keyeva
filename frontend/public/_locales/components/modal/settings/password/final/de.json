@@ -1,0 +1,12 @@
+{
+    "header": {
+      "title": "Passwort geändert"
+    },
+    "body": {
+      "text": "Das Passwort wurde erfolgreich geändert.\n Sie müssen sich erneut anmelden."
+    },
+    "footer": {
+      "actionButton": "Anmelden"
+    }
+  }
+  

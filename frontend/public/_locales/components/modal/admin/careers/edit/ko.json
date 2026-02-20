@@ -1,0 +1,34 @@
+{
+    "header": {
+      "title": "직책 편집"
+    },
+    "body": {
+      "form": [
+        {
+          "label": "제목",
+          "placeholder": ""
+        },
+        {
+          "label": "설명",
+          "placeholder": ""
+        },
+        {
+          "label": "위치",
+          "placeholder": ""
+        },
+        {
+          "label": "마감 기한",
+          "placeholder": ""
+        },
+        {
+          "label": "본문",
+          "placeholder": ""
+        }
+      ]
+    },
+    "footer": {
+      "cancelButton": "취소",
+      "actionButton": "완료"
+    }
+  }
+  

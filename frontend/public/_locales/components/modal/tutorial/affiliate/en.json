@@ -1,0 +1,24 @@
+{
+    "steps": [
+        {
+            "disableBeacon": true,
+            "target": "#total-earnings",
+            "content": "View your total earnings from sharing your affiliate link here",
+            "placement": "right"
+        },
+        {
+            "target": "#to-be-paid",
+            "content": "Monitor the amount pending for payment – your earnings that are in the processing stage",
+            "placement": "right"
+        },
+        {
+            "target": "#referal-count",
+            "content": "Keep track of the number of people you've referred through your affiliate link",
+            "placement": "right"
+        }
+    ],
+    "buttons": {
+        "next": "Next",
+        "last": "Finish"
+    }
+}

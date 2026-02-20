@@ -1,0 +1,22 @@
+{
+    "header": {
+        "title": "Bekräfta din e-postadress"
+    },
+    "body": {
+        "text": {
+            "beforeInsert": "Vi har skickat ett e-postmeddelande till ",
+            "afterInsert": " med en 4-siffrig verifieringskod."
+        },
+        "form": [
+            {
+                "label": "Verifieringskod",
+                "placeholder": "Fyrsiffrig kod",
+                "wrongCode": "Fel kod"
+            }
+        ]        
+    },
+    "footer": {
+        "cancelButton": "Avbryt",
+        "actionButton": "Fortsätt"
+    }
+}

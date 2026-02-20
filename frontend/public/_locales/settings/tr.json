@@ -1,0 +1,111 @@
+{
+    "userSettings": {
+        "title": "Kullanıcı Ayarları",
+        "myAccount": {
+            "title": "Hesabım",
+            "username": "Kullanıcı adı",
+            "email": "E-posta",
+            "defaultCurrency": "Varsayılan Para Birimi",
+            "dateJoined": "Katılım tarihi"
+        },
+        "subscription": {
+            "title": "Abonelik ve Satın Alımlar",
+            "termsOfUse": "Kullanım Koşulları",
+            "plan": "Abonelik planı",  
+            "freePlan": "Deneme",        
+            "date": "Abonelik tarihi",
+            "end": "Sonraki fatura tarihi",
+            "updatePlanButton": "Planı Güncelle",
+            "getPremiumButton": "Premium Al",
+            "cancelSubscriptionButton": "Aboneliği İptal Et"
+        },
+        "transactionHistory": {
+            "title": "İşlem Geçmişi",
+            "table": {
+                "id": "ID",
+                "name": "Ad",
+                "date": "Tarih",
+                "amount": "Miktar"
+            },
+            "plans": {
+                "1": "1 aylık plan",
+                "2": "2 aylık plan",
+                "3": "3 aylık plan",
+                "4": "4 aylık plan",
+                "5": "5 aylık plan",
+                "6": "6 aylık plan",
+                "7": "7 aylık plan",
+                "8": "8 aylık plan",
+                "9": "9 aylık plan",
+                "10": "10 aylık plan",
+                "11": "11 aylık plan",
+                "12": "12 aylık plan"
+            },  
+            "noTransactions": "Henüz hiç işlem yapmadınız.",
+            "report": "Rapor",
+            "dates": "İşlem Tarihleri",
+            "totalProcessed": "Toplam İşlenen",
+            "reportGenerated": "Rapor oluşturulduğu tarih"
+        },
+        "security": {
+            "title": "Güvenlik",
+            "changePasswordButton": "Şifre Değiştir"
+        },
+        "editButton": "Düzenle"
+    },
+    "websiteSettings": {
+        "title": "Web Sitesi Ayarları",
+        "appearance": {
+            "title": "Görünüm",
+            "theme": {
+                "title": "Tema",
+                "light": "Açık",
+                "dark": "Koyu",
+                "system": "Sistem ayarını kullan"
+            }
+        },
+        "language": {
+            "title": "Dil",
+            "selectLanguage": {
+                "title": "Bir dil seçin",
+                "en": "İngilizce",
+                "de": "Almanca",
+                "sr": "Sırpça",
+                "tr": "Türkçe",
+                "es": "İspanyolca",
+                "fr": "Fransızca",
+                "it": "İtalyanca",
+                "no": "Norveççe",
+                "pl": "Polonyaca",
+                "pt": "Portekizce",
+                "fi": "Fince",
+                "sv": "İsveççe",
+                "ru": "Rusça",
+                "ko": "Korece"
+            }
+        }
+    },
+    "about": {
+        "title": "Bilgi",
+        "version": "Sürüm",
+        "supportEmail": "Destek E-posta",
+        "about": {
+            "label": "Hakkında Klik-Trade",
+            "text": "Klik-Trade ve kullanıcılarımıza yenilikçi ve güvenilir hizmetler sunma misyonumuz hakkında daha fazla bilgi edinin.",
+            "link": "Hakkımızda"
+        },
+        "terms": {
+            "label": "Kullanım Koşulları",
+            "text": "Platformumuzun kullanımını yönlendiren kuralları anlamak için Kullanım Koşullarımızı gözden geçirin.",
+            "link": "Daha fazla bilgi edinin"
+        },        
+        "faq": {
+            "label": "SSS",
+            "text": "Hizmetlerimiz hakkında yardımcı bilgiler bulun ve sık sorulan soruların cevaplarını keşfedin.",
+            "link": "Daha fazla bilgi edinin"
+        },
+        "accountRemoval": "Hesap Silme",
+        "accountRemovalText": "Hesabınızı silmek, bu işlemi geri alamayacağınız anlamına gelir.",
+        "accountRemovalButton": "Hesabı Sil"
+    }
+}

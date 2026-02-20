@@ -1,0 +1,1 @@
+{"header":{"title":"게시물 작성"},"body":{"form":[{"label":"카테고리","placeholder":""},{"label":"배경 이미지","placeholder":""},{"label":"제목","placeholder":""},{"label":"간단한 설명","placeholder":""},{"label":"미디어","placeholder":""},{"label":"내용","placeholder":""}]},"footer":{"cancelButton":"취소","actionButton":"생성"}}

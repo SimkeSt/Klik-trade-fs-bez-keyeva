@@ -1,0 +1,14 @@
+User-agent: *
+Disallow: /_locales/
+Disallow: /administrator
+Disallow: /forecast
+Disallow: /affiliate
+Disallow: /settings
+Disallow: /login
+Disallow: /register
+Disallow: /password-reset
+Disallow: /logout
+
+Sitemap: https://www.klik-trade.com/sitemap.xml
+
+# by klik-trade.com

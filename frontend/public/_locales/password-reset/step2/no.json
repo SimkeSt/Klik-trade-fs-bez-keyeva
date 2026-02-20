@@ -1,0 +1,8 @@
+{
+    "headline": "Sjekk e-posten din",
+    "text": {
+        "beforeEmailInsert": "Vi har sendt en e-post til ",
+        "afterEmailInsert": " Vennligst følg instruksjonene sendt i e-posten for å tilbakestille passordet ditt."
+    },
+    "backButton": "Tilbake til innlogging"
+}

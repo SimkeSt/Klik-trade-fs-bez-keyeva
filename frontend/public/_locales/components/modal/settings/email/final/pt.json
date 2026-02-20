@@ -1,0 +1,11 @@
+{
+  "header": {
+    "title": "Email alterado"
+  },
+  "body": {
+    "text": "O endereço de e-mail foi alterado com sucesso."
+  },
+  "footer": {
+    "actionButton": "Concluído"
+  }
+}

@@ -1,0 +1,27 @@
+{
+    "subheadline": "Crea il tuo account",
+    "form": {
+        "username": {
+            "label": "Nome utente",
+            "placeholder": "Inserisci il nome utente"
+        },
+        "email": {
+            "label": "E-mail",
+            "placeholder": "Inserisci l'indirizzo e-mail"
+        },
+        "continueButton": "Continua",
+        "errors": {
+            "invalidUsername": "Inserisci un nome utente valido",
+            "invalidEmail": "Inserisci un indirizzo e-mail valido",
+            "usernameExists": "Il nome utente già esiste",
+            "emailExists": "L'indirizzo e-mail già esiste",
+            "network": "Errore di rete"
+        }
+    },
+    "yesAccount": "Hai già un account?",
+    "loginButton": "Accedi",
+    "termsOfUse": {
+        "text": "* Accedendo, accetti i nostri ",
+        "link": "Termini di utilizzo"
+    }
+}

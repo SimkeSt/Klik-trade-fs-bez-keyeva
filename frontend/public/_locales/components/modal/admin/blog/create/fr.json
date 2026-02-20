@@ -1,0 +1,37 @@
+{
+  "header": {
+      "title": "Créer un message"
+  },
+  "body": {
+      "form": [
+          { 
+              "label": "Catégorie",
+              "placeholder": ""
+          },
+          {
+              "label": "Image de fond",
+              "placeholder": ""
+          },
+          { 
+              "label": "Titre",
+              "placeholder": ""
+          },
+          { 
+              "label": "Description courte",
+              "placeholder": ""
+          },
+          {
+              "label": "Média",
+              "placeholder": ""
+          },
+          {
+              "label": "Contenu",
+              "placeholder": ""
+          }
+      ]
+  },
+  "footer": {
+      "cancelButton": "Annuler",
+      "actionButton": "Créer"
+  }
+}

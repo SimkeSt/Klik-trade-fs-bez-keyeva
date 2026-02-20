@@ -1,0 +1,22 @@
+{
+    "header": {
+        "title": "Bestätigen Sie Ihr Passwort"
+    },
+    "body": {
+        "form": [
+            { 
+                "label": "Passwort",
+                "placeholder": "Geben Sie Ihr Passwort ein",
+                "wrongPassword": "Falsches Passwort"
+            }
+        ],
+        "tooltip": {
+            "showPassword": "Passwort anzeigen",
+            "hidePassword": "Passwort verbergen"
+        }   
+    },
+    "footer": {
+        "cancelButton": "Abbrechen",
+        "actionButton": "Löschen"
+    }
+}

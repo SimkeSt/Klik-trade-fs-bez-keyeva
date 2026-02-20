@@ -1,0 +1,34 @@
+{
+    "header": {
+        "title": "Şifre Değiştirme"
+    },
+    "body": {
+        "form": [
+            {
+                "label": "Mevcut şifre",
+                "placeholder": "Mevcut şifrenizi girin",
+                "wrongPassword": "Geçerli şifre yanlış"
+            },
+            {
+                "label": "Yeni şifre",
+                "placeholder": "Yeni şifrenizi girin",
+                "passwordNoCharacter": "Şifre en az 8 karakter içermelidir",
+                "passwordNoNumber": "Şifre en az bir rakam içermelidir",
+                "passwordNoSpecialCharacter": "Şifre en az bir özel karakter içermelidir"
+            },
+            {
+                "label": "Yeni şifreyi onayla",
+                "placeholder": "Yeni şifrenizi tekrar girin",
+                "passwordsNoMatch": "Şifreler uyuşmuyor"
+            }
+        ],
+        "tooltip": {
+            "showPassword": "Şifreyi göster",
+            "hidePassword": "Şifreyi gizle"
+        }
+    },
+    "footer": {
+        "cancelButton": "İptal",
+        "actionButton": "Tamam"
+    }
+}

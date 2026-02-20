@@ -1,0 +1,13 @@
+{
+    "table": {
+      "title": "Позиции",
+      "positionTitle": "Название",
+      "positionLocation": "Местоположение",
+      "positionDeadline": "Срок",
+      "totalApplications": "Общее количество заявок",
+      "actions": "Действия",
+      "createPositionButton": "Новая позиция",
+      "noPositions": "Нет открытых позиций."
+    }
+}
+  

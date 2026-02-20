@@ -1,0 +1,1 @@
+{"header":{"title":"Потврдите вашу лозинку"},"body":{"form":[{"label":"Лозинка","placeholder":"Унесите вашу лозинку","wrongPassword":"Погрешна лозинка"}],"tooltip":{"showPassword":"Прикажи лозинку","hidePassword":"Сакриј лозинку"}},"footer":{"cancelButton":"Откажи","actionButton":"Избриши"}}

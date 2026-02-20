@@ -1,0 +1,12 @@
+{
+    "header": {
+        "title": "Välkommen!"
+    },
+    "body": {
+        "text": "Ta en stund att slå dig ner bekvämt, vi skulle älska att ta med dig på en resa. Du kommer snart att se var de användbara funktionerna finns, så att du kan starta framgångsrikt."
+    },
+    "footer": {
+        "cancelButton": "Nej, tack",
+        "actionButton": "Låt oss börja!"
+    }
+}

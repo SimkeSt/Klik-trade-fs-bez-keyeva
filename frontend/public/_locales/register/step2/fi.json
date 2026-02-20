@@ -1,0 +1,23 @@
+{
+    "subheadline": "Vahvista sähköpostiosoitteesi",
+    "text": {
+      "beforeEmailInsert": "Olemme lähettäneet sähköpostin osoitteeseen ",
+      "afterEmailInsert": " 4-numeroisen vahvistuskoodin kanssa."
+    },
+    "form": {
+      "label": "Syötä koodi",
+      "continueButton": "Jatka",
+      "backButton": "Takaisin",
+      "errors": {
+        "codeInvalid": "Väärä koodi. Yritä uudelleen",
+        "codeExpired": "Vahvistuskoodi on vanhentunut.",
+        "network": "Verkkovirhe"
+      }
+    },
+    "noCode": {
+      "beforeBreak": "Etkö saanut koodia?",
+      "afterBreak": "Tarkista roskapostikansiosi"
+    },
+    "getNewCode": "Hanki uusi koodi"
+  }
+  

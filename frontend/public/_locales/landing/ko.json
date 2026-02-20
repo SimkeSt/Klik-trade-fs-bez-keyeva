@@ -1,0 +1,57 @@
+{
+    "title": "클릭 트레이드로 내일의 수익을 오늘 얻으세요 - 오늘 무료로 시작하세요",
+    "headline": {
+        "text": "성공으로 가는 당신의 통로\n암호 화폐 시장에서!",
+        "highlight": "성공"
+    },
+    "liveForecast": {
+        "label": "실시간 예측",
+        "daysButtonGroup": {
+            "1": "1일",
+            "2": "2일",
+            "3": "3일",
+            "7": "7일",
+            "15": "15일"
+        },
+        "watermark": "Klik-Trade AI 제공"
+    },
+    "sections": {
+        "hero": [
+            {
+                "title": {
+                    "text": "강력한 AI 인사이트",
+                    "highlight": "강력한"
+                },
+                "infiniteTextScroll": {
+                    "right": "정확한 예측",
+                    "left": "정보에 입각한 결정"
+                },
+                "description": "Klik-Trade의 AI 인사이트로 암호화폐 게임을 한 단계 업그레이드하세요. 더 스마트한 결정, 낮은 위험, 완벽한 타이밍, 원활한 분산 투자 경험을 제공합니다."
+            },            
+            {
+                "title": "제휴 프로그램",
+                "subtitle": "다른 사람들의 성공을 도우며 돈을 벌다"
+            }
+        ],
+        "reviews": {
+            "title": "사용자 의견",
+            "comments": {
+                "James D.": "If you need a tool that can give you a reliable advise on your crypto trades, then Klik-trade might just be the one for you. It’s worth a shot especially the upgraded version!",
+                "Natalie D.": "As a newbie, Klik-Trade's insights guided me, ensuring informed decisions. The affiliate program adds extra income—so glad I found this service!",
+                "Juliya P.": "Klik-Trade is the best crypto service I've tried. Accurate predictions, great support, and a seamless affiliate program. I'm thrilled with the results!"
+            }
+        },
+        "benefits": {
+            "title": "Klik-Trade 계정의 혜택을 발견하세요",
+            "list": {
+                "faChartLine": "스마트한 투자 결정을 위한 AI 기반 투자 통찰력에 액세스",
+                "faLightbulb": "당신을 생각하여 디자인된 직관적이고 사용자 친화적인 플랫폼을 활용하세요",
+                "faMoneyCheckAlt": "Klik-Trade 파트너 프로그램을 통해 수 passpassive 수익 창출"
+            }
+        },
+        "notify": "큰 꿈을 꾸고, 오늘 시작하세요."
+    },
+    "buttons": {
+        "register": "시작"
+    }
+}

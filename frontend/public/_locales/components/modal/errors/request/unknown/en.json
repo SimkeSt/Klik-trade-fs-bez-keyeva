@@ -1,0 +1,11 @@
+{
+    "header": {
+        "title": "Unknown error"
+    },
+    "body": {
+        "text": "Something went wrong. Please try again."
+    },
+    "footer": {
+        "actionButton": "OK"
+    }
+}

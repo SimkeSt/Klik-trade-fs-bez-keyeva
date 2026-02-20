@@ -1,0 +1,12 @@
+{
+  "header": {
+      "title": "Anuluj subskrypcję"
+  },
+  "body": {
+      "text": "Czy na pewno chcesz anulować subskrypcję?"
+  },
+  "footer": {
+      "cancelButton": "Zachowaj plan",
+      "actionButton": "Anuluj subskrypcję"
+  }
+}

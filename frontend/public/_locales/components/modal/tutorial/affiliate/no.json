@@ -1,0 +1,24 @@
+{
+    "steps": [
+        {
+            "disableBeacon": true,
+            "target": "#total-earnings",
+            "content": "Se totalt opptjente beløp fra deling av din tilknytningslenke her",
+            "placement": "right"
+        },
+        {
+            "target": "#to-be-paid",
+            "content": "Overvåk beløpet som venter på betaling - inntektene dine som er i behandlingsfasen",
+            "placement": "right"
+        },
+        {
+            "target": "#referal-count",
+            "content": "Hold oversikt over antall personer du har henvist gjennom din tilknytningslenke",
+            "placement": "right"
+        }
+    ],
+    "buttons": {
+        "next": "Neste",
+        "last": "Fullfør"
+    }
+}

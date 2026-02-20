@@ -1,0 +1,1 @@
+{"header":{"title":"Create Position"},"body":{"form":[{"label":"Title","placeholder":""},{"label":"Description","placeholder":""},{"label":"Location","placeholder":""},{"label":"Deadline","placeholder":""},{"label":"Body","placeholder":""}]},"footer":{"cancelButton":"Cancel","actionButton":"Create"}}

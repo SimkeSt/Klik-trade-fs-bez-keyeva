@@ -1,0 +1,37 @@
+{
+    "table": {
+        "title": "Kullanıcılar",
+        "columns": {
+            "id": "Kimlik",
+            "username": "Kullanıcı Adı",
+            "email": "E-posta",
+            "plan": "Plan",        
+            "noPlan": "Deneme",
+            "popustbool": "İndirim",
+            "popustbools": {
+                "true": "Evet",
+                "false": "Hayır"
+            },
+            "paidAmount": "Ödenen Miktar",
+            "paymentDate": "Ödeme Tarihi",
+            "planValidUntil": "Plan Bitiş Tarihi",
+            "toBePaid": "Ödenecek",
+            "referralDate": "Tavsiye Tarihi",
+            "referralId": "Tavsiye Kimliği",
+            "referralLink": "Tavsiye Linki",
+            "lastLogin": "Son giriş",
+            "notAvailable": "Yok",
+            "actions": "İşlemler"
+        },
+        "deleteButton": "Sil",
+        "loadMoreButton": "Daha fazla yükle",
+        "search": {
+            "placeholder": "Kullanıcı ara"
+        }
+    },
+    "exportOptions": {
+        "toggle": "Dışa aktar",
+        "email": "E-postalar",
+        "all": "Tümü"
+    }
+}

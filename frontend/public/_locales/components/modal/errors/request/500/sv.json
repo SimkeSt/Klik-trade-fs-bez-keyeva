@@ -1,0 +1,11 @@
+{
+    "header": {
+        "title": "Serverfel"
+    },
+    "body": {
+        "text": "Det uppstod ett fel på servern.\n Om problemet fortsätter, vänligen kontakta info@klik-trade.com och ange detta felmeddelande samt åtgärden som orsakade problemet."
+    },
+    "footer": {
+        "actionButton": "OK"
+    }
+}

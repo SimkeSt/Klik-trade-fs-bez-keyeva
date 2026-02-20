@@ -1,0 +1,12 @@
+{
+    "header": {
+        "title": "Cancel Subscription"
+    },
+    "body": {
+        "text": "Are you sure you want to cancel your subscription?"
+    },
+    "footer": {
+        "cancelButton": "Keep Plan",
+        "actionButton": "Cancel Subscription"
+    }
+}

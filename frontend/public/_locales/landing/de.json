@@ -1,0 +1,57 @@
+{
+    "title": "Entsperren Sie die Gewinne von morgen noch heute mit Klik Trade - Starten Sie noch heute kostenlos",
+    "headline": {
+        "text": "Ihr Tor zum Erfolg\nauf dem Krypto-Markt!",
+        "highlight": "Erfolg"
+    },
+    "liveForecast": {
+        "label": "Live-Prognose",
+        "daysButtonGroup": {
+            "1": "1 Tag",
+            "2": "2 Tage",
+            "3": "3 Tage",
+            "7": "7 Tage",
+            "15": "15 Tage"
+        },
+        "watermark": "Unterstützt von Klik-Trade AI"
+    },
+    "sections": {
+        "hero": [
+            {
+                "title": {
+                    "text": "Leistungsstarke KI-Einblicke",
+                    "highlight": "Leistungsstarke"
+                },
+                "infiniteTextScroll": {
+                    "right": "Genau Vorhersagen",
+                    "left": "Informierte Entscheidungen"
+                },
+                "description": "Heben Sie Ihr Krypto-Spiel mit den KI-Einblicken von Klik-Trade auf die nächste Stufe. Erleben Sie intelligentere Entscheidungen, geringere Risiken, perfektes Timing und nahtlose Diversifizierung mit unseren fortschrittlichen Prognosen."
+            },
+            {
+                "title": "Partnerprogramm",
+                "subtitle": "Verdiene, während du anderen zum Erfolg verhilfst"
+            }
+        ],
+        "reviews": {
+            "title": "Von unseren Nutzern",
+            "comments": {
+                "James D.": "If you need a tool that can give you a reliable advise on your crypto trades, then Klik-trade might just be the one for you. It’s worth a shot especially the upgraded version!",
+                "Natalie D.": "As a newbie, Klik-Trade's insights guided me, ensuring informed decisions. The affiliate program adds extra income—so glad I found this service!",
+                "Juliya P.": "Klik-Trade is the best crypto service I've tried. Accurate predictions, great support, and a seamless affiliate program. I'm thrilled with the results!"
+            }
+        },
+        "benefits": {
+            "title": "Entdecken Sie die Vorteile eines\nKlik-Trade-Kontos",
+            "list": {
+                "faChartLine": "Zugang zu KI-gesteuerten Investment-Einblicken für klügere Investmententscheidungen",
+                "faLightbulb": "Nutzen Sie unsere intuitive und benutzerfreundliche Plattform, die auf Ihre Bedürfnisse zugeschnitten ist",
+                "faMoneyCheckAlt": "Verdienen Sie passives Einkommen durch\nKlik-Trade's Partnerprogramm"
+            }
+        },
+        "notify": "Träumen Sie groß, beginnen Sie heute."
+    },
+    "buttons": {
+        "register": "Loslegen"
+    }
+}

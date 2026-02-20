@@ -1,0 +1,29 @@
+{
+    "header": {
+        "title": "Ändra e-postadress"
+    },
+    "body": {
+        "form": [
+            { 
+                "label": "E-post",
+                "placeholder": "Ange ny e-postadress",
+                "invalidEmail": "Ange en giltig e-postadress",
+                "sameEmail": "Ange en ny e-postadress",
+                "emailExists": "E-postadressen finns redan"
+            },
+            { 
+                "label": "Lösenord",
+                "placeholder": "Ange ditt lösenord",
+                "wrongPassword": "Fel lösenord"
+            }
+        ],
+        "tooltip": {
+            "showPassword": "Visa lösenord",
+            "hidePassword": "Dölj lösenord"
+        }
+    },
+    "footer": {
+        "cancelButton": "Avbryt",
+        "actionButton": "Fortsätt"
+    }
+}

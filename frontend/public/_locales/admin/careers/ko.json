@@ -1,0 +1,12 @@
+{
+    "table": {
+      "title": "현재 열려있는 직책",
+      "positionTitle": "제목",
+      "positionLocation": "위치",
+      "positionDeadline": "마감 기한",
+      "totalApplications": "전체 지원서",
+      "actions": "작업",
+      "createPositionButton": "새로운 직책",
+      "noPositions": "열린 직책이 없습니다."
+    }
+}  

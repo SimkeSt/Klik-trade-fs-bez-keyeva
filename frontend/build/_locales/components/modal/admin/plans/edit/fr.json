@@ -1,0 +1,1 @@
+{"header":{"title":"Modifier le plan"},"body":{"form":[{"label":"ID de prix","placeholder":""},{"label":"Durée du plan (mois)","placeholder":""},{"label":"Prix ($)","placeholder":""}]},"footer":{"cancelButton":"Annuler","actionButton":"Terminé"}}

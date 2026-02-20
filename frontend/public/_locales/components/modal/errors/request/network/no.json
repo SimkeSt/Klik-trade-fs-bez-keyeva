@@ -1,0 +1,11 @@
+{
+    "header": {
+        "title": "Nettverksfeil"
+    },
+    "body": {
+        "text": "Kan ikke koble til serveren. Vennligst sjekk internettforbindelsen din."
+    },
+    "footer": {
+        "actionButton": "OK"
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "header": {
+      "title": "Conferma l'indirizzo email"
+    },
+    "body": {
+      "text": {
+        "beforeInsert": "Abbiamo inviato un'email all'indirizzo ",
+        "afterInsert": " con un codice di verifica a 4 cifre."
+      },
+      "form": [
+        {
+          "label": "Codice di verifica",
+          "placeholder": "Inserisci il codice a quattro cifre",
+          "wrongCode": "Codice errato"
+        }
+      ]
+    },
+    "footer": {
+      "cancelButton": "Annulla",
+      "actionButton": "Continua"
+    }
+  }
+  

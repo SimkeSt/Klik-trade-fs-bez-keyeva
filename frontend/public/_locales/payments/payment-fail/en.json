@@ -1,0 +1,6 @@
+{
+    "title": "Payment Fail",
+    "headline": "Failed",
+    "subheadline": "An error occurred during the payment",
+    "backButton": "Back to Plans"
+}

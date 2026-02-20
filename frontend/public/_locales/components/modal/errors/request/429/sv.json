@@ -1,0 +1,11 @@
+{
+    "header": {
+        "title": "För många enheter"
+    },
+    "body": {
+        "text": "Du kan endast logga in från upp till 3 olika enheter inom en period av 3 dagar.\nVänligen vänta och försök igen senare eller kontakta info@klik-trade.com."
+    },
+    "footer": {
+        "actionButton": "OK"
+    }
+}

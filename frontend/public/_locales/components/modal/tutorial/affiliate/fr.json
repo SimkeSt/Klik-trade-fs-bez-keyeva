@@ -1,0 +1,24 @@
+{
+  "steps": [
+    {
+      "disableBeacon": true,
+      "target": "#total-earnings",
+      "content": "Consultez vos gains totaux en partageant votre lien d'affiliation ici",
+      "placement": "right"
+    },
+    {
+      "target": "#to-be-paid",
+      "content": "Surveillez le montant en attente de paiement - vos gains en cours de traitement",
+      "placement": "right"
+    },
+    {
+      "target": "#referal-count",
+      "content": "Suivez le nombre de personnes que vous avez parrainées via votre lien d'affiliation",
+      "placement": "right"
+    }
+  ],
+  "buttons": {
+    "next": "Suivant",
+    "last": "Terminer"
+  }
+}

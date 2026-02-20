@@ -1,0 +1,21 @@
+{
+  "ul": {
+      "company": {
+          "title": "Empresa",
+          "li": {
+              "Blog": "/blog",
+              "FAQ": "/faq",
+              "Carreiras": "/careers"
+          }
+      },
+      "about": {
+          "description": "Análise de criptomoedas impulsionada pela tecnologia de inteligência artificial de ponta. Klik-Trade oferece previsões precisas e tomada de decisão informada no mercado de criptomoedas em constante evolução.",
+          "li": {
+            "Sobre nós": "/about"
+          }
+      }
+  },
+  "legal": {
+    "Termos de Uso": "/terms-of-use"
+  }
+}

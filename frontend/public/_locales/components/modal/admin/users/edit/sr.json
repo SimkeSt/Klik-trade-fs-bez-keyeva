@@ -1,0 +1,29 @@
+{
+    "header": {
+        "title": "Измени корисника"
+    },
+    "body": {
+        "form": [
+            { 
+                "label": "Трајање плана (у месецима)",
+                "placeholder": ""
+            },
+            { 
+                "label": "Износ уплате ($)",
+                "placeholder": ""
+            },
+            {
+                "label": "Попуст",
+                "placeholder": ""
+            },
+            {
+                "label": "Ресетуј ограничење уређаја",
+                "placeholder": ""
+            }                     
+        ]
+    },
+    "footer": {
+        "cancelButton": "Откажи",
+        "actionButton": "Завршено"
+    }
+}

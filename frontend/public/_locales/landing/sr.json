@@ -1,0 +1,57 @@
+{
+    "title": "Откључајте сутрашње профите данас са Клик Трејд - Почните бесплатно данас",
+    "headline": {
+        "text": "Ваш пролаз до успеха\nна крипто тржишту!",
+        "highlight": "успеха"
+    },
+    "liveForecast": {
+        "label": "Прогноза уживо",
+        "daysButtonGroup": {
+            "1": "1 дан",
+            "2": "2 дана",
+            "3": "3 дана",
+            "7": "7 дана",
+            "15": "15 дана"
+        },
+        "watermark": "Покреће Klik-Trade AI"
+    },
+    "sections": {
+        "hero": [
+            {
+                "title": {
+                    "text": "Моћни AI увиди",
+                    "highlight": "Моћни"
+                },
+                "infiniteTextScroll": {
+                    "right": "Тачне прогнозе",
+                    "left": "Информисане одлуке"
+                },
+                "description": "Подигните своје крипто-игре уз AI увиде Klik-Trade-а. Искуство паметнијих одлука, нижих ризика, савршеног временског усаглашавања и беспрекорне диверзификације са нашим напредним прогнозама."
+            },            
+            {
+                "title": "Партнерски Програм",
+                "subtitle": "Зарађујте док помажете другима да успеју"
+            }
+        ],
+        "reviews": {
+            "title": "Од наших корисника",
+            "comments": {
+                "James D.": "If you need a tool that can give you a reliable advise on your crypto trades, then Klik-trade might just be the one for you. It’s worth a shot especially the upgraded version!",
+                "Natalie D.": "As a newbie, Klik-Trade's insights guided me, ensuring informed decisions. The affiliate program adds extra income—so glad I found this service!",
+                "Juliya P.": "Klik-Trade is the best crypto service I've tried. Accurate predictions, great support, and a seamless affiliate program. I'm thrilled with the results!"
+            }
+        },
+        "benefits": {
+            "title": "Откријте предности\nKlik-Trade налога",
+            "list": {
+                "faChartLine": "Приступите AI-погонским инвестиционим увидима за паметније инвестиционе одлуке",
+                "faLightbulb": "Искористите нашу интуитивну и кориснички прилагођену платформу, дизајнирану са вама на уму",
+                "faMoneyCheckAlt": "Зарадите пасивни приход преко\nKlik-Trade партнерског програма"
+            }
+        },
+        "notify": "Сањајте велико, почните данас."
+    },
+    "buttons": {
+        "register": "Почни"
+    }
+}

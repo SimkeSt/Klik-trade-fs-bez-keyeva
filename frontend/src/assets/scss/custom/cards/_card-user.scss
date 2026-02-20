@@ -1,0 +1,104 @@
+.card-user {
+    overflow-y: scroll;
+
+    .author {
+        text-align: center;
+        text-transform: none;
+        margin-top: 25px;
+
+        .block {
+            position: absolute;
+            height: 75px;
+            width: 200px;
+            &.block-one {
+                @include linear-gradient-right(
+                    rgba(#0FADCC, 0.6),
+                    rgba($primary, 0)
+                );
+                @include nc-rotate(150deg, 10);
+                margin-top: -75px;
+                left: -75px;
+            }
+
+            &.block-two {
+                @include linear-gradient-right(
+                    rgba(#0FADCC, 0.6),
+                    rgba($primary, 0)
+                );
+                @include nc-rotate(30deg, 10);
+                margin-top: -30px;
+                left: -100px;
+            }
+
+            &.block-three {
+                @include linear-gradient-right(
+                    rgba($primary, 0),
+                    rgba(#0FADCC, 0.6)
+                );
+                @include nc-rotate(-150deg, 10);
+                margin-top: -75px;
+                right: -75px;
+            }
+
+            &.block-four {
+                @include linear-gradient-right(
+                    rgba($primary, 0),
+                    rgba(#0FADCC, 0.6)
+                );
+                @include nc-rotate(-30deg, 10);
+                margin-top: -30px;
+                right: -100px;
+            }
+        }
+    }
+
+    .button-container {
+        margin-bottom: 6px;
+        text-align: center;
+    }
+
+    .card-description {
+        margin-top: 30px;
+    }
+}
+
+.card-mini {
+    background-color: var(--background-black-opacity-1);
+    border: 0;
+    position: relative;
+    width: 80%;
+    height: unset;
+    margin: 0 auto;
+    padding: 20px;
+    box-shadow: 0 0 20px var(--background-black-opacity-1) inset,
+        0 0 20px var(--background-black-opacity-1) !important;
+    border-radius: calc($card-border-radius * 2);
+    backdrop-filter: blur(10px);
+    transform: translate3d(0, 0, 0);
+    // transition: transform 0.3s ease-in-out;
+    // color: $card-text-color;
+
+    &.expanded {
+        left: -23px;
+        width: 500px;
+        height: 450px;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .card-mini.expanded {
+        left: 0;
+        width: 80%;
+    }
+}
+
+
+@media screen and (max-width: 480px) {
+    .card-mini,
+    .card-mini.expanded {
+        left: 0;
+        padding: 0;
+        margin: 0;
+        width: 100%;
+    }
+}

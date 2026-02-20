@@ -1,0 +1,13 @@
+{
+    "table": {
+      "title": "Positioner",
+      "positionTitle": "Titel",
+      "positionLocation": "Plats",
+      "positionDeadline": "Deadline",
+      "totalApplications": "Totalt antal ansökningar",
+      "actions": "Åtgärder",
+      "createPositionButton": "Ny Position",
+      "noPositions": "Det finns inga öppna positioner."
+    }
+}
+  

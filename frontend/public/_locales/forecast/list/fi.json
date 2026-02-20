@@ -1,0 +1,14 @@
+{
+    "price": "Hinta",
+    "predictions": {
+        "1": "1 päivän ennuste",
+        "2": "2 päivän ennuste",
+        "3": "3 päivän ennuste",
+        "7": "7 päivän ennuste",
+        "15": "15 päivän ennuste"
+    },
+    "detailsButton": "Tiedot",
+    "closeButton": "Sulje",
+    "unlockButton": "Avaa",
+    "disclaimer": "Vastuuvapauslauseke: Tämä sisältö on tarkoitettu yleiseksi tiedoksi eikä sijoitusneuvoksi. Hakeudu ammattilaisneuvontaan ennen kuin teet taloudellisia päätöksiä."
+}

@@ -1,0 +1,11 @@
+{
+    "header": {
+        "title": "Nätverksfel"
+    },
+    "body": {
+        "text": "Det går inte att ansluta till servern. Kontrollera din internetanslutning."
+    },
+    "footer": {
+        "actionButton": "OK"
+    }
+}

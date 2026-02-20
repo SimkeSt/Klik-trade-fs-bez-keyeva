@@ -1,0 +1,27 @@
+{
+    "subheadline": "계정 만들기",
+    "form": {
+        "username": {
+            "label": "사용자 이름",
+            "placeholder": "사용자 이름을 입력하세요"
+        },
+        "email": {
+            "label": "이메일",
+            "placeholder": "이메일 주소를 입력하세요"
+        },
+        "continueButton": "계속",
+        "errors": {
+            "invalidUsername": "올바른 사용자 이름을 입력하세요",
+            "invalidEmail": "올바른 이메일 주소를 입력하세요",
+            "usernameExists": "이미 사용 중인 사용자 이름입니다",
+            "emailExists": "이미 사용 중인 이메일 주소입니다",
+            "network": "네트워크 오류"
+        }
+    },
+    "yesAccount": "이미 계정이 있나요?",
+    "loginButton": "로그인",
+    "termsOfUse": {
+        "text": "* 가입함으로써 당사의 ",
+        "link": "이용 약관에 동의합니다."
+    }
+}

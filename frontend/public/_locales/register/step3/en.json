@@ -1,0 +1,33 @@
+{
+    "subheadline": {
+        "beforeUsernameInsert": "Almost there, "
+    },
+    "form": {
+        "password": {
+            "label": "Password",
+            "placeholder": "Type your password"
+        },
+        "confirmPassword": {
+            "label": "Confirm password",
+            "placeholder": "Retype your password"
+        },
+        "signupButton": "Sign up",
+        "tooltip": {
+            "showPassword": "Show password",
+            "hidePassword": "Hide password"
+        },
+        "errors": {
+            "passwordEmpty": "Please fill the password",
+            "passwordNoCharacter": "Password must contain at least 8 characters",
+            "passwordNoNumber": "Password must conaint at least one number",
+            "passwordNoSpecialCharacter": "Password must contain at least one special character",
+            "confirmPasswordEmpty": "Please re-enter your password",
+            "passwordsNoMatch": "Passwords don't match",
+            "network": "Network error"
+        }
+    },
+    "termsOfUse": {
+        "text": "I agree to the",
+        "link": "Klik-Trade Terms of Use"
+    }
+}

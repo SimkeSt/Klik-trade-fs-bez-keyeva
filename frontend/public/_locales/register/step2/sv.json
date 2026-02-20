@@ -1,0 +1,22 @@
+{
+    "subheadline": "Bekräfta din e-postadress",
+    "text": {
+        "beforeEmailInsert": "Vi har skickat ett e-postmeddelande till ",
+        "afterEmailInsert": " med en 4-siffrig verifieringskod."
+    },
+    "form": {
+        "label": "Ange kod",
+        "continueButton": "Fortsätt",
+        "backButton": "Tillbaka",
+        "errors": {
+            "codeInvalid": "Felaktig kod. Vänligen försök igen",
+            "codeExpired": "Verifieringskoden har löpt ut.",
+            "network": "Nätverksfel"
+        }
+    },
+    "noCode": {
+        "beforeBreak": "Har du inte fått någon kod?",
+        "afterBreak": "Vänligen kontrollera din \"skräppost\"-mapp"
+    },
+    "getNewCode": "Få en ny kod"
+}

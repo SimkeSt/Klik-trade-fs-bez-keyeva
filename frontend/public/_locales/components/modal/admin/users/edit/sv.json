@@ -1,0 +1,29 @@
+{
+    "header": {
+        "title": "Redigera användare"
+    },
+    "body": {
+        "form": [
+            { 
+                "label": "Planens varaktighet (i månader)",
+                "placeholder": ""
+            },
+            { 
+                "label": "Betalt belopp ($)",
+                "placeholder": ""
+            },
+            {
+                "label": "Rabatt",
+                "placeholder": ""
+            },
+            {
+                "label": "Återställ enhetsgränsen",
+                "placeholder": ""
+            }                     
+        ]
+    },
+    "footer": {
+        "cancelButton": "Avbryt",
+        "actionButton": "Slutför"
+    }
+}

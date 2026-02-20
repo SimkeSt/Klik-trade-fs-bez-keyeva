@@ -1,0 +1,13 @@
+{
+    "greet": {
+      "morning": "Hyvää huomenta",
+      "noon": "Hyvää iltapäivää",
+      "night": "Hyvää iltaa"
+    },
+    "totalEarnings": "Kokonaistulot",
+    "referalCount": "Suositukset",
+    "toBePaid": "Maksettavaa",
+    "shareLinkText": "Jaa kumppanilinkkisi",
+    "benefit": "Ansaitset $5 jokaisesta suositellusta henkilöstä."
+  }
+  

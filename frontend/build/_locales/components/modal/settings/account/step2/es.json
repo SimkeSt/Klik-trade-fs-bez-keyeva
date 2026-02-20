@@ -1,0 +1,1 @@
+{"header":{"title":"Confirma tu contraseña"},"body":{"form":[{"label":"Contraseña","placeholder":"Ingresa tu contraseña","wrongPassword":"Contraseña incorrecta"}],"tooltip":{"showPassword":"Mostrar contraseña","hidePassword":"Ocultar contraseña"}},"footer":{"cancelButton":"Cancelar","actionButton":"Borrar"}}

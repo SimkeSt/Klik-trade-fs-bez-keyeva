@@ -1,0 +1,22 @@
+{
+    "header": {
+        "title": "Confirma tu dirección de correo electrónico"
+    },
+    "body": {
+        "text": {
+            "beforeInsert": "Hemos enviado un correo electrónico a la dirección ",
+            "afterInsert": " con un código de verificación de 4 dígitos."
+        },
+        "form": [
+            {
+                "label": "Código de verificación",
+                "placeholder": "Código de cuatro dígitos",
+                "wrongCode": "Código incorrecto"
+            }
+        ]        
+    },
+    "footer": {
+        "cancelButton": "Cancelar",
+        "actionButton": "Continuar"
+    }
+}

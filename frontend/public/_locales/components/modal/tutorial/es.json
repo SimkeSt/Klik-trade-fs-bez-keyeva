@@ -1,0 +1,12 @@
+{
+    "header": {
+        "title": "¡Bienvenido!"
+    },
+    "body": {
+        "text": "Tómate un momento para acomodarte, nos encantaría llevarte de paseo. Inmediatamente verás dónde se encuentran las funciones útiles, para que puedas comenzar con éxito."
+    },
+    "footer": {
+        "cancelButton": "No, gracias",
+        "actionButton": "¡Vamos!"
+    }
+}

@@ -1,0 +1,1 @@
+{"subheadline":"Wprowadź swój adres e-mail","form":{"email":{"label":"E-mail","placeholder":"Wprowadź swój adres e-mail"},"continueButton":"Kontynuuj","errors":{"invalidEmail":"Wprowadź poprawny adres e-mail","emailNotFound":"Adres e-mail nie istnieje","network":"Błąd sieci"}},"loginButton":"Zaloguj się"}

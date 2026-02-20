@@ -1,0 +1,25 @@
+{
+    "header": {
+        "title": "Изменение плана"
+    },
+    "body": {
+        "form": [
+            {
+                "label": "ID цены",
+                "placeholder": ""
+            },
+            {
+                "label": "Продолжительность плана (в месяцах)",
+                "placeholder": ""
+            },
+            {
+                "label": "Цена ($)",
+                "placeholder": ""
+            }
+        ]
+    },
+    "footer": {
+        "cancelButton": "Отмена",
+        "actionButton": "Готово"
+    }
+}

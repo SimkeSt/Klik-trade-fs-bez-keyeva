@@ -1,0 +1,22 @@
+{
+    "subheadline": "Потврдите вашу адресу е-поште",
+    "text": {
+        "beforeEmailInsert": "Послали смо е-поруку на адресу ",
+        "afterEmailInsert": " са 4-цифреним кодом за верификацију."
+    },
+    "form": {
+        "label": "Унесите код",
+        "continueButton": "Настави",
+        "backButton": "Назад",
+        "errors": {
+            "codeInvalid": "Погрешан код. Молимо покушајте поново",
+            "codeExpired": "Верификациони је истекао.",
+            "network": "Мрежна грешка"
+        }
+    },
+    "noCode": {
+        "beforeBreak": "Нисте примили код?",
+        "afterBreak": "Молимо проверите \"spam\" фолдер"
+    },
+    "getNewCode": "Нови код"
+}

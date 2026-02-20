@@ -1,0 +1,37 @@
+{
+    "table": {
+        "title": "Usuários",
+        "columns": {
+            "id": "ID",
+            "username": "Nome de usuário",
+            "email": "Email",
+            "plan": "Plano",        
+            "noPlan": "Teste",
+            "popustbool": "Desconto",
+            "popustbools": {
+                "true": "Sim",
+                "false": "Não"
+            },
+            "paidAmount": "Valor pago",
+            "paymentDate": "Data de pagamento",
+            "planValidUntil": "Plano válido até",
+            "toBePaid": "A pagar",
+            "referralDate": "Data de indicação",
+            "referralId": "ID de indicação",
+            "referralLink": "Link de indicação",
+            "lastLogin": "Último acesso",
+            "notAvailable": "Não disponível",
+            "actions": "Ações"
+        },
+        "deleteButton": "Excluir",
+        "loadMoreButton": "Carregar mais",
+        "search": {
+            "placeholder": "Pesquisar usuário"
+        }
+    },
+    "exportOptions": {
+        "toggle": "Exportar",
+        "email": "Emails",
+        "all": "Todos"
+    }
+}

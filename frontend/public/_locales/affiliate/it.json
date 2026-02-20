@@ -1,0 +1,13 @@
+{
+    "greet": {
+      "morning": "Buongiorno",
+      "noon": "Buon giorno",
+      "night": "Buona sera"
+    },
+    "totalEarnings": "Guadagni totali",
+    "referalCount": "Referral",
+    "toBePaid": "Da Pagare",
+    "shareLinkText": "Condividi il tuo link di affiliazione",
+    "benefit": "Guadagni $5 per ogni persona raccomandata."
+  }
+  

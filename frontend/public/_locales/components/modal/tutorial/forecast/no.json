@@ -1,0 +1,26 @@
+{
+    "steps": [
+        {
+            "disableBeacon": true,
+            "target": "#view-buttons",
+            "content": "Utforsk prognosen med ulike perspektiver for en omfattende analyse"
+        },
+        {
+            "target": "#currency-select",
+            "content": "Velg din foretrukne valuta for nøyaktige nåværende og forutsatte priser på kryptovalutaer"
+        },
+        {
+            "target": "#predict-select",
+            "content": "Velg ønsket prognoseperiode for 1, 2, 3, 7 eller 15 dager fremover"
+        },
+        {
+            "target": "#predict-select",
+            "content": "Oppdag flere funksjoner ved å oppgradere til Klik-Trade Premium",
+            "next": "/affiliate"
+        }
+    ],
+    "buttons": {
+        "next": "Neste",
+        "last": "Fullfør"
+    }
+}

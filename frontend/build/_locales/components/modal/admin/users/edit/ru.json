@@ -1,0 +1,1 @@
+{"header":{"title":"Редактировать пользователя"},"body":{"form":[{"label":"Продолжительность плана (в месяцах)","placeholder":""},{"label":"Сумма оплаты ($)","placeholder":""},{"label":"Скидка","placeholder":""},{"label":"Сбросить лимит устройства","placeholder":""}]},"footer":{"cancelButton":"Отмена","actionButton":"Готово"}}

@@ -1,0 +1,37 @@
+{
+    "header": {
+        "title": "Muokkaa viestiä"
+    },
+    "body": {
+        "form": [
+            { 
+                "label": "Kategoria",
+                "placeholder": ""
+            },
+            {
+                "label": "Taustakuva",
+                "placeholder": ""
+            },
+            { 
+                "label": "Otsikko",
+                "placeholder": ""
+            },
+            { 
+                "label": "Lyhyt kuvaus",
+                "placeholder": ""
+            },
+            {
+                "label": "Media",
+                "placeholder": ""
+            },
+            {
+                "label": "Sisältö",
+                "placeholder": ""
+            }
+        ]
+    },
+    "footer": {
+        "cancelButton": "Peruuta",
+        "actionButton": "Valmis"
+    }
+}

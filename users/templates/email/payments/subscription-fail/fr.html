@@ -1,0 +1,62 @@
+<tr>
+    <td>
+        <div style="text-align: center; margin-top: 25px; margin-bottom: 50px">
+            <img 
+                class="logo compact" 
+                src="https://www.klik-trade.com/static/img/fail_exclamation-circle-fill.png" 
+                width="64"
+                height="64"
+                alt="Icône de Cercle d'Exclamation"
+            >
+            <h2>
+                Échec du paiement
+            </h2>
+        </div>
+        <p>
+            Bonjour {{ username }},
+        </p>
+    </td>
+</tr>
+<tr>
+    <td>
+        <p>
+            Nous sommes désolés, mais nous n'avons pas pu traiter le paiement de votre abonnement. Voici les détails :
+        </p>
+    </td>
+</tr>
+<tr>
+    <td>
+        <ul>
+            <li>
+                <strong>Plan d'abonnement :</strong> {{ transaction_name }}
+            </li>
+            <li>
+                <strong>Montant :</strong> {{ transaction_amount }}
+            </li>
+        </ul>
+    </td>
+</tr>
+<tr>
+    <td>
+        <p>Pour résoudre ce problème, veuillez suivre ces étapes :</p>
+    </td>
+</tr>
+<tr>
+    <td>
+        <ol>
+            <li>
+                <strong>Vérifiez vos informations de paiement :</strong> Assurez-vous que les informations de paiement sont correctes.
+            </li>
+            <li>
+                <strong>Contactez le support :</strong> Si le problème persiste, veuillez contacter notre <a href="mailto:info@klik-trade.com" style="color: #0fadcc">équipe de support</a>.
+            </li>
+        </ol>
+    </td>
+</tr>
+<tr>
+    <td>
+        <p>
+            Merci d'avoir choisi Klik-Trade.
+        </p>
+    </td>
+</tr>

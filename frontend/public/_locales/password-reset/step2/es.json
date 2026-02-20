@@ -1,0 +1,8 @@
+{
+    "headline": "Verifica tu correo electrónico",
+    "text": {
+        "beforeEmailInsert": "Hemos enviado un correo electrónico a ",
+        "afterEmailInsert": " Por favor, sigue las instrucciones enviadas por correo electrónico para restablecer tu contraseña."
+    },
+    "backButton": "Volver al inicio de sesión"
+}

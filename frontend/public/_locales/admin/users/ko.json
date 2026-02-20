@@ -1,0 +1,37 @@
+{
+    "table": {
+        "title": "사용자",
+        "columns": {
+            "id": "ID",
+            "username": "사용자 이름",
+            "email": "이메일",
+            "plan": "플랜",        
+            "noPlan": "무료 체험",
+            "popustbool": "할인",
+            "popustbools": {
+                "true": "예",
+                "false": "아니오"
+            },
+            "paidAmount": "지불 금액",
+            "paymentDate": "지불 날짜",
+            "planValidUntil": "플랜 유효 기간",
+            "toBePaid": "결제 예정",
+            "referralDate": "추천 날짜",
+            "referralId": "추천 ID",
+            "referralLink": "추천 링크",
+            "lastLogin": "마지막 로그인",
+            "notAvailable": "사용 불가",
+            "actions": "동작"
+        },
+        "deleteButton": "삭제",
+        "loadMoreButton": "더 불러 오기",
+        "search": {
+            "placeholder": "사용자 검색"
+        }
+    },
+    "exportOptions": {
+        "toggle": "내보내기",
+        "email": "이메일",
+        "all": "모두"
+    }
+}

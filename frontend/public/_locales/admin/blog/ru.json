@@ -1,0 +1,13 @@
+{
+    "table": {
+        "title": "Публикации",
+        "subscribers": "Подписчики:",
+        "postTitle": "Заголовок",
+        "postAuthor": "Автор",
+        "postCategory": "Категория",
+        "postDate": "Дата",
+        "actions": "Действия",
+        "createPostButton": "Создать публикацию",
+        "noPosts": "Нет записей в блоге."
+    }
+}

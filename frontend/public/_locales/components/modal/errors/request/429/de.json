@@ -1,0 +1,11 @@
+{
+    "header": {
+        "title": "Gerätelimit überschritten"
+    },
+    "body": {
+        "text": "Sie können sich nur von bis zu 3 verschiedenen Geräten innerhalb eines Zeitraums von 3 Tagen anmelden.\nBitte warten Sie und versuchen Sie es später erneut oder kontaktieren Sie info@klik-trade.com."
+    },
+    "footer": {
+        "actionButton": "OK"
+    }
+}

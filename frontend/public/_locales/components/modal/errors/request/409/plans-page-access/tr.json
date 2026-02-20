@@ -1,0 +1,11 @@
+{
+    "header": {
+        "title": "Mevcut Plan Aktif"
+    },
+    "body": {
+        "text": "Yeni bir plana geçmeden önce mevcut planınızı iptal etmeniz gerekiyor."
+    },
+    "footer": {
+        "actionButton": "Tamam"
+    }
+}

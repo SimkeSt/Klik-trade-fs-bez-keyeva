@@ -1,0 +1,111 @@
+{
+    "userSettings": {
+        "title": "Ustawienia użytkownika",
+        "myAccount": {
+            "title": "Moje konto",
+            "username": "Nazwa użytkownika",
+            "email": "E-mail",
+            "defaultCurrency": "Domyślna waluta",
+            "dateJoined": "Data dołączenia"
+        },
+        "subscription": {
+            "title": "Subskrypcja i zakupy",
+            "termsOfUse": "Warunki korzystania",
+            "plan": "Plan subskrypcji",
+            "freePlan": "Darmowy plan",
+            "date": "Data subskrypcji",
+            "end":  "Następna data rozliczenia",
+            "updatePlanButton": "Aktualizuj plan",
+            "getPremiumButton": "Uzyskaj Premium",
+            "cancelSubscriptionButton": "Anuluj subskrypcję"
+        },
+        "transactionHistory": {
+            "title": "Historia transakcji",
+            "table": {
+                "id": "ID",
+                "name": "Nazwa",
+                "date": "Data",
+                "amount": "Kwota"
+            },
+            "plans": {
+                "1": "plan na 1 miesiąc",
+                "2": "plan na 2 miesiące",
+                "3": "plan na 3 miesiące",
+                "4": "plan na 4 miesiące",
+                "5": "plan na 5 miesięcy",
+                "6": "plan na 6 miesięcy",
+                "7": "plan na 7 miesięcy",
+                "8": "plan na 8 miesięcy",
+                "9": "plan na 9 miesięcy",
+                "10": "plan na 10 miesięcy",
+                "11": "plan na 11 miesięcy",
+                "12": "plan na 12 miesięcy"
+            },
+            "noTransactions": "Nie dokonano transakcji.",
+            "report": "Raport",
+            "dates": "Daty transakcji",
+            "totalProcessed": "Razem przetworzono",
+            "reportGenerated": "Raport wygenerowano"
+        },        
+        "security": {
+            "title": "Bezpieczeństwo",
+            "changePasswordButton": "Zmień hasło"
+        },
+        "editButton": "Edytuj"
+    },
+    "websiteSettings": {
+        "title": "Ustawienia strony internetowej",
+        "appearance": {
+            "title": "Wygląd",
+            "theme": {
+                "title": "Motyw",
+                "light": "Jasny",
+                "dark": "Ciemny",
+                "system": "Synchronizuj z systemem"
+            }
+        },
+        "language": {
+            "title": "Język",
+            "selectLanguage": {
+                "title": "Wybierz język",
+                "de": "Niemiecki",
+                "en": "Angielski",
+                "es": "Hiszpański",
+                "fr": "Francuski",
+                "it": "Włoski",
+                "no": "Norweski",
+                "pl": "Polski",
+                "pt": "Portugalski",
+                "fi": "Fiński",
+                "sv": "Szwedzki",
+                "tr": "Turecki",
+                "ru": "Rosyjski",
+                "sr": "Serbski",
+                "ko": "Koreański"
+            }
+        }
+    },
+    "about": {
+        "title": "Informacje",
+        "version": "Wersja",
+        "supportEmail": "Wsparcie e-mail",
+        "about": {
+            "label": "O Klik-Trade",
+            "text": "Dowiedz się więcej o Klik-Trade i naszej misji dostarczania innowacyjnych i niezawodnych usług naszym użytkownikom.",
+            "link": "O nas"
+        },
+        "terms": {
+            "label": "Warunki korzystania",
+            "text": "Przejrzyj nasze Warunki korzystania, aby zrozumieć zasady i regulacje dotyczące korzystania z naszej platformy.",
+            "link": "Dowiedz się więcej"
+        },        
+        "faq": {
+            "label": "Najczęściej zadawane pytania",
+            "text": "Znajdź przydatne informacje o naszych usługach i dowiedz się odpowiedzi na często zadawane pytania.",
+            "link": "Dowiedz się więcej"
+        },
+        "accountRemoval": "Usuwanie konta",
+        "accountRemovalText": "Usunięcie konta oznacza, że nie można go przywrócić po tej akcji.",
+        "accountRemovalButton": "Usuń konto"
+    }
+}

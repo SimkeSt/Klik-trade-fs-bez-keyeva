@@ -1,0 +1,34 @@
+{
+    "header": {
+      "title": "Pozisyon Oluştur"
+    },
+    "body": {
+      "form": [
+        {
+          "label": "Başlık",
+          "placeholder": ""
+        },
+        {
+          "label": "Açıklama",
+          "placeholder": ""
+        },
+        {
+          "label": "Konum",
+          "placeholder": ""
+        },
+        {
+          "label": "Son Tarih",
+          "placeholder": ""
+        },
+        {
+          "label": "İçerik",
+          "placeholder": ""
+        }
+      ]
+    },
+    "footer": {
+      "cancelButton": "İptal",
+      "actionButton": "Oluştur"
+    }
+  }
+  

@@ -1,0 +1,34 @@
+{
+    "header": {
+      "title": "Redigera position"
+    },
+    "body": {
+      "form": [
+        {
+          "label": "Titel",
+          "placeholder": ""
+        },
+        {
+          "label": "Beskrivning",
+          "placeholder": ""
+        },
+        {
+          "label": "Plats",
+          "placeholder": ""
+        },
+        {
+          "label": "Deadline",
+          "placeholder": ""
+        },
+        {
+          "label": "Innehåll",
+          "placeholder": ""
+        }
+      ]
+    },
+    "footer": {
+      "cancelButton": "Avbryt",
+      "actionButton": "Klar"
+    }
+  }
+  

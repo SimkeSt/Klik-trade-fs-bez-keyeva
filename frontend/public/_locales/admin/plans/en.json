@@ -1,0 +1,10 @@
+{
+    "table": {
+        "title": "Plans",
+        "id": "ID",
+        "duration": "Plan Duration (months)",
+        "price": "Price",
+        "actions": "Actions",
+        "createPlanButton": "Create Plan"
+    }
+}

@@ -1,0 +1,73 @@
+@import url("https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500&display=swap");
+
+* {
+    box-sizing: border-box;
+    font-family: "Ubuntu", sans-serif;
+}
+
+html, body {
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    background-color: #1e1e2f;
+}
+
+a {
+    color: #0fadcc;
+    text-decoration: none;
+}
+
+a:hover { text-decoration: underline }
+
+.no-script {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 125px;
+    padding: 0 50px;
+    width: 100vw;
+    height: 100vh;
+    text-align: center;
+}
+
+.no-script img {
+    width: 150px;   
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-user-drag: none;
+}
+
+.no-script #main-text { 
+    font-size: 40px; 
+    font-weight: normal; 
+    color: #ced4da;
+}
+
+.no-script #sub-text { 
+    line-height: 1.5;
+    word-wrap: break-word;
+    font-size: 20px;
+    font-weight: 300;
+    color: #adb5bd;
+}
+
+@media screen and(max-width: 1150px) {
+    .no-script #main-text { font-size: 35px }
+    .no-script #sub-text { font-size: 18px }
+    .no-script img { width: 125px }
+}
+
+@media screen and (max-width: 800px) {
+    .no-script #main-text { font-size: 30px }
+    .no-script #sub-text { font-size: 16px }
+    .no-script img { width: 100px }
+}
+
+@media screen and (max-width: 400px) {
+    .no-script { padding: 0 25px }
+    .no-script #main-text { font-size: 25px }
+    .no-script #sub-text { font-size: 15px }
+    .no-script img { width: 75px }
+}

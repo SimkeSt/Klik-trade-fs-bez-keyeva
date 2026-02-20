@@ -1,0 +1,37 @@
+{
+    "header": {
+        "title": "Gönderiyi Düzenle"
+    },
+    "body": {
+        "form": [
+            { 
+                "label": "Kategori",
+                "placeholder": ""
+            },
+            {
+                "label": "Arka Plan Resmi",
+                "placeholder": ""
+            },
+            { 
+                "label": "Başlık",
+                "placeholder": ""
+            },
+            { 
+                "label": "Kısa açıklama",
+                "placeholder": ""
+            },
+            {
+                "label": "Medya",
+                "placeholder": ""
+            },
+            {
+                "label": "İçerik",
+                "placeholder": ""
+            }
+        ]
+    },
+    "footer": {
+        "cancelButton": "İptal",
+        "actionButton": "Tamam"
+    }
+}

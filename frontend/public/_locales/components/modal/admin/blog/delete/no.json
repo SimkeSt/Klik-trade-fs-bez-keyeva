@@ -1,0 +1,12 @@
+{
+  "header": {
+      "title": "Slett innlegg"
+  },
+  "body": {
+      "text": "Er du sikker på at du vil slette dette blogginnlegget?"
+  },
+  "footer": {
+      "cancelButton": "Avbryt",
+      "actionButton": "Slett"
+  }
+}

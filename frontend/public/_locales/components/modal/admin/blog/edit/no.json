@@ -1,0 +1,37 @@
+{
+    "header": {
+        "title": "Rediger innlegg"
+    },
+    "body": {
+        "form": [
+            { 
+                "label": "Kategori",
+                "placeholder": ""
+            },
+            {
+                "label": "Bakgrunnsbilde",
+                "placeholder": ""
+            },
+            { 
+                "label": "Tittel",
+                "placeholder": ""
+            },
+            { 
+                "label": "Kort beskrivelse",
+                "placeholder": ""
+            },
+            {
+                "label": "Media",
+                "placeholder": ""
+            },
+            {
+                "label": "Innhold",
+                "placeholder": ""
+            }
+        ]
+    },
+    "footer": {
+        "cancelButton": "Avbryt",
+        "actionButton": "Ferdig"
+    }
+}

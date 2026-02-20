@@ -1,0 +1,12 @@
+{
+    "header": {
+        "title": "Eliminar cuenta"
+    },
+    "body": {
+        "text": "¿Estás seguro de que deseas continuar? ¡Esta acción no se puede deshacer!"
+    },
+    "footer": {
+        "cancelButton": "Cancelar",
+        "actionButton": "Continuar"
+    }
+}

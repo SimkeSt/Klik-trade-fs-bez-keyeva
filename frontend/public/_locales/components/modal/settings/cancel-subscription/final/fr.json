@@ -1,0 +1,11 @@
+{
+  "header": {
+    "title": "Abonnement annulé"
+  },
+  "body": {
+    "text": "Abonnement annulé. À la fin de la période d'abonnement, vous ne serez plus facturé."
+  },
+  "footer": {
+    "actionButton": "Terminé"
+  }
+}

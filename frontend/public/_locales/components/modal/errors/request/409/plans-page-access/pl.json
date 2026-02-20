@@ -1,0 +1,11 @@
+{
+  "header": {
+      "title": "Obecny plan aktywny"
+  },
+  "body": {
+      "text": "Musisz anulować swój obecny plan przed przejściem do nowego."
+  },
+  "footer": {
+      "actionButton": "OK"
+  }
+}

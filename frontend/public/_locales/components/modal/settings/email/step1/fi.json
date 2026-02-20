@@ -1,0 +1,29 @@
+{
+  "header": {
+    "title": "Vaihda sähköposti"
+  },
+  "body": {
+        "form": [
+            { 
+                "label": "Sähköposti",
+                "placeholder": "Kirjoita uusi sähköpostiosoitteesi",
+                "invalidEmail": "Anna validi sähköpostiosoite",
+                "sameEmail": "Anna uusi sähköpostiosoite",
+                "emailExists": "Sähköpostiosoite on jo käytössä"
+            },
+            { 
+                "label": "Salasana",
+                "placeholder": "Kirjoita salasanasi",
+                "wrongPassword": "Väärä salasana"
+            }
+        ],
+        "tooltip": {
+            "showPassword": "Näytä salasana",
+            "hidePassword": "Piilota salasana"
+        }
+  },
+  "footer": {
+    "cancelButton": "Peruuta",
+    "actionButton": "Jatka"
+  }
+}

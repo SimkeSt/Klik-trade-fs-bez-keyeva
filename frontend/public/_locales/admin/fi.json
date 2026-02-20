@@ -1,0 +1,8 @@
+{
+    "card": {
+        "plansButton": "Suunnitelmat",
+        "usersButton": "Käyttäjät",
+        "careersButton": "Urat",
+        "blogButton": "Blogi"
+    }
+}

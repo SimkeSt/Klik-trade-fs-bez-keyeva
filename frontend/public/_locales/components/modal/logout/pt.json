@@ -1,0 +1,12 @@
+{
+  "header": {
+    "title": "Sair"
+  },
+  "body": {
+    "text": "Você tem certeza de que deseja sair?"
+  },
+  "footer": {
+    "cancelButton": "Cancelar",
+    "actionButton": "Sair"
+  }
+}

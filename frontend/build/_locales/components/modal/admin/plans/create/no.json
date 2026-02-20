@@ -1,0 +1,1 @@
+{"header":{"title":"Opprett plan"},"body":{"form":[{"label":"Pris-ID","placeholder":""},{"label":"Planvarighet (måneder)","placeholder":""},{"label":"Pris ($)","placeholder":""}]},"footer":{"cancelButton":"Avbryt","actionButton":"Opprett"}}

@@ -1,0 +1,12 @@
+{
+  "header": {
+      "title": "Beitrag löschen"
+  },
+  "body": {
+      "text": "Möchten Sie diesen Blogbeitrag wirklich löschen?"
+  },
+  "footer": {
+      "cancelButton": "Abbrechen",
+      "actionButton": "Löschen"
+  }
+}

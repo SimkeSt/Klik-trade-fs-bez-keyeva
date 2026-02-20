@@ -1,0 +1,30 @@
+{
+    "header": {
+      "title": "Modifica utente"
+    },
+    "body": {
+      "form": [
+        {
+          "label": "Durata del piano (in mesi)",
+          "placeholder": ""
+        },
+        {
+          "label": "Importo del pagamento ($)",
+          "placeholder": ""
+        },
+        {
+          "label": "Sconto",
+          "placeholder": ""
+        },
+        {
+          "label": "Ripristina limite dispositivi",
+          "placeholder": ""
+        }          
+      ]
+    },
+    "footer": {
+      "cancelButton": "Annulla",
+      "actionButton": "Completato"
+    }
+  }
+  

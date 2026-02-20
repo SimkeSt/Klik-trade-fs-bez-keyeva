@@ -1,0 +1,28 @@
+{
+    "title": "Entrar",
+    "headline": "Bem-vindo ao Klik-Trade",
+    "subheadline": "Faça login na sua conta",
+    "form": {
+        "username": {
+            "label": "Nome de usuário",
+            "placeholder": "Digite seu nome de usuário"
+        },
+        "password": {
+            "label": "Senha",
+            "placeholder": "Digite sua senha"
+        },
+        "loginButton": "Entrar",
+        "tooltip": {
+            "showPassword": "Mostrar senha",
+            "hidePassword": "Ocultar senha"
+        },
+        "errors": {
+            "invalidCredentials": "Nome de usuário ou senha inválidos",
+            "network": "Erro de rede"
+        }
+    },
+    "forgotPassword": "Esqueceu a senha?",
+    "noAccount": "Não tem uma conta?",
+    "signupButton": "Cadastrar-se",
+    "termsOfUse": "Termos de Uso"
+}

@@ -1,0 +1,16 @@
+{
+    "subheadline": "Geben Sie Ihre E-Mail ein",
+    "form": {
+        "email": {
+            "label": "E-Mail",
+            "placeholder": "Gib deine E-Mail-Adresse ein"
+        },
+        "continueButton": "Weiter",
+        "errors": {
+            "invalidEmail": "Bitte gib eine gültige E-Mail-Adresse ein",
+            "emailNotFound": "E-Mail existiert nicht",
+            "network": "Netzwerkfehler"
+        }
+    },
+    "loginButton": "Anmelden"
+}

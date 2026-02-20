@@ -1,0 +1,110 @@
+.form-label {
+    padding-bottom: 8px;
+    width: 100%;
+    color: var(--title-color) !important;
+
+    .password-eye {
+        cursor: pointer;
+        position: absolute;
+        top: 50%;
+        right: 10px;
+        transform: translateY(-50%);
+        color: var(--text-secondary-color);
+    }
+
+    &.error {
+        color: var(--danger) !important;
+
+        .form-control {
+            border: 1px solid var(--danger) !important;
+        }
+    }
+}
+
+.form-control {
+    padding: 10px;
+    font-size: $font-size-sm;
+    border: 1px solid transparent !important;
+    color: var(--title-color) !important;
+    background: var(--background-black-opacity-1) !important;
+    box-shadow: none !important;
+
+    &:has(+ .password-eye) {
+        padding-right: 33px;
+    }
+
+    &::placeholder {
+        color: var(--text-muted-color) !important;
+    }
+
+    // &:focus {
+    //     border-color: var(--text-muted-color);
+    // }
+}
+
+.form-check-input {
+    margin: 0;
+    padding: 8px;
+    border: 1px solid var(--text-muted-color) !important;
+    border-radius: 50% !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+
+    &:checked,
+    &:checked:hover {
+        background-color: var(--text-muted-color) !important;
+    }
+}
+
+.custom-select {
+    cursor: pointer;
+    width: auto;
+    border: none;
+    border-radius: calc($card-border-radius * 1.5);
+    color: var(--text-secondary-color);
+    background-color: var(--background-white-opacity-1);
+    background-image: var(--custom-select-chevron);
+
+    &:focus {
+        outline: none !important;
+        border: none !important;
+        box-shadow: none !important;
+    }
+}
+
+.radio-option {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    padding: 0.75rem;
+    background-color: var(--background-black-opacity-1);
+    border-radius: $card-border-radius;
+    transition: background-color 0.25s ease;
+
+    &:hover,
+    input:hover {
+        cursor: pointer;
+        background-color: var(--background-black-opacity-2) !important;
+    }
+
+    &.selected {
+        background-color: var(--background-black-opacity-3) !important;
+    }
+}
+
+input[type="number"] {
+    appearance: textfield;
+
+    &::-webkit-inner-spin-button,
+    &::-webkit-outer-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+    }
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    background-image: var(--input-type-date-icon);
+}

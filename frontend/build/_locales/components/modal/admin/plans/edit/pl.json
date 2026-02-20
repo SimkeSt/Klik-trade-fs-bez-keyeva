@@ -1,0 +1,1 @@
+{"header":{"title":"Edycja planu"},"body":{"form":[{"label":"ID ceny","placeholder":""},{"label":"Czas trwania planu (w miesiącach)","placeholder":""},{"label":"Cena ($)","placeholder":""}]},"footer":{"cancelButton":"Anuluj","actionButton":"Zakończ"}}  

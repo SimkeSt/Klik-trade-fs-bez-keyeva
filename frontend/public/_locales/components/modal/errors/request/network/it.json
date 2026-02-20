@@ -1,0 +1,12 @@
+{
+    "header": {
+      "title": "Errore di rete"
+    },
+    "body": {
+      "text": "Impossibile connettersi al server. Controlla la tua connessione internet."
+    },
+    "footer": {
+      "actionButton": "Ok"
+    }
+  }
+  

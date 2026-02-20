@@ -1,0 +1,13 @@
+{
+  "table": {
+      "title": "Articoli",
+      "subscribers": "Iscritti:",
+      "postTitle": "Titolo",
+      "postAuthor": "Autore",
+      "postCategory": "Categoria",
+      "postDate": "Data",
+      "actions": "Azioni",
+      "createPostButton": "Crea articolo",
+      "noPosts": "Non ci sono articoli del blog."
+  }
+}

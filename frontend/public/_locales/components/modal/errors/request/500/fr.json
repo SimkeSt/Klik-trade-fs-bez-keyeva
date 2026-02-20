@@ -1,0 +1,11 @@
+{
+  "header": {
+    "title": "Erreur de serveur"
+  },
+  "body": {
+    "text": "Une erreur s'est produite sur le serveur.\n Si le problème persiste, veuillez contacter info@klik-trade.com et mentionner ce message d'erreur ainsi que l'action qui l'a provoquée."
+  },
+  "footer": {
+    "actionButton": "OK"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "header": {
+    "title": "Vaihda salasana"
+  },
+  "body": {
+    "form": [
+      {
+        "label": "Nykyinen salasana",
+        "placeholder": "Kirjoita nykyinen salasanasi",
+        "wrongPassword": "Väärä nykyinen salasana"
+      },
+      {
+        "label": "Uusi salasana",
+        "placeholder": "Kirjoita uusi salasanasi",
+        "passwordNoCharacter": "Salasanan on oltava vähintään 8 merkkiä pitkä",
+        "passwordNoNumber": "Salasanan on sisällettävä vähintään yksi numero",
+        "passwordNoSpecialCharacter": "Salasanan on sisällettävä vähintään yksi erikoismerkki"
+      },
+      {
+        "label": "Vahvista uusi salasana",
+        "placeholder": "Kirjoita uusi salasana uudelleen",
+        "passwordsNoMatch": "Salasanat eivät täsmää"
+      }
+    ],
+    "tooltip": {
+      "showPassword": "Näytä salasana",
+      "hidePassword": "Piilota salasana"
+    }
+  },
+  "footer": {
+    "cancelButton": "Peruuta",
+    "actionButton": "Valmis"
+  }
+}

@@ -1,0 +1,12 @@
+{
+    "greet": {
+        "morning": "Guten Morgen",
+        "noon": "Good Tag",
+        "night": "Good Abend"
+    },
+    "totalEarnings": "Gesamteinkommen",
+    "referalCount": "Empfehlungen",
+    "toBePaid": "Auszahlungsbetrag",
+    "shareLinkText": "Teilen Sie Ihren Partnerlink",
+    "benefit": "Sie verdienen $5 für jede empfohlene Person."
+}

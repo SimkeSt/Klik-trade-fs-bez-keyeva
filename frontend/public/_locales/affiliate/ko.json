@@ -1,0 +1,12 @@
+{
+    "greet": {
+        "morning": "좋은 아침",
+        "noon": "안녕하세요",
+        "night": "안녕히 주무세요"
+    },
+    "totalEarnings": "총 수익",
+    "referalCount": "추천",
+    "toBePaid": "지급 예정",
+    "shareLinkText": "파트너 링크 공유",
+    "benefit": "추천한 사람마다 $5를 벌 수 있습니다."
+}

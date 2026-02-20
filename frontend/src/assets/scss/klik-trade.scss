@@ -1,0 +1,216 @@
+// Bootstrap
+@import "bootstrap/scss/bootstrap.scss";
+
+// Custom Bootstrap overrides and components
+@import "./custom/functions.scss";
+@import "./custom/variables.scss";
+@import "./custom/mixins.scss";
+@import "./custom/utilities.scss";
+
+@import "./custom/section.scss";
+@import "./custom/separator.scss";
+@import "./custom/buttons.scss";
+@import "./custom/dropdown.scss";
+@import "./custom/footer.scss";
+@import "./custom/forms.scss";
+@import "./custom/modal.scss";
+@import "./custom/type.scss";
+@import "./custom/tables";
+@import "./custom/sidebar.scss";
+@import "./custom//tutorial.scss";
+
+// Cards
+@import "./custom/card";
+@import "./custom/cards/card-chart";
+@import "./custom/cards/card-user";
+
+:root {
+    --default: #ffffff;
+    --body-background: #1e1e2f;
+    --card-background: #27293d;
+    --title-color: #ced4da;
+    --text-secondary-color: #adb5bd;
+    --text-muted-color: #6c757d;
+    --border-color: #525f7f;
+
+
+    --background-white-opacity-1: rgba(255, 255, 255, 5%);
+    --background-white-opacity-2: rgba(255, 255, 255, 7.5%);
+    --background-white-opacity-3: rgba(255, 255, 255, 12.5%);
+    --background-black-opacity-1: rgba(0, 0, 0, 10%);
+    --background-black-opacity-2: rgba(0, 0, 0, 15%);
+    --background-black-opacity-3: rgba(0, 0, 0, 20%);
+
+    --card-box-shadow: 0 15px 35px rgba(50, 50, 93, 0.1), 0 5px 15px rgba(0, 0, 0, 0.07);
+
+    --gray-100: #f6f9fc;
+    --gray-200: #e9ecef;
+    --gray-300: #e3e3e3;
+    --gray-400: #ced4da;
+    --gray-500: #adb5bd;
+    --gray-600: #6c757d;
+    --gray-700: #525f7f;
+    --gray-800: #32325d;
+    --gray-900: #212529;
+    --link-disabled: #666666;
+    --transparent-bg: transparent;
+    --light-bg: #f5f6fa;
+    --dark-background: #555555;
+
+    --blue: #5e72e4;
+    --indigo: #5603ad;
+    --purple: #8965e0;
+    --pink: #f3a4b5;
+    --red: #f5365c;
+    --orange: #fb6340;
+    --yellow: #ffd600;
+    --green: #2dce89;
+    --teal: #11cdef;
+    --cyan: #2bffc6;
+    
+    // --default: #344675;
+    --primary: #0fadcc;
+    --secondary: #adb5bd;
+    --success: #54b435;
+    --success-strong: #009933;
+    --info: #1d8cf8;
+    --warning: #ffc428;
+    --danger: #cf0a0a;
+    --black: #222a42;
+    
+    // gradient
+
+    --default-states: #263148;
+    --primary-states: #ba54f5;
+    --success-states: #0098f0;
+    --info-states: #3358f4;
+    --warning-states: #ff6491;
+    --danger-states: #ec250d;
+    --black-states: #1d253b;
+    
+    --background-black: #1e1e2f;
+    --background-states-black: #1e1e24;
+    
+    --light-gray: #e3e3e3;
+    --medium-gray: #dddddd;
+    --dark-gray: #9a9a9a;
+    --card-stats-gray: #808080;
+    --active-gray: #777777;
+    --nav-gray: #444444;
+    --search-gray: #b7b7b7;
+    --calendar-gray: #9499a7;
+    --active-blue: #00bbff;
+    
+    --light: --gray-500;
+    --dark: --gray-600;
+    
+    --facebook: #3b5998;
+    --twitter: #55acee;
+    --google-plus: #dd4b39;
+    --instagram: #125688;
+    --linkedin: #0077b5;
+    --pinterest: #cc2127;
+    --youtube: #e52d27;
+    --dribbble: #ea4c89;
+    --github: #333333;
+    --github-states: #ccc;
+    --reddit: #ff4500;
+    --tumblr: #35465c;
+    --behance: #1769ff;
+
+    --navbar-toggler-burger: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath stroke='%23adb5bd' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
+    --btn-close-icon: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23adb5bd'%3E%3Cpath d='M.293.293a1 1 0 0 1 1.414 0L8 6.586 14.293.293a1 1 0 1 1 1.414 1.414L9.414 8l6.293 6.293a1 1 0 0 1-1.414 1.414L8 9.414l-6.293 6.293a1 1 0 0 1-1.414-1.414L6.586 8 .293 1.707a1 1 0 0 1 0-1.414z'/%3E%3C/svg%3E");
+    --custom-select-chevron: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%23adb5bd' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+    --input-type-date-icon: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%23adb5bd' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5M1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4z'/%3E%3C/svg%3E");
+
+    .light {
+        --body-background: #f5f6fa;
+        --card-background: #ffffff;
+        --title-color: #1d253b;
+        --text-secondary-color: #263148;
+        --text-muted-color: #525f7f;
+        --border-color: #adb5bd;
+    
+        --background-black-opacity-1: rgba(0, 0, 0, 5%);
+        --background-black-opacity-2: rgba(0, 0, 0, 7.5%);
+        --background-black-opacity-3: rgba(0, 0, 0, 12.5%);
+    
+        --card-box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+
+        --navbar-toggler-burger: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath stroke='%23263148' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
+        --btn-close-icon: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23263148'%3E%3Cpath d='M.293.293a1 1 0 0 1 1.414 0L8 6.586 14.293.293a1 1 0 1 1 1.414 1.414L9.414 8l6.293 6.293a1 1 0 0 1-1.414 1.414L8 9.414l-6.293 6.293a1 1 0 0 1-1.414-1.414L6.586 8 .293 1.707a1 1 0 0 1 0-1.414z'/%3E%3C/svg%3E");
+        --custom-select-chevron: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%23263148' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+        --input-type-date-icon: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%23263148' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5M1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4z'/%3E%3C/svg%3E");
+    
+        background-color: var(--body-background);
+    
+        .sidebar {
+            .nav-link-selected {
+                background: rgba($black, 5%) !important;
+            }
+        }
+
+        .custom-select {
+            background-color: var(--background-black-opacity-1);
+        }
+    }
+}
+
+html,
+body {
+    overflow-x: hidden;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+}
+
+.wrapper {
+    overflow: hidden;
+    position: relative;
+    top: 0;
+    height: 100vh;
+}
+
+.main-panel {
+    position: relative;
+    float: right;
+    width: $full-width;
+    min-height: 100vh;
+    background-color: var(--body-background);
+
+    > .content {
+        overflow: hidden;
+        padding: 30px 30px 30px 280px;
+        min-height: calc(100vh - 70px);
+    }
+}
+
+::-webkit-scrollbar {
+    width: 7.5px;
+    height: 100%;
+}
+
+::-webkit-scrollbar-track {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    border-radius: 0;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--secondary);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary);
+}
+
+@media screen and (max-width: 991px) {
+    .main-panel {
+        width: 100%;
+
+        > .content {
+            padding-left: 15px;
+            padding-right: 15px;
+        }
+    }
+}

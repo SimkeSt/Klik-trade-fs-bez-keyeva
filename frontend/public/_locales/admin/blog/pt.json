@@ -1,0 +1,13 @@
+{
+    "table": {
+        "title": "Postagens",
+        "subscribers": "Inscritos:",
+        "postTitle": "Título",
+        "postAuthor": "Autor",
+        "postCategory": "Categoria",
+        "postDate": "Data",
+        "actions": "Ações",
+        "createPostButton": "Criar Postagem",
+        "noPosts": "Não há postagens no blog."
+    }
+}

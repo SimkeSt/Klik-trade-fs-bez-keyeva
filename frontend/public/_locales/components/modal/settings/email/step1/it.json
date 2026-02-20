@@ -1,0 +1,30 @@
+{
+    "header": {
+      "title": "Modifica Email"
+    },
+    "body": {
+      "form": [
+        {
+          "label": "Email",
+          "placeholder": "Inserisci la nuova email",
+          "invalidEmail": "Inserisci un indirizzo email valido",
+          "sameEmail": "Inserisci una nuova email diversa dalla precedente",
+          "emailExists": "L'indirizzo e-mail già esiste"
+        },
+        {
+          "label": "Password",
+          "placeholder": "Inserisci la tua password",
+          "wrongPassword": "Password errata"
+        }
+      ],
+      "tooltip": {
+        "showPassword": "Mostra password",
+        "hidePassword": "Nascondi password"
+      }
+    },
+    "footer": {
+      "cancelButton": "Annulla",
+      "actionButton": "Continua"
+    }
+  }
+  

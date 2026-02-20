@@ -1,0 +1,8 @@
+{
+    "card": {
+        "plansButton": "Plans",
+        "usersButton": "Utilisateurs",
+        "careersButton": "Carrières",
+        "blogButton": "Blog"
+    }
+}

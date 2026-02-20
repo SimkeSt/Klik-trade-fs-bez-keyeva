@@ -1,0 +1,12 @@
+{
+    "header": {
+        "title": "Logga ut"
+    },
+    "body": {
+        "text": "Är du säker på att du vill logga ut?"
+    },
+    "footer": {
+        "cancelButton": "Avbryt",
+        "actionButton": "Logga ut"
+    }
+}

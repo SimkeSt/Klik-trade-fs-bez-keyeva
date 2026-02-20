@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="{{ locale }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        @import url("https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400&display=swap");
+        
+        body {
+            font-family: "Ubuntu", "Arial", sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #f5f5f5;
+        }
+
+        .email-container {
+            margin: 0 auto;
+            padding: 25px;
+            max-width: 600px;
+            background-color: #1e1e2f;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            text-align: right;
+        }
+
+        .logo {
+            max-width: 100%;
+        }
+
+        .logo.full {
+            height: 50px;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            color: #ced4da;
+        }
+
+        p, li {
+            color: #adb5bd;
+        }
+
+        strong {
+            font-weight: 900;
+        }
+
+        .footer {
+            padding-top: 50px;
+            text-align: center;
+            color: #6c757d;
+        }
+
+        .footer > * {
+            font-size: 14px;
+        }
+
+        .footer p {
+            text-align: center;
+            font-size: 12px;
+            font-weight: lighter;
+        }
+
+        .footer-links {
+            margin-top: 25px;
+            text-align: center
+        }
+
+        .footer-links a {
+            color: #6c757d;
+            text-decoration: none;
+        }
+
+        @media only screen and (max-width: 480px) {
+            .email-container {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <table class="email-container" cellspacing="0" cellpadding="0">
+        <tr>
+            <td class="header">
+                <img 
+                    class="logo compact" 
+                    src="https://www.klik-trade.com/static/img/klik-trade_logo_dark_compact-48x48.png" 
+                    width="48"
+                    height="48"
+                    alt="Klik-Trade Logo"
+                >
+            </td>
+        </tr>
+        {% with template_path="email/"|add:template|add:"/"|add:locale|add:".html" %}
+            {% include template_path %}
+        {% endwith %}
+
+        {% if footer %}
+            {% with footer_template_path="email/footer/"|add:footer|add:".html" %}
+                {% include footer_template_path %}
+            {% endwith %}
+        {% else %}
+            {% with footer_template_path="email/footer/"|add:locale|add:".html" %}
+                {% include footer_template_path %}
+            {% endwith %}
+        {% endif %}
+    </table>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "header": {
+    "title": "Palvelinvirhe"
+  },
+  "body": {
+    "text": "Palvelimella tapahtui virhe.\n Jos ongelma jatkuu, ota yhteys osoitteeseen info@klik-trade.com ja mainitse tämä virheviesti sekä toimenpide, joka sen aiheutti."
+  },
+  "footer": {
+    "actionButton": "OK"
+  }
+}

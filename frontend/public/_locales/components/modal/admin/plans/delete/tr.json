@@ -1,0 +1,12 @@
+{
+    "header": {
+        "title": "Planı Sil"
+    },
+    "body": {
+        "text": "Bu planı silmek istediğinizden emin misiniz?"
+    },
+    "footer": {
+        "cancelButton": "İptal",
+        "actionButton": "Sil"
+    }
+}

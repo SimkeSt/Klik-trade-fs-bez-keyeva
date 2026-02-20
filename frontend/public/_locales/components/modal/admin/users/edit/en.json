@@ -1,0 +1,29 @@
+{
+    "header": {
+        "title": "Edit User"
+    },
+    "body": {
+        "form": [
+            { 
+                "label": "Plan Duration (months)",
+                "placeholder": ""
+            },
+            { 
+                "label": "Paid Amount ($)",
+                "placeholder": ""
+            },
+            {
+                "label": "Discount",
+                "placeholder": ""
+            },
+            {
+                "label": "Reset Device Limit",
+                "placeholder": ""
+            }
+        ]
+    },
+    "footer": {
+        "cancelButton": "Cancel",
+        "actionButton": "Done"
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "header": {
+        "title": "Abonnement avsluttet"
+    },
+    "body": {
+        "text": "Abonnement avsluttet. Ved slutten av abonnementsperioden vil du ikke bli belastet."
+    },
+    "footer": {
+        "actionButton": "Ferdig"
+    }
+}

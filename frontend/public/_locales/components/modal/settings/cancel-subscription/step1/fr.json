@@ -1,0 +1,12 @@
+{
+  "header": {
+      "title": "Annuler l'abonnement"
+  },
+  "body": {
+      "text": "Êtes-vous sûr de vouloir annuler votre abonnement?"
+  },
+  "footer": {
+      "cancelButton": "Garder le plan",
+      "actionButton": "Annuler l'abonnement"
+  }
+}

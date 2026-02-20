@@ -1,0 +1,11 @@
+{
+    "header": {
+        "title": "Prenumeration avbruten"
+    },
+    "body": {
+        "text": "Prenumeration avbruten. I slutet av prenumerationsperioden debiteras du inte."
+    },
+    "footer": {
+        "actionButton": "Slutför"
+    }
+}

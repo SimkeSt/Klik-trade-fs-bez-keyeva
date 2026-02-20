@@ -1,0 +1,27 @@
+{
+    "views": {
+        "list": "Liste",
+        "graph": "Graf"
+    },
+    "infoLabel": {
+        "title": "Sist oppdatert:",
+        "now": "Akkurat nå"
+    },
+    "select": {
+        "sort": {
+            "placeholder": "Sorter etter",
+            "ascending": "Stigende",
+            "descending": "Synkende"
+        },
+        "days": {
+            "1": "1 dag",
+            "2": "2 dager",
+            "3": "3 dager",
+            "7": "7 dager",
+            "15": "15 dager"
+        },
+        "coins": {
+            "all": "Alle"
+        }
+    }
+}

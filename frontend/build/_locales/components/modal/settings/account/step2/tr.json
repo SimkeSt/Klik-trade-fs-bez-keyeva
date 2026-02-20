@@ -1,0 +1,1 @@
+{"header":{"title":"Şifrenizi onaylayın"},"body":{"form":[{"label":"Şifre","placeholder":"Şifrenizi girin","wrongPassword":"Hatalı şifre"}],"tooltip":{"showPassword":"Şifreyi göster","hidePassword":"Şifreyi gizle"}},"footer":{"cancelButton":"İptal","actionButton":"Sil"}}

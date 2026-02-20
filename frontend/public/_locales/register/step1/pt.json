@@ -1,0 +1,28 @@
+{
+    "subheadline": "Crie sua conta",
+    "form": {
+      "username": {
+        "label": "Nome de usuário",
+        "placeholder": "Digite seu nome de usuário"
+      },
+      "email": {
+        "label": "E-mail",
+        "placeholder": "Digite seu endereço de e-mail"
+      },
+      "continueButton": "Continuar",
+      "errors": {
+        "invalidUsername": "Digite um nome de usuário válido",
+        "invalidEmail": "Digite um endereço de e-mail válido",
+        "usernameExists": "Nome de usuário já existe",
+        "emailExists": "E-mail já existe",
+        "network": "Erro de rede"
+      }
+    },
+    "yesAccount": "Já possui uma conta?",
+    "loginButton": "Entrar",
+    "termsOfUse": {
+      "text": "* Ao se cadastrar, você concorda com nossos ",
+      "link": " Termos de Uso"
+    }
+  }
+  

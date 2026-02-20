@@ -1,0 +1,11 @@
+{
+    "header": {
+        "title": "Enhetsgrense overskredet"
+    },
+    "body": {
+        "text": "Du kan bare logge inn fra opptil 3 forskjellige enheter innenfor en 3-dagers periode.\nVennligst vent og prøv igjen senere, eller kontakt info@klik-trade.com."
+    },
+    "footer": {
+        "actionButton": "OK"
+    }
+}

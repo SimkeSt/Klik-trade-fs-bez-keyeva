@@ -1,0 +1,8 @@
+{
+    "headline": "Controlla la tua email",
+    "text": {
+        "beforeEmailInsert": "Abbiamo inviato un'e-mail a ",
+        "afterEmailInsert": " Segui le istruzioni inviate via e-mail per reimpostare la tua password."
+    },
+    "backButton": "Torna al login"
+}

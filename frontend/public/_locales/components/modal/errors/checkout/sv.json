@@ -1,0 +1,11 @@
+{
+    "header": {
+        "title": "Misslyckat köp"
+    },
+    "body": {
+        "text": "Det uppstod ett fel vid köpet. Vänligen försök igen."
+    },
+    "footer": {
+        "actionButton": "OK"
+    }
+}

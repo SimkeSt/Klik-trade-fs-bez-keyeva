@@ -1,0 +1,16 @@
+{
+    "subheadline": "Ange din e-postadress",
+    "form": {
+        "email": {
+            "label": "E-post",
+            "placeholder": "Ange din e-postadress"
+        },
+        "continueButton": "Fortsätt",
+        "errors": {
+            "invalidEmail": "Ange en giltig e-postadress",
+            "emailNotFound": "E-postadressen finns inte",
+            "network": "Nätverksfel"
+        }
+    },
+    "loginButton": "Logga in"
+}

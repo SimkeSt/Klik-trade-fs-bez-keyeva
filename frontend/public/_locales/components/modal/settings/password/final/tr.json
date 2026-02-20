@@ -1,0 +1,12 @@
+{
+    "header": {
+      "title": "Şifre değişti"
+    },
+    "body": {
+      "text": "Şifre başarıyla değiştirildi.\n Tekrar giriş yapmanız gerekecek."
+    },
+    "footer": {
+      "actionButton": "Giriş Yap"
+    }
+  }
+  

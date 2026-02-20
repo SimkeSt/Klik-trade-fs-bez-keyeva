@@ -1,0 +1,111 @@
+{
+    "userSettings": {
+        "title": "Impostazioni utente",
+        "myAccount": {
+            "title": "Il mio account",
+            "username": "Nome utente",
+            "email": "E-mail",
+            "defaultCurrency": "Valuta predefinita",
+            "dateJoined": "Data di registrazione"
+        },
+        "subscription": {
+            "title": "Abbonamento e acquisti",
+            "termsOfUse": "Termini d'uso",
+            "plan": "Piano di abbonamento",
+            "freePlan": "Prova",
+            "date": "Data di abbonamento",
+            "end": "Prossima data di fatturazione",
+            "updatePlanButton": "Aggiorna piano",
+            "getPremiumButton": "Ottieni Premium",
+            "cancelSubscriptionButton": "Annulla abbonamento"
+        },
+        "transactionHistory": {
+            "title": "Cronologia transazioni",
+            "table": {
+                "id": "ID",
+                "name": "Nome",
+                "date": "Data",
+                "amount": "Importo"
+            },
+            "plans": {
+                "1": "piano per 1 mese",
+                "2": "piano per 2 mesi",
+                "3": "piano per 3 mesi",
+                "4": "piano per 4 mesi",
+                "5": "piano per 5 mesi",
+                "6": "piano per 6 mesi",
+                "7": "piano per 7 mesi",
+                "8": "piano per 8 mesi",
+                "9": "piano per 9 mesi",
+                "10": "piano per 10 mesi",
+                "11": "piano per 11 mesi",
+                "12": "piano per 12 mesi"
+            },
+            "noTransactions": "Non hai effettuato transazioni.",
+            "report": "Report",
+            "dates": "Date delle transazioni",
+            "totalProcessed": "Totale elaborato",
+            "reportGenerated": "Report generato il"
+        },        
+        "security": {
+            "title": "Sicurezza",
+            "changePasswordButton": "Cambia password"
+        },
+        "editButton": "Modifica"
+    },
+    "websiteSettings": {
+        "title": "Impostazioni del sito",
+        "appearance": {
+            "title": "Aspetto",
+            "theme": {
+                "title": "Tema",
+                "light": "Chiaro",
+                "dark": "Scuro",
+                "system": "Sincronizza con il computer"
+            }
+        },
+        "language": {
+            "title": "Lingua",
+            "selectLanguage": {
+                "title": "Seleziona lingua",
+                "de": "Tedesco",
+                "en": "Inglese",
+                "es": "Spagnolo",
+                "fr": "Francese",
+                "it": "Italiano",
+                "no": "Norvegese",
+                "pl": "Polacco",
+                "pt": "Portoghese",
+                "fi": "Finlandese",
+                "sv": "Svedese",
+                "tr": "Turco",
+                "ru": "Russo",
+                "sr": "Serbo",
+                "ko": "Coreano"
+            }
+        }
+    },
+    "about": {
+        "title": "Informazioni",
+        "version": "Versione",
+        "supportEmail": "Supporto via e-mail",
+        "about": {
+            "label": "Su Klik-Trade",
+            "text": "Scopri di più su Klik-Trade e sulla nostra missione di fornire servizi innovativi e affidabili ai nostri utenti.",
+            "link": "Chi siamo"
+        },
+        "terms": {
+            "label": "Termini d'uso",
+            "text": "Consulta i nostri Termini d'uso per comprendere le istruzioni e le regole che governano l'uso della nostra piattaforma.",
+            "link": "Scopri di più"
+        },        
+        "faq": {
+            "label": "Domande frequenti",
+            "text": "Trova informazioni utili sui nostri servizi e scopri le risposte alle domande frequenti.",
+            "link": "Scopri di più"
+        },
+        "accountRemoval": "Rimozione account",
+        "accountRemovalText": "La rimozione dell'account significa che non sarà possibile ripristinarlo dopo questa azione.",
+        "accountRemovalButton": "Elimina account"
+    }
+}

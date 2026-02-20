@@ -1,0 +1,16 @@
+{
+    "subheadline": "Skriv inn e-posten din",
+    "form": {
+        "email": {
+            "label": "E-post",
+            "placeholder": "Skriv inn e-postadressen din"
+        },
+        "continueButton": "Fortsett",
+        "errors": {
+            "invalidEmail": "Vennligst skriv inn en gyldig e-postadresse",
+            "emailNotFound": "E-postadressen eksisterer ikke",
+            "network": "Nettverksfeil"
+        }
+    },
+    "loginButton": "Logg inn"
+}

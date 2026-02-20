@@ -1,0 +1,12 @@
+{
+    "header": {
+      "title": "Zmieniony adres e-mail"
+    },
+    "body": {
+      "text": "Adres e-mail został pomyślnie zmieniony."
+    },
+    "footer": {
+      "actionButton": "Zakończono"
+    }
+  }
+  

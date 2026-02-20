@@ -1,0 +1,1 @@
+{"subheadline":"이메일을 입력하세요","form":{"email":{"label":"이메일","placeholder":"이메일 주소를 입력하세요"},"continueButton":"계속","errors":{"invalidEmail":"올바른 이메일 주소를 입력하세요","emailNotFound":"이메일이 존재하지 않습니다","network":"네트워크 오류"}},"loginButton":"로그인"}

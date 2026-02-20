@@ -1,0 +1,25 @@
+{
+    "header": {
+        "title": "계획 수정"
+    },
+    "body": {
+        "form": [
+            {
+                "label": "가격 ID",
+                "placeholder": ""
+            },  
+            { 
+                "label": "계획 기간 (개월)",
+                "placeholder": ""
+            },
+            { 
+                "label": "가격 ($)",
+                "placeholder": ""
+            }
+        ]
+    },
+    "footer": {
+        "cancelButton": "취소",
+        "actionButton": "완료"
+    }
+}

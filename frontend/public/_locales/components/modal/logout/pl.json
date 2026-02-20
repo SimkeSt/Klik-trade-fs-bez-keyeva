@@ -1,0 +1,13 @@
+{
+    "header": {
+      "title": "Wylogowanie"
+    },
+    "body": {
+      "text": "Czy na pewno chcesz się wylogować?"
+    },
+    "footer": {
+      "cancelButton": "Anuluj",
+      "actionButton": "Wyloguj"
+    }
+  }
+  

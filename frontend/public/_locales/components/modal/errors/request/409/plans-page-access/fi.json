@@ -1,0 +1,11 @@
+{
+  "header": {
+      "title": "Nykyinen suunnitelma aktiivinen"
+  },
+  "body": {
+      "text": "Sinun täytyy peruuttaa nykyinen suunnitelmasi ennen uuden aloittamista."
+  },
+  "footer": {
+      "actionButton": "OK"
+  }
+}

@@ -1,0 +1,29 @@
+{
+    "header": {
+        "title": "Benutzer bearbeiten"
+    },
+    "body": {
+        "form": [
+            { 
+                "label": "Planlaufzeit (Monate)",
+                "placeholder": ""
+            },
+            { 
+                "label": "Bezahlter Betrag ($)",
+                "placeholder": ""
+            },
+            {
+                "label": "Rabatt",
+                "placeholder": ""
+            },
+            {
+                "label": "Gerätelimit zurücksetzen",
+                "placeholder": ""
+            }                     
+        ]
+    },
+    "footer": {
+        "cancelButton": "Abbrechen",
+        "actionButton": "Fertig"
+    }
+}

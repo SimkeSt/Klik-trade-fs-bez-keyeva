@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        @import url("https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400&display=swap");
+        
+        body {
+            font-family: "Ubuntu", "Arial", sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #f5f5f5;
+        }
+
+        .email-container,
+        .footer-container {
+            margin: auto auto;
+            padding: 25px;
+            max-width: 600px;
+        }
+
+        .email-container {
+            margin: 50px auto;
+            margin-bottom: 0;
+            background-color: #1e1e2f;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .logo {
+            max-width: 100%;
+        }
+
+        h1 {
+            color: #ced4da;
+            font-size: 2.5em;
+        }
+
+        p {
+            font-size: 15px;
+            color: #adb5bd;
+        }
+
+        .footer {
+            color: #6c757d;
+        }
+
+        .footer > * {
+            font-size: 14px;
+        }
+
+        .footer p {
+            text-align: center;
+            font-weight: lighter;
+        }
+
+        @media only screen and (max-width: 480px) {
+            .email-container,
+            .footer-container {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <table class="email-container" cellspacing="0" cellpadding="0">  
+        <tr style="padding-bottom: 50px">
+            <td class="header">
+                <img 
+                    class="logo compact" 
+                    src="http://127.0.0.1:8000/static/img/klik-trade_logo_dark_compact-48x48.png" 
+                    width="48"
+                    height="48"
+                    alt="Klik-Trade Logo"
+                >
+                <h1>
+                    Blog
+                </h1>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <h1 style="margin-top: 50px; text-align: center;">
+                    Unsubscribed Successfully!
+                </h1>
+                <p style="text-align: center;">
+                    You will no longer receive newsletter emails at {{ email }}.
+                </p>
+            </td>
+        </tr>
+    </table>
+    <table class="footer-container">
+        <tr>
+            <td class="footer">
+                <p>
+                    <span style="font-weight: bold;">
+                        Klik-Trade, Ltd.
+                    </span>
+                    <br>
+                    Winston Business Park
+                    <br>
+                    Sheffield S35 2PS, United Kingdom
+                </p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

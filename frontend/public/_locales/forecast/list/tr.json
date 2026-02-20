@@ -1,0 +1,14 @@
+{
+    "price": "Fiyat",
+    "predictions": {
+        "1": "1-Günlük Tahmin",
+        "2": "2-Günlük Tahmin",
+        "3": "3-Günlük Tahmin",
+        "7": "7-Günlük Tahmin",
+        "15": "15-Günlük Tahmin"
+    },
+    "detailsButton": "Detaylar",
+    "closeButton": "Kapat",
+    "unlockButton": "Kilidi Aç",
+    "disclaimer": "Reddiye: Bu içerik yalnızca genel bilgi amaçlıdır ve yatırım tavsiyesi değildir. Herhangi bir finansal karar vermeden önce profesyonel danışmanlık alın." 
+}

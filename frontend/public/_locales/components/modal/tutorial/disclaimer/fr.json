@@ -1,0 +1,11 @@
+{
+  "header": {
+    "title": "Avertissement"
+  },
+  "body": {
+    "text": "À mesure que nous avançons, veuillez noter que le contenu des prévisions est à titre informatif général et non des conseils en investissement. Il est recommandé de consulter un professionnel pour les décisions financières."
+  },
+  "footer": {
+    "actionButton": "Compris"
+  }
+}

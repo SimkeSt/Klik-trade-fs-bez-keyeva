@@ -1,0 +1,22 @@
+{
+    "header": {
+        "title": "Bekräfta ditt lösenord"
+    },
+    "body": {
+        "form": [
+            { 
+                "label": "Lösenord",
+                "placeholder": "Ange ditt lösenord",
+                "wrongPassword": "Fel lösenord"
+            }
+        ],
+        "tooltip": {
+            "showPassword": "Visa lösenord",
+            "hidePassword": "Dölj lösenord"
+        }
+    },
+    "footer": {
+        "cancelButton": "Avbryt",
+        "actionButton": "Radera"
+    }
+}

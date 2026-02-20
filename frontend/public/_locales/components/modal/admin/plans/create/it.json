@@ -1,0 +1,26 @@
+{
+    "header": {
+      "title": "Creazione del piano"
+    },
+    "body": {
+      "form": [
+        {
+          "label": "ID prezzo",
+          "placeholder": ""
+        },      
+        {
+          "label": "Durata del piano (in mesi)",
+          "placeholder": ""
+        },
+        {
+          "label": "Prezzo ($)",
+          "placeholder": ""
+        }
+      ]
+    },
+    "footer": {
+      "cancelButton": "Annulla",
+      "actionButton": "Crea"
+    }
+  }
+  

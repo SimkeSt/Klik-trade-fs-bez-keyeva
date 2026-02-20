@@ -1,0 +1,11 @@
+{
+  "header": {
+      "title": "Plano Atual Ativo"
+  },
+  "body": {
+      "text": "Você precisa cancelar seu plano atual antes de prosseguir com um novo."
+  },
+  "footer": {
+      "actionButton": "OK"
+  }
+}

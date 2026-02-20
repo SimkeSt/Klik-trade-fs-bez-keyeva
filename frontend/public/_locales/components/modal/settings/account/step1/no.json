@@ -1,0 +1,12 @@
+{
+    "header": {
+        "title": "Fjerning av konto"
+    },
+    "body": {
+        "text": "Er du sikker på at du vil fortsette? Denne handlingen kan ikke angres!"
+    },
+    "footer": {
+        "cancelButton": "Avbryt",
+        "actionButton": "Fortsett"
+    }
+}

@@ -1,0 +1,37 @@
+{
+    "header": {
+        "title": "Create Post"
+    },
+    "body": {
+        "form": [
+            { 
+                "label": "Category",
+                "placeholder": ""
+            },
+            {
+                "label": "Background image",
+                "placeholder": ""
+            },
+            { 
+                "label": "Title",
+                "placeholder": ""
+            },
+            { 
+                "label": "Short description",
+                "placeholder": ""
+            },
+            {
+                "label": "Media",
+                "placeholder": ""
+            },
+            {
+                "label": "Content",
+                "placeholder": ""
+            }
+        ]
+    },
+    "footer": {
+        "cancelButton": "Cancel",
+        "actionButton": "Create"
+    }
+}

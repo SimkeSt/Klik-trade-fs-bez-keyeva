@@ -1,0 +1,27 @@
+{
+    "views": {
+        "list": "Liste",
+        "graph": "Graphique"
+    },
+    "infoLabel": {
+        "title": "Dernière mise à jour :",
+        "now": "À l'instant"
+    },
+    "select": {
+        "sort": {
+            "placeholder": "Trier par",
+            "ascending": "Croissant",
+            "descending": "Décroissant"
+        },
+        "days": {
+            "1": "1 jour",
+            "2": "2 jours",
+            "3": "3 jours",
+            "7": "7 jours",
+            "15": "15 jours"
+        },
+        "coins": {
+            "all": "Toutes"
+        }
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "header": {
+    "title": "Muokkaa käyttäjää"
+  },
+  "body": {
+    "form": [
+      {
+        "label": "Suunnitelman kesto (kuukaudet)",
+        "placeholder": ""
+      },
+      {
+        "label": "Maksettu summa ($)",
+        "placeholder": ""
+      },
+      {
+        "label": "Alennus",
+        "placeholder": ""
+      },
+      {
+        "label": "Nollaa laitelimitti",
+        "placeholder": ""
+      }    
+    ]
+  },
+  "footer": {
+    "cancelButton": "Peruuta",
+    "actionButton": "Valmis"
+  }
+}

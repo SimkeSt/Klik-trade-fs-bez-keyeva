@@ -1,0 +1,12 @@
+{
+    "header": {
+        "title": "Radera plan"
+    },
+    "body": {
+        "text": "Är du säker på att du vill radera den här planen?"
+    },
+    "footer": {
+        "cancelButton": "Avbryt",
+        "actionButton": "Radera"
+    }
+}

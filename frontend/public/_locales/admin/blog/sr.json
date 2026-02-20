@@ -1,0 +1,13 @@
+{
+    "table": {
+        "title": "Објаве",
+        "subscribers": "Претплатници:",
+        "postTitle": "Наслов",
+        "postAuthor": "Аутор",
+        "postCategory": "Категорија",
+        "postDate": "Датум",
+        "actions": "Акције",
+        "createPostButton": "Креирај Објаву",
+        "noPosts": "Нема блог објава."
+    }
+}

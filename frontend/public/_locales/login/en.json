@@ -1,0 +1,28 @@
+{
+    "title": "Log In",
+    "headline": "Welcome to Klik-Trade",
+    "subheadline": "Log into your Account",
+    "form": {
+        "username": {
+            "label": "Username",
+            "placeholder": "Type your username"
+        },
+        "password": {
+            "label": "Password",
+            "placeholder": "Type your password"
+        },
+        "loginButton": "Login",
+        "tooltip": {
+            "showPassword": "Show password",
+            "hidePassword": "Hide password"
+        },
+        "errors": {
+            "invalidCredentials": "Invalid username or password",
+            "network": "Network error"
+        }
+    },
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "signupButton": "Sign up",
+    "termsOfUse": "Terms of Use"
+}

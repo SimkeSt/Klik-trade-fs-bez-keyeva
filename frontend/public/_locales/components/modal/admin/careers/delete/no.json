@@ -1,0 +1,13 @@
+{
+    "header": {
+      "title": "Slett stilling"
+    },
+    "body": {
+      "text": "Er du sikker på at du vil slette denne stillingen?"
+    },
+    "footer": {
+      "cancelButton": "Avbryt",
+      "actionButton": "Slett"
+    }
+  }
+  

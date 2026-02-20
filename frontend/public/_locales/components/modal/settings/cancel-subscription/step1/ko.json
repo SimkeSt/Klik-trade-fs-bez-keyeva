@@ -1,0 +1,12 @@
+{
+    "header": {
+        "title": "구독 취소"
+    },
+    "body": {
+        "text": "구독을 취소하시겠습니까?"
+    },
+    "footer": {
+        "cancelButton": "계획 유지",
+        "actionButton": "구독 취소"
+    }
+}

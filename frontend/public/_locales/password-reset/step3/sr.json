@@ -1,0 +1,27 @@
+{
+    "subheadline": "Унесите вашу нову лозинку",
+    "form": {
+        "newPassword": {
+            "label": "Нова лозинка",
+            "placeholder": "Унесите вашу нову лозинку"
+        },
+        "confirmNewPassword": {
+            "label": "Потврда нове лозинке",
+            "placeholder": "Поново унесите вашу нову лозинку"
+        },
+        "doneButton": "Завршено",
+        "tooltip": {
+            "showPassword": "Прикажи лозинку",
+            "hidePassword": "Сакриј лозинку"
+        },   
+        "errors": {
+            "passwordEmpty": "Молимо унесите лозинку",
+            "passwordNoCharacter": "Лозинка мора имати барем 8 карактера",
+            "passwordNoNumber": "Лозинка мора садржати барем један број",
+            "passwordNoSpecialCharacter": "Лозинка мора садржати барем један специјални карактер",
+            "confirmPasswordEmpty": "Молимо потврдите лозинку",
+            "passwordsNoMatch": "Лозинке се не подударају",
+            "network": "Мрежна грешка"
+        }
+    }
+}

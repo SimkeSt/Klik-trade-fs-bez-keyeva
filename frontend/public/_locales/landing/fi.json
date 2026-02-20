@@ -1,0 +1,57 @@
+{
+    "title": "Avaa huomisen voitot tänään Klik Trade - Aloita ilmaiseksi tänään",
+    "headline": {
+        "text": "Porttisi menestykseen\nkryptovaluuttamarkkinoilla!",
+        "highlight": "menestykseen"
+    },
+    "liveForecast": {
+        "label": "Live-ennuste",
+        "daysButtonGroup": {
+            "1": "1 päivä",
+            "2": "2 päivää",
+            "3": "3 päivää",
+            "7": "7 päivää",
+            "15": "15 päivää"
+        },
+        "watermark": "Klik-Trade AI:n tukema"
+    },   
+    "sections": {
+        "hero": [
+            {
+                "title": {
+                    "text": "Voimakkaat tekoälyn näkemykset",
+                    "highlight": "Voimakkaat"
+                },
+                "infiniteTextScroll": {
+                    "right": "Tarkat ennusteet",
+                    "left": "Tietoiset päätökset"
+                },
+                "description": "Tee kryptovaluuttapelaamisestasi huipputasoa Klik-Traden tekoälyn näkemyksillä. Kokea älykkäämmät päätökset, alhaisemmat riskit, täydellinen ajoitus ja vaivaton diversifiointi edistyneillä ennusteillamme."
+            },            
+            {
+                "title": "Kumppaniohjelma",
+                "subtitle": "Ansaitse auttaessasi muita menestymään"
+            }
+        ],
+        "reviews": {
+            "title": "Käyttäjiltämme",
+            "comments": {
+                "James D.": "If you need a tool that can give you a reliable advise on your crypto trades, then Klik-trade might just be the one for you. It’s worth a shot especially the upgraded version!",
+                "Natalie D.": "As a newbie, Klik-Trade's insights guided me, ensuring informed decisions. The affiliate program adds extra income—so glad I found this service!",
+                "Juliya P.": "Klik-Trade is the best crypto service I've tried. Accurate predictions, great support, and a seamless affiliate program. I'm thrilled with the results!"
+            }
+        },
+        "benefits": {
+            "title": "Tutustu\nKlik-Trade-tilin etuihin",
+            "list": {
+                "faChartLine": "Käytä tekoälyn tarjoamia sijoitusnäkemyksiä tehdäksesi älykkäämpiä sijoituspäätöksiä",
+                "faLightbulb": "Hyödynnä intuitiivista ja käyttäjäystävällistä alustaamme, joka on suunniteltu tarpeitasi varten",
+                "faMoneyCheckAlt": "Ansaitse passiivisia tuloja Klik-Trade:n kumppanuusohjelman kautta"
+            }
+        },
+        "notify": "Unelmoi suuresti, aloita tänään."
+    },
+    "buttons": {
+        "register": "Aloita"
+    }
+}

@@ -1,0 +1,1 @@
+{"header":{"title":"Redigera plan"},"body":{"form":[{"label":"Pris-ID","placeholder":""},{"label":"Planens varaktighet (i månader)","placeholder":""},{"label":"Pris ($)","placeholder":""}]},"footer":{"cancelButton":"Avbryt","actionButton":"Slutför"}}

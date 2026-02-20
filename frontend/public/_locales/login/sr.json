@@ -1,0 +1,28 @@
+{
+    "title": "Пријава",
+    "headline": "Добродошли на Klik-Trade",
+    "subheadline": "Пријавите се на свој налог",
+    "form": {
+        "username": {
+            "label": "Корисничко име",
+            "placeholder": "Унесите ваше корисничко име"
+        },        
+        "password": {
+            "label": "Лозинка",
+            "placeholder": "Унесите вашу лозинку"
+        },
+        "loginButton": "Пријава",
+        "tooltip": {
+            "showPassword": "Прикажи лозинку",
+            "hidePassword": "Сакриј лозинку"
+        },
+        "errors": {
+            "invalidCredentials": "Неважеће корисничко име или лозинка",
+            "network": "Мрежна грешка"
+        }        
+    },
+    "forgotPassword": "Заборављена лозинка?",
+    "noAccount": "Немате налог?",
+    "signupButton": "Региструјте се",
+    "termsOfUse": "Услови коришћења"
+}

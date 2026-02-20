@@ -1,0 +1,278 @@
+.btn {
+    border-width: $border-thick;
+    border: none;
+    position: relative;
+    overflow: hidden;
+    margin: 4px 1px;
+    border-radius: $border-radius-lg;
+    cursor: pointer;
+    transition: 0.25s ease;
+
+    @include btn-styles($default, $default-states);
+
+
+    &:disabled,
+    &[disabled],
+    &.disabled {
+        @include opacity(0.5);
+        pointer-events: none;
+    }
+
+    &:active,
+    &.active,
+    .open > &.dropdown-toggle {
+        @include box-shadow(none);
+        outline: 0 !important;
+    }
+
+    .badge {
+        margin: 0;
+    }
+
+    .premium-badge {
+        position: absolute;
+        z-index: 1;
+        padding: 2px 4px;
+        top: 4px;
+        right: 4px;
+        text-transform: uppercase;
+        font-size: 8px;
+        border-radius: $border-radius-sm;
+        color: black;
+        background-color: gold;
+    }
+
+    &.btn-icon {
+        height: $icon-size-regular;
+        min-width: $icon-size-regular;
+        width: $icon-size-regular;
+        padding: 0;
+        font-size: $icon-font-size-regular;
+        overflow: hidden;
+        position: relative;
+        line-height: normal;
+
+        &.btn-simple {
+            padding: 0;
+        }
+
+        &.btn-sm {
+            height: $icon-size-sm;
+            min-width: $icon-size-sm;
+            width: $icon-size-sm;
+
+            .fa,
+            .far,
+            .fas {
+                font-size: $icon-font-size-sm;
+            }
+        }
+
+        &.btn-lg {
+            height: $icon-size-lg;
+            min-width: $icon-size-lg;
+            width: $icon-size-lg;
+            font-size: $icon-font-size-lg;
+        }
+
+        &:not(.btn-footer) .fa,
+        &:not(.btn-footer) .far,
+        &:not(.btn-footer) .fas {
+            position: absolute;
+            font-size: 1em;
+            top: 50%;
+            left: 50%;
+            transform: translate(-12px, -12px);
+            line-height: 1.5626rem;
+            width: 24px;
+        }
+    }
+
+    span {
+        position: relative;
+        display: block;
+    }
+
+    &.btn-link.dropdown-toggle {
+        color: $dark-gray;
+    }
+
+    &.dropdown-toggle:after {
+        margin-left: 30px !important;
+    }
+}
+
+.btn-close {
+    background-image: var(--btn-close-icon);
+}
+
+.btn-primary {
+    background: $primary;
+    font-weight: 500;
+    box-shadow: none !important;
+    color: $white !important;
+
+    &:active:not(.no-focus),
+    &.active:not(.no-focus) {
+        background: #0fadcc !important;
+        &:hover {
+            background: #0fadcc !important;
+        }
+    }
+}
+
+
+.btn-secondary {
+    background: rgba($secondary, 0.9) !important;
+    font-weight: 500;
+
+    &:hover {
+        background: $secondary !important;
+    }
+}
+
+.btn-success {
+    background: rgba($success-strong, 0.9);
+    font-weight: 500;
+    &:hover {
+        background: $success-strong;
+    }
+}
+.btn-info {
+    @include btn-styles($primary-states, $primary);
+}
+.btn-warning {
+    @include btn-styles($warning, $warning-states);
+    &:not(:disabled):not(.disabled):active {
+        color: $white;
+    }
+}
+.btn-danger {
+    background: rgba($danger, 0.9);
+    font-weight: 500;
+    &:hover:not(.no-focus) {
+        background: $danger;
+    }
+}
+.btn-neutral {
+    @include btn-styles($white, $white);
+}
+
+.btn-simple {
+    border: $border;
+    border-color: $default;
+    box-shadow: none;
+    padding: $padding-btn-vertical - 1 $padding-round-horizontal - 1;
+    background-color: $transparent-bg;
+}
+.btn-light,
+.btn-light > * {
+    color: $black;
+    background: $white !important;
+    // font-weight: 500;
+
+    &:hover,
+    &:focus,
+    &:active {
+        color: $black !important;
+        background: $white !important;
+    }
+}
+
+.btn:not(:disabled):not(.disabled):active,
+.btn:not(:disabled):not(.disabled).active {
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.btn-link {
+    border: $none;
+    box-shadow: none;
+    padding: $padding-base-vertical $padding-base-horizontal;
+    background: transparent !important;
+    color: var(--text-color) !important;
+    font-weight: $font-weight-bold;
+
+    &:hover {
+        color: var(--text-color) !important;
+        box-shadow: none !important;
+        transform: none !important;
+    }
+}
+
+.btn-lg {
+    @include btn-size(
+        $btn-padding-y-lg,
+        $btn-padding-x-lg,
+        $font-size-base,
+        $border-radius-lg
+    );
+}
+.btn-sm {
+    @include btn-size(
+        $btn-padding-y-sm,
+        $btn-padding-x-sm,
+        $font-size-base,
+        $border-radius-sm
+    );
+}
+
+.btn-wd {
+    min-width: 140px;
+}
+.btn-group.select {
+    width: 100%;
+}
+
+.btn-group {
+    .btn.active {
+        box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+        transform: translateY(-1px);
+        -webkit-transform: translateY(-1px);
+    }
+}
+
+.btn-group.select .btn {
+    text-align: left;
+}
+.btn-group.select .caret {
+    position: absolute;
+    top: 50%;
+    margin-top: -1px;
+    right: 8px;
+}
+
+.btn-group .btn.active {
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+    transform: translateY(-1px);
+    -webkit-transform: translateY(-1px);
+}
+
+.btn-round {
+    border-width: $border-thin;
+    border-radius: $btn-round-radius;
+
+    &.btn-simple {
+        padding: $padding-btn-vertical - 1 $padding-round-horizontal - 1;
+    }
+}
+
+.no-caret {
+    &.dropdown-toggle::after {
+        display: none;
+    }
+}
+
+.btn-secondary:not(:disabled):not(.disabled):active,
+.btn-secondary:not(:disabled):not(.disabled).active,
+.show > .btn-secondary.dropdown-toggle {
+    color: $white;
+}
+
+.btn-group label.btn.active {
+    transform: translateY(0);
+    -webkit-transform: translateY(0);
+}
+
+.btn + .btn {
+    margin-left: 5px;
+}

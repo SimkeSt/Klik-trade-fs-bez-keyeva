@@ -1,0 +1,17 @@
+{
+    "subheadline": "Digite seu e-mail",
+    "form": {
+      "email": {
+        "label": "E-mail",
+        "placeholder": "Digite seu endereço de e-mail"
+      },
+      "continueButton": "Continuar",
+      "errors": {
+        "invalidEmail": "Por favor, insira um endereço de e-mail válido",
+        "emailNotFound": "E-mail não encontrado",
+        "network": "Erro de rede"
+      }
+    },
+    "loginButton": "Entrar"
+  }
+  

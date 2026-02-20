@@ -1,0 +1,22 @@
+{
+    "header": {
+        "title": "Bekreft ditt passord"
+    },
+    "body": {
+        "form": [
+            { 
+                "label": "Passord",
+                "placeholder": "Skriv inn passordet ditt",
+                "wrongPassword": "Feil passord"
+            }
+        ],
+        "tooltip": {
+            "showPassword": "Vis passord",
+            "hidePassword": "Skjul passord"
+        }
+    },
+    "footer": {
+        "cancelButton": "Avbryt",
+        "actionButton": "Slett"
+    }
+}

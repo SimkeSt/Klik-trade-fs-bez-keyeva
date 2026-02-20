@@ -1,0 +1,41 @@
+{
+    "title": "Piani",
+    "headline": "Piani Premium di Klik-Trade",
+    "benefits": {
+        "title": "Cosa ottengo con un account Premium Klik-Trade?",
+        "list": [
+            "Funzionalità Premium Avanzate",
+            "Fino a 15 giorni di Previsioni Premium",
+            "Errore di margine ±3%",
+            "Supporto Premium"
+        ]
+    },
+    "card": {
+        "subscribeButton": "Abbonati",
+        "saveLabel": "Risparmio",
+        "mostPopularBadge": "Più Popolare"
+    },
+    "checkout": {
+        "title": "Dettagli",
+        "selectedPlan": "Piano Selezionato",
+        "planPrice": "Prezzo del Piano",
+        "backButton": "Indietro",
+        "checkoutButton": "Acquista",
+        "processingButton": "Elaborazione...",
+        "durations": {
+            "1": "1 mese",
+            "2": "2 mesi",
+            "3": "3 mesi",
+            "4": "4 mesi",
+            "5": "5 mesi",
+            "6": "6 mesi",
+            "7": "7 mesi",
+            "8": "8 mesi",
+            "9": "9 mesi",
+            "10": "10 mesi",
+            "11": "11 mesi",
+            "12": "12 mesi"
+        }
+    }
+}
+

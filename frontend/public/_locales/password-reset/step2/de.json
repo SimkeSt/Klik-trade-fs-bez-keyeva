@@ -1,0 +1,8 @@
+{
+    "headline": "Überprüfen Sie Ihre E-Mail",
+    "text": {
+        "beforeEmailInsert": "Wir haben eine E-Mail an ",
+        "afterEmailInsert": " gesendet. Bitte folgen Sie den Anweisungen in der E-Mail, um Ihr Passwort zurückzusetzen."
+    },
+    "backButton": "Zurück zur Anmeldung"
+}

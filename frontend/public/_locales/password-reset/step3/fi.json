@@ -1,0 +1,28 @@
+{
+    "subheadline": "Syötä uusi salasanasi",
+    "form": {
+      "newPassword": {
+        "label": "Uusi salasana",
+        "placeholder": "Kirjoita uusi salasana"
+      },
+      "confirmNewPassword": {
+        "label": "Vahvista uusi salasana",
+        "placeholder": "Kirjoita uusi salasana uudelleen"
+      },
+      "doneButton": "Valmis",
+      "tooltip": {
+        "showPassword": "Näytä salasana",
+        "hidePassword": "Piilota salasana"
+      },
+      "errors": {
+        "passwordEmpty": "Täytä salasana",
+        "passwordNoCharacter": "Salasanassa on oltava vähintään 8 merkkiä",
+        "passwordNoNumber": "Salasanassa on oltava vähintään yksi numero",
+        "passwordNoSpecialCharacter": "Salasanassa on oltava vähintään yksi erikoismerkki",
+        "confirmPasswordEmpty": "Kirjoita salasana uudelleen",
+        "passwordsNoMatch": "Salasanat eivät täsmää",
+        "network": "Verkkovirhe"
+      }
+    }
+  }
+  

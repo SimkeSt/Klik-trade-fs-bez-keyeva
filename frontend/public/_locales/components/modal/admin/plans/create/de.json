@@ -1,0 +1,25 @@
+{
+    "header": {
+        "title": "Plan erstellen"
+    },
+    "body": {
+        "form": [
+            {
+                "label": "Preis-ID",
+                "placeholder": ""
+            },            
+            { 
+                "label": "Planlaufzeit (Monate)",
+                "placeholder": ""
+            },
+            { 
+                "label": "Preis ($)",
+                "placeholder": ""
+            }
+        ]
+    },
+    "footer": {
+        "cancelButton": "Abbrechen",
+        "actionButton": "Erstellen"
+    }
+}

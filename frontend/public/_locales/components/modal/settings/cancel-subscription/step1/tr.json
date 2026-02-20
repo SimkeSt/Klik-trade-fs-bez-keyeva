@@ -1,0 +1,12 @@
+{
+    "header": {
+        "title": "Aboneliği İptal Et"
+    },
+    "body": {
+        "text": "Aboneliğinizi iptal etmek istediğinizden emin misiniz?"
+    },
+    "footer": {
+        "cancelButton": "Planı Tut",
+        "actionButton": "Aboneliği İptal Et"
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "price": "Preis",
+    "predictions": {
+        "1": "1-Tagesprognose",
+        "2": "2-Tagesprognose",
+        "3": "3-Tagesprognose",
+        "7": "7-Tagesprognose",
+        "15": "15-Tagesprognose"
+    },
+    "detailsButton": "Details",
+    "closeButton": "Schließen",
+    "unlockButton": "Freischalten",
+    "disclaimer": "Haftungsausschluss: Dieser Inhalt dient nur allgemeinen Informationszwecken und stellt keine Anlageberatung dar. Konsultieren Sie vor finanziellen Entscheidungen einen Fachmann."
+}

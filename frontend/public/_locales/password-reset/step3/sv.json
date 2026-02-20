@@ -1,0 +1,27 @@
+{
+    "subheadline": "Ange ditt nya lösenord",
+    "form": {
+        "newPassword": {
+            "label": "Nytt lösenord",
+            "placeholder": "Ange ditt nya lösenord"
+        },
+        "confirmNewPassword": {
+            "label": "Bekräfta nytt lösenord",
+            "placeholder": "Ange ditt nya lösenord igen"
+        },
+        "doneButton": "Klart",
+        "tooltip": {
+            "showPassword": "Visa lösenord",
+            "hidePassword": "Dölj lösenord"
+        },
+        "errors": {
+            "passwordEmpty": "Var god ange ett lösenord",
+            "passwordNoCharacter": "Lösenordet måste vara minst 8 tecken långt",
+            "passwordNoNumber": "Lösenordet måste innehålla minst en siffra",
+            "passwordNoSpecialCharacter": "Lösenordet måste innehålla minst ett specialtecken",
+            "confirmPasswordEmpty": "Var god bekräfta lösenordet",
+            "passwordsNoMatch": "Lösenorden matchar inte",
+            "network": "Nätverksfel"
+        }
+    }
+}

@@ -1,0 +1,1 @@
+{"header":{"title":"Confirme sua senha"},"body":{"form":[{"label":"Senha","placeholder":"Digite sua senha","wrongPassword":"Senha incorreta"}],"tooltip":{"showPassword":"Mostrar senha","hidePassword":"Ocultar senha"}},"footer":{"cancelButton":"Cancelar","actionButton":"Excluir"}}

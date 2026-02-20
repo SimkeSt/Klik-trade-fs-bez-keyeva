@@ -1,0 +1,23 @@
+{
+    "header": {
+      "title": "Potwierdź hasło"
+    },
+    "body": {
+      "form": [
+        {
+          "label": "Hasło",
+          "placeholder": "Wprowadź swoje hasło",
+          "wrongPassword": "Błędne hasło"
+        }
+      ],
+      "tooltip": {
+        "showPassword": "Pokaż hasło",
+        "hidePassword": "Ukryj hasło"
+      }
+    },
+    "footer": {
+      "cancelButton": "Anuluj",
+      "actionButton": "Usuń"
+    }
+  }
+  

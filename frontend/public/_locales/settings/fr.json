@@ -1,0 +1,111 @@
+{
+    "userSettings": {
+        "title": "Paramètres utilisateur",
+        "myAccount": {
+            "title": "Mon compte",
+            "username": "Nom d'utilisateur",
+            "email": "E-mail",
+            "defaultCurrency": "Devise par défaut",
+            "dateJoined": "Date d'inscription"
+        },
+        "subscription": {
+            "title": "Abonnement et achats",
+            "termsOfUse": "Conditions d'utilisation",
+            "plan": "Plan d'abonnement",
+            "freePlan": "Essai",
+            "date": "Date d'abonnement",
+            "end": "Prochaine date de facturation",
+            "updatePlanButton": "Mettre à jour le plan",
+            "getPremiumButton": "Obtenir Premium",
+            "cancelSubscriptionButton": "Annuler l'abonnement"
+        },
+        "transactionHistory": {
+            "title": "Historique des transactions",
+            "table": {
+                "id": "ID",
+                "name": "Nom",
+                "date": "Date",
+                "amount": "Montant"
+            },
+            "plans": {
+                "1": "Plan d'1 mois",
+                "2": "Plan de 2 mois",
+                "3": "Plan de 3 mois",
+                "4": "Plan de 4 mois",
+                "5": "Plan de 5 mois",
+                "6": "Plan de 6 mois",
+                "7": "Plan de 7 mois",
+                "8": "Plan de 8 mois",
+                "9": "Plan de 9 mois",
+                "10": "Plan de 10 mois",
+                "11": "Plan de 11 mois",
+                "12": "Plan de 12 mois"
+            },
+            "noTransactions": "Vous n'avez encore effectué aucune transaction.",
+            "report": "Rapport",
+            "dates": "Dates de transaction",
+            "totalProcessed": "Total traité",
+            "reportGenerated": "Rapport généré le"
+        },
+        "security": {
+            "title": "Sécurité",
+            "changePasswordButton": "Changer le mot de passe"
+        },
+        "editButton": "Modifier"
+    },
+    "websiteSettings": {
+        "title": "Paramètres du site web",
+        "appearance": {
+            "title": "Apparence",
+            "theme": {
+                "title": "Thème",
+                "light": "Clair",
+                "dark": "Sombre",
+                "system": "Utiliser les paramètres du système"
+            }
+        },
+        "language": {
+            "title": "Langue",
+            "selectLanguage": {
+                "title": "Sélectionnez une langue",
+                "de": "Allemand",
+                "en": "Anglais",
+                "es": "Espagnol",
+                "fr": "Français",
+                "it": "Italien",
+                "no": "Norvégien",
+                "pl": "Polonais",
+                "pt": "Portugais",
+                "fi": "Finnois",
+                "sv": "Suédois",
+                "tr": "Turc",
+                "ru": "Russe",
+                "sr": "Serbe",
+                "ko": "Coréen"
+            }
+        }
+    },
+    "about": {
+        "title": "Informations",
+        "version": "Version",
+        "supportEmail": "E-mail de support",
+        "about": {
+            "label": "À propos de Klik-Trade",
+            "text": "Apprenez-en davantage sur Klik-Trade et notre mission de fournir des services innovants et fiables à nos utilisateurs.",
+            "link": "À propos de nous"
+        },
+        "terms": {
+            "label": "Conditions d'utilisation",
+            "text": "Consultez nos Conditions d'utilisation pour comprendre les lignes directrices et règles régissant l'utilisation de notre plateforme.",
+            "link": "En savoir plus"
+        },
+        "faq": {
+            "label": "FAQ",
+            "text": "Trouvez des informations utiles sur nos services et découvrez des réponses à des questions fréquemment posées.",
+            "link": "En savoir plus"
+        },
+        "accountRemoval": "Suppression de compte",
+        "accountRemovalText": "Supprimer votre compte signifie que vous ne pourrez pas le récupérer après avoir effectué cette action.",
+        "accountRemovalButton": "Supprimer le compte"
+    }
+}

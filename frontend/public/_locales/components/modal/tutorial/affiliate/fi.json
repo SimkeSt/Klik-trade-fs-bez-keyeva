@@ -1,0 +1,24 @@
+{
+  "steps": [
+    {
+      "disableBeacon": true,
+      "target": "#total-earnings",
+      "content": "Näet kokonaistulosi täältä, kun jaat affiliate-linkkisi",
+      "placement": "right"
+    },
+    {
+      "target": "#to-be-paid",
+      "content": "Seuraa maksamattomien summien määrää - ansiosi, jotka ovat käsittelyvaiheessa",
+      "placement": "right"
+    },
+    {
+      "target": "#referal-count",
+      "content": "Pysy kärryillä siitä, kuinka moni henkilö on rekisteröitynyt affiliate-linkkisi kautta",
+      "placement": "right"
+    }
+  ],
+  "buttons": {
+    "next": "Seuraava",
+    "last": "Valmis"
+  }
+}

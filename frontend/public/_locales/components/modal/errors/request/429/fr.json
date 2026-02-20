@@ -1,0 +1,11 @@
+{
+  "header": {
+    "title": "Limite d'appareils dépassée"
+  },
+  "body": {
+    "text": "Vous ne pouvez vous connecter que depuis jusqu'à 3 appareils différents sur une période de 3 jours.\nVeuillez patienter et réessayer ultérieurement ou contacter info@klik-trade.com."
+  },
+  "footer": {
+    "actionButton": "OK"
+  }
+}

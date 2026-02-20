@@ -1,0 +1,58 @@
+{
+    "title": "Sblocca i profitti di domani oggi con Klik-Trade - Inizia gratuitamente oggi",
+    "headline": {
+      "text": "Il tuo pass per il successo\nnel mercato delle criptovalute!",
+      "highlight": "successo"
+    },
+    "liveForecast": {
+        "label": "Previsioni Live",
+        "daysButtonGroup": {
+            "1": "1 giorno",
+            "2": "2 giorni",
+            "3": "3 giorni",
+            "7": "7 giorni",
+            "15": "15 giorni"
+        },
+        "watermark": "Alimentato da Klik-Trade AI"
+    },
+    "sections": {
+      "hero": [
+        {
+          "title": {
+              "text": "Intuizioni AI Potenti",
+              "highlight": "Potenti"
+          },
+          "infiniteTextScroll": {
+              "right": "Previsioni accurate",
+              "left": "Decisioni informate"
+          },
+          "description": "Migliora il tuo gioco crypto con le intuizioni AI di Klik-Trade. Sperimenta decisioni più intelligenti, rischi più bassi, tempistiche perfette e diversificazione senza sforzo con le nostre previsioni avanzate."
+        },      
+        {
+          "title": "Programma di Affiliazione",
+          "subtitle": "Guadagna aiutando gli altri a avere successo"
+        }
+      ],
+      "reviews": {
+        "title": "Dai nostri utenti",
+        "comments": {
+            "James D.": "If you need a tool that can give you a reliable advise on your crypto trades, then Klik-trade might just be the one for you. It’s worth a shot especially the upgraded version!",
+            "Natalie D.": "As a newbie, Klik-Trade's insights guided me, ensuring informed decisions. The affiliate program adds extra income—so glad I found this service!",
+            "Juliya P.": "Klik-Trade is the best crypto service I've tried. Accurate predictions, great support, and a seamless affiliate program. I'm thrilled with the results!"
+        }
+      },
+      "benefits": {
+        "title": "Scopri i vantaggi\n dell'account Klik-Trade",
+        "list": {
+          "faChartLine": "Accedi a previsioni d'investimento alimentate da AI per decisioni d'investimento più intelligenti",
+          "faLightbulb": "Approfitta della nostra piattaforma intuitiva e personalizzata per l'utente, progettata pensando a te",
+          "faMoneyCheckAlt": "Guadagna un reddito passivo tramite\nil programma di affiliazione Klik-Trade"
+        }
+      },
+      "notify": "Sogna in grande, inizia oggi."
+    },
+    "buttons": {
+      "register": "Inizia"
+    }
+  }
+  

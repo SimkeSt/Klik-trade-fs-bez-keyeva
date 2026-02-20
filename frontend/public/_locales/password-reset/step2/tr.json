@@ -1,0 +1,8 @@
+{
+    "headline": "E-postanızı kontrol edin",
+    "text": {
+        "beforeEmailInsert": "Size bir e-posta gönderdik: ",
+        "afterEmailInsert": " Lütfen şifrenizi sıfırlamak için e-postada gönderilen talimatları takip edin."
+    },
+    "backButton": "Girişe Geri Dön"
+}

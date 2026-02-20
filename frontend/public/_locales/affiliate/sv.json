@@ -1,0 +1,12 @@
+{
+    "greet": {
+        "morning": "God morgon",
+        "noon": "God dag",
+        "night": "God kväll"
+    },
+    "totalEarnings": "Totala intäkter",
+    "referalCount": "Henvisningar",
+    "toBePaid": "Att betala",
+    "shareLinkText": "Dela din partnerlänk",
+    "benefit": "Du tjänar $5 för varje rekommenderad person."
+}

@@ -1,0 +1,17 @@
+{
+    "subheadline": "Syötä sähköpostiosoitteesi",
+    "form": {
+      "email": {
+        "label": "Sähköposti",
+        "placeholder": "Kirjoita sähköpostiosoitteesi"
+      },
+      "continueButton": "Jatka",
+      "errors": {
+        "invalidEmail": "Syötä kelvollinen sähköpostiosoite",
+        "emailNotFound": "Sähköpostia ei löydy",
+        "network": "Verkkovirhe"
+      }
+    },
+    "loginButton": "Kirjaudu sisään"
+  }
+  

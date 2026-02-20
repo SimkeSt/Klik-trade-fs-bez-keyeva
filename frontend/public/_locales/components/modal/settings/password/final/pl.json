@@ -1,0 +1,12 @@
+{
+    "header": {
+      "title": "Hasło zmienione"
+    },
+    "body": {
+      "text": "Hasło zostało pomyślnie zmienione.\n Musisz zalogować się ponownie."
+    },
+    "footer": {
+      "actionButton": "Zaloguj się"
+    }
+  }
+  

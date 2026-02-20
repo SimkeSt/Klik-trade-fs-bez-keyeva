@@ -1,0 +1,25 @@
+{
+    "header": {
+        "title": "Planı Düzenle"
+    },
+    "body": {
+        "form": [
+            {
+                "label": "Fiyat Kimliği",
+                "placeholder": ""
+            },
+            { 
+                "label": "Plan Süresi (aylar)",
+                "placeholder": ""
+            },
+            { 
+                "label": "Fiyat ($)",
+                "placeholder": ""
+            }
+        ]
+    },
+    "footer": {
+        "cancelButton": "İptal",
+        "actionButton": "Tamamla"
+    }
+}

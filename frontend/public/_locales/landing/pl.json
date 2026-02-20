@@ -1,0 +1,58 @@
+{
+    "title": "Odblokujte dzisiejsze zyski jutra z Klik Trade - Zacznij dzisiaj za darmo",
+    "headline": {
+      "text": "Twoja droga do sukcesu\nna rynku kryptowalut!",
+      "highlight": "sukcesu"
+    },
+    "liveForecast": {
+        "label": "Prognoza na Żywo",
+        "daysButtonGroup": {
+            "1": "1 dzień",
+            "2": "2 dni",
+            "3": "3 dni",
+            "7": "7 dni",
+            "15": "15 dni"
+        },
+        "watermark": "Zasilane przez Klik-Trade AI"
+    },
+    "sections": {
+      "hero": [
+        {
+          "title": {
+              "text": "Potężne Wglądy AI",
+              "highlight": "Potężne"
+          },
+          "infiniteTextScroll": {
+              "right": "Dokładne prognozy",
+              "left": "Świadome decyzje"
+          },
+          "description": "Podnieś swoją grę w kryptowaluty dzięki wglądom AI Klik-Trade. Doświadcz inteligentniejszych decyzji, niższego ryzyka, idealnego timing i bezproblemowej dywersyfikacji dzięki naszym zaawansowanym prognozom."
+        },      
+        {
+          "title": "Program partnerski",
+          "subtitle": "Zarabiaj, pomagając innym odnieść sukces"
+        }
+      ],
+      "reviews": {
+        "title": "Od naszych użytkowników",
+        "comments": {
+            "James D.": "If you need a tool that can give you a reliable advise on your crypto trades, then Klik-trade might just be the one for you. It’s worth a shot especially the upgraded version!",
+            "Natalie D.": "As a newbie, Klik-Trade's insights guided me, ensuring informed decisions. The affiliate program adds extra income—so glad I found this service!",
+            "Juliya P.": "Klik-Trade is the best crypto service I've tried. Accurate predictions, great support, and a seamless affiliate program. I'm thrilled with the results!"
+        }
+      },
+      "benefits": {
+        "title": "Odkryj korzyści\nz konta w Klik Trade",
+        "list": {
+          "faChartLine": "Zyskaj dostęp do prognoz inwestycyjnych napędzanych przez sztuczną inteligencję dla mądrzejszych decyzji inwestycyjnych",
+          "faLightbulb": "Skorzystaj z intuicyjnej i dostosowanej do użytkownika platformy, zaprojektowanej z myślą o Tobie",
+          "faMoneyCheckAlt": "Zarabiaj pasywne dochody poprzez\nprogram partnerski Klik Trade"
+        }
+      },
+      "notify": "Śnij duże, zacznij dzisiaj."
+    },
+    "buttons": {
+      "register": "Rozpocznij"
+    }
+  }
+  

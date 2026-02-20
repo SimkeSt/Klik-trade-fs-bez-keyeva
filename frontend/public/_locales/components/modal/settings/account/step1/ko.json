@@ -1,0 +1,12 @@
+{
+    "header": {
+        "title": "계정 삭제"
+    },
+    "body": {
+        "text": "진행하시겠습니까? 이 작업은 취소할 수 없습니다!"
+    },
+    "footer": {
+        "cancelButton": "취소",
+        "actionButton": "진행"
+    }
+}

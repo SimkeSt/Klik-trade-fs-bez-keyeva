@@ -1,0 +1,29 @@
+{
+    "header": {
+        "title": "Rediger bruker"
+    },
+    "body": {
+        "form": [
+            {
+                "label": "Plan Varighet (måneder)",
+                "placeholder": ""
+            },
+            {
+                "label": "Betalt Beløp ($)",
+                "placeholder": ""
+            },
+            {
+                "label": "Rabatt",
+                "placeholder": ""
+            },
+            {
+                "label": "Tilbakestill enhetsgrensen",
+                "placeholder": ""
+            }                  
+        ]
+    },
+    "footer": {
+        "cancelButton": "Avbryt",
+        "actionButton": "Ferdig"
+    }
+}

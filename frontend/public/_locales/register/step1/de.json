@@ -1,0 +1,27 @@
+{
+    "subheadline": "Erstelle dein Konto",
+    "form": {
+        "username": {
+            "label": "Benutzername",
+            "placeholder": "Gib deinen Benutzernamen ein"
+        },
+        "email": {
+            "label": "E-Mail",
+            "placeholder": "Gib deine E-Mail-Adresse ein"
+        },
+        "continueButton": "Weiter",
+        "errors": {
+            "invalidUsername": "Bitte gib einen gültigen Benutzernamen ein",
+            "invalidEmail": "Bitte gib eine gültige E-Mail-Adresse ein",
+            "usernameExists": "Benutzername existiert bereits",
+            "emailExists": "E-Mail existiert bereits",
+            "network": "Netzwerkfehler"
+        }
+    },
+    "yesAccount": "Hast du bereits ein Konto?",
+    "loginButton": "Anmelden",
+    "termsOfUse": {
+        "text": "* Durch die Anmeldung stimmst du unseren ",
+        "link": " Nutzungsbedingungen"
+    }
+}

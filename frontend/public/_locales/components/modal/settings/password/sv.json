@@ -1,0 +1,34 @@
+{
+    "header": {
+        "title": "Ändra lösenord"
+    },
+    "body": {
+        "form": [
+            { 
+                "label": "Nuvarande lösenord",
+                "placeholder": "Ange nuvarande lösenord",
+                "wrongPassword": "Fel nuvarande lösenord"
+            },
+            { 
+                "label": "Nytt lösenord",
+                "placeholder": "Ange ett nytt lösenord",
+                "passwordNoCharacter": "Lösenordet måste vara minst 8 tecken långt",
+                "passwordNoNumber": "Lösenordet måste innehålla minst en siffra",
+                "passwordNoSpecialCharacter": "Lösenordet måste innehålla minst ett specialtecken"
+            },
+            {
+                "label": "Bekräfta det nya lösenordet",
+                "placeholder": "Upprepa det nya lösenordet",
+                "passwordsNoMatch": "Lösenorden matchar inte"
+            }
+        ],
+        "tooltip": {
+            "showPassword": "Visa lösenord",
+            "hidePassword": "Dölj lösenord"
+        }
+    },
+    "footer": {
+        "cancelButton": "Avbryt",
+        "actionButton": "Slutför"
+    }
+}

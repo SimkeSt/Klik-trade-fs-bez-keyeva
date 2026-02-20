@@ -1,0 +1,37 @@
+{
+    "header": {
+        "title": "Editar postagem"
+    },
+    "body": {
+        "form": [
+            { 
+                "label": "Categoria",
+                "placeholder": ""
+            },
+            {
+                "label": "Imagem de fundo",
+                "placeholder": ""
+            },
+            { 
+                "label": "Título",
+                "placeholder": ""
+            },
+            { 
+                "label": "Breve descrição",
+                "placeholder": ""
+            },
+            {
+                "label": "Mídia",
+                "placeholder": ""
+            },
+            {
+                "label": "Conteúdo",
+                "placeholder": ""
+            }
+        ]
+    },
+    "footer": {
+        "cancelButton": "Cancelar",
+        "actionButton": "Concluído"
+    }
+}

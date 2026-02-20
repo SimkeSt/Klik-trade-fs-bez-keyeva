@@ -1,0 +1,12 @@
+{
+    "header": {
+        "title": "Cancelar suscripción"
+    },
+    "body": {
+        "text": "¿Estás seguro de que deseas cancelar tu suscripción?"
+    },
+    "footer": {
+        "cancelButton": "Mantener plan",
+        "actionButton": "Cancelar suscripción"
+    }
+}

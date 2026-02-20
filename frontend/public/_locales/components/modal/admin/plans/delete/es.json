@@ -1,0 +1,12 @@
+{
+    "header": {
+        "title": "Eliminar plan"
+    },
+    "body": {
+        "text": "¿Estás seguro de que quieres eliminar este plan?"
+    },
+    "footer": {
+        "cancelButton": "Cancelar",
+        "actionButton": "Eliminar"
+    }
+}

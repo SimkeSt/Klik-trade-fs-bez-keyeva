@@ -1,0 +1,8 @@
+{
+  "headline": "Verifique seu e-mail",
+  "text": {
+      "beforeEmailInsert": "Enviamos um e-mail para ",
+      "afterEmailInsert": " Por favor, siga as instruções enviadas no e-mail para redefinir sua senha."
+  },
+  "backButton": "Voltar para o login"
+}

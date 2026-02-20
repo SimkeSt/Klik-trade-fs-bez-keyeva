@@ -1,0 +1,27 @@
+{
+    "subheadline": "Ingresa tu nueva contraseña",
+    "form": {
+        "newPassword": {
+            "label": "Nueva contraseña",
+            "placeholder": "Ingresa tu nueva contraseña"
+        },
+        "confirmNewPassword": {
+            "label": "Confirmar nueva contraseña",
+            "placeholder": "Vuelve a ingresar tu nueva contraseña"
+        },
+        "doneButton": "Finalizado",
+        "tooltip": {
+            "showPassword": "Mostrar contraseña",
+            "hidePassword": "Ocultar contraseña"
+        },
+        "errors": {
+            "passwordEmpty": "Por favor, ingresa una contraseña",
+            "passwordNoCharacter": "La contraseña debe tener al menos 8 caracteres",
+            "passwordNoNumber": "La contraseña debe contener al menos un número",
+            "passwordNoSpecialCharacter": "La contraseña debe contener al menos un carácter especial",
+            "confirmPasswordEmpty": "Por favor, confirma tu contraseña",
+            "passwordsNoMatch": "Las contraseñas no coinciden",
+            "network": "Error de red"
+        }
+    }
+}

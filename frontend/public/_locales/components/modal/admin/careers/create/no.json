@@ -1,0 +1,34 @@
+{
+    "header": {
+      "title": "Opprett stilling"
+    },
+    "body": {
+      "form": [
+        {
+          "label": "Tittel",
+          "placeholder": ""
+        },
+        {
+          "label": "Beskrivelse",
+          "placeholder": ""
+        },
+        {
+          "label": "Plassering",
+          "placeholder": ""
+        },
+        {
+          "label": "Frist",
+          "placeholder": ""
+        },
+        {
+          "label": "Innhold",
+          "placeholder": ""
+        }
+      ]
+    },
+    "footer": {
+      "cancelButton": "Avbryt",
+      "actionButton": "Opprett"
+    }
+  }
+  

@@ -1,0 +1,34 @@
+{
+  "header": {
+    "title": "Alterar senha"
+  },
+  "body": {
+    "form": [
+      {
+        "label": "Senha atual",
+        "placeholder": "Digite sua senha atual",
+        "wrongPassword": "Senha atual incorreta"
+      },
+      {
+        "label": "Nova senha",
+        "placeholder": "Digite sua nova senha",
+        "passwordNoCharacter": "A senha deve conter pelo menos 8 caracteres",
+        "passwordNoNumber": "A senha deve conter pelo menos um número",
+        "passwordNoSpecialCharacter": "A senha deve conter pelo menos um caractere especial"
+      },
+      {
+        "label": "Confirmar nova senha",
+        "placeholder": "Digite novamente sua nova senha",
+        "passwordsNoMatch": "As senhas não coincidem"
+      }
+    ],
+    "tooltip": {
+      "showPassword": "Mostrar senha",
+      "hidePassword": "Ocultar senha"
+    }
+  },
+  "footer": {
+    "cancelButton": "Cancelar",
+    "actionButton": "Concluído"
+  }
+}

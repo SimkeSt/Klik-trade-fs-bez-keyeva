@@ -1,0 +1,1 @@
+{"header":{"title":"Muokkaa suunnitelmaa"},"body":{"form":[{"label":"ID de preço","placeholder":""},{"label":"Suunnitelman kesto (kuukaudet)","placeholder":""},{"label":"Hinta ($)","placeholder":""}]},"footer":{"cancelButton":"Peruuta","actionButton":"Valmis"}}

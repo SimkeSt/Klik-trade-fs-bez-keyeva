@@ -1,0 +1,11 @@
+{
+    "header": {
+      "title": "Contraseña cambiada"
+    },
+    "body": {
+      "text": "La contraseña se ha cambiado exitosamente.\n Debes iniciar sesión nuevamente."
+    },
+    "footer": {
+      "actionButton": "Iniciar sesión"
+    }
+}

@@ -1,0 +1,11 @@
+{
+  "header": {
+    "title": "Sähköposti vaihdettu"
+  },
+  "body": {
+    "text": "Sähköpostiosoite on vaihdettu onnistuneesti."
+  },
+  "footer": {
+    "actionButton": "Valmis"
+  }
+}

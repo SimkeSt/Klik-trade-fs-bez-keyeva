@@ -1,0 +1,11 @@
+{
+    "header": {
+        "title": "Betalingsfeil"
+    },
+    "body": {
+        "text": "Det oppstod en feil under betalingen. Vennligst prøv igjen."
+    },
+    "footer": {
+        "actionButton": "OK"
+    }
+}

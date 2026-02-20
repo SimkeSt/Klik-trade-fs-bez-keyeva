@@ -1,0 +1,33 @@
+{
+  "header": {
+    "title": "Muokkaa tehtävää"
+  },
+  "body": {
+    "form": [
+      {
+        "label": "Otsikko",
+        "placeholder": ""
+      },
+      {
+        "label": "Kuvaus",
+        "placeholder": ""
+      },
+      {
+        "label": "Sijainti",
+        "placeholder": ""
+      },
+      {
+        "label": "Määräaika",
+        "placeholder": ""
+      },
+      {
+        "label": "Sisältö",
+        "placeholder": ""
+      }
+    ]
+  },
+  "footer": {
+    "cancelButton": "Peruuta",
+    "actionButton": "Valmis"
+  }
+}

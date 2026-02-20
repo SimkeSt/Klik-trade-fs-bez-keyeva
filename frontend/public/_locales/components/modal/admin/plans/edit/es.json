@@ -1,0 +1,21 @@
+{
+    "header": {
+        "title": "Edición del plan"
+    },
+    "body": {
+        "form": [
+            {
+                "label": "ID de precio",
+                "placeholder": ""
+            }, 
+            { 
+                "label": "Precio ($)",
+                "placeholder": ""
+            }
+        ]
+    },
+    "footer": {
+        "cancelButton": "Cancelar",
+        "actionButton": "Finalizar"
+    }
+}

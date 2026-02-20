@@ -1,0 +1,112 @@
+{
+    "userSettings": {
+      "title": "Configurações do Usuário",
+      "myAccount": {
+        "title": "Minha conta",
+        "username": "Nome de usuário",
+        "email": "E-mail",
+        "defaultCurrency": "Moeda padrão",
+        "dateJoined": "Data de adesão"
+      },
+      "subscription": {
+        "title": "Assinatura e Compras",
+        "termsOfUse": "Termos de Uso",
+        "plan": "Plano de assinatura",
+        "freePlan": "Teste",
+        "date": "Data da assinatura",
+        "end": "Próxima data de cobrança",
+        "updatePlanButton": "Atualizar plano",
+        "getPremiumButton": "Obter Premium",
+        "cancelSubscriptionButton": "Cancelar assinatura"
+      },
+      "transactionHistory": {
+        "title": "Histórico de transações",
+        "table": {
+          "id": "ID",
+          "name": "Nome",
+          "date": "Data",
+          "amount": "Valor"
+        },
+        "plans": {
+          "1": "Plano de 1 mês",
+          "2": "Plano de 2 meses",
+          "3": "Plano de 3 meses",
+          "4": "Plano de 4 meses",
+          "5": "Plano de 5 meses",
+          "6": "Plano de 6 meses",
+          "7": "Plano de 7 meses",
+          "8": "Plano de 8 meses",
+          "9": "Plano de 9 meses",
+          "10": "Plano de 10 meses",
+          "11": "Plano de 11 meses",
+          "12": "Plano de 12 meses"
+        },
+        "noTransactions": "Você ainda não fez nenhuma transação.",
+        "report": "Relatório",
+        "dates": "Datas de transação",
+        "totalProcessed": "Total processado",
+        "reportGenerated": "Relatório gerado em"
+      },
+      "security": {
+        "title": "Segurança",
+        "changePasswordButton": "Alterar senha"
+      },
+      "editButton": "Editar"
+    },
+    "websiteSettings": {
+      "title": "Configurações do Site",
+      "appearance": {
+        "title": "Aparência",
+        "theme": {
+          "title": "Tema",
+          "light": "Claro",
+          "dark": "Escuro",
+          "system": "Usar configuração do sistema"
+        }
+      },
+      "language": {
+        "title": "Idioma",
+        "selectLanguage": {
+          "title": "Selecione um idioma",
+          "de": "Alemão",
+          "en": "Inglês",
+          "es": "Espanhol",
+          "fr": "Francês",
+          "it": "Italiano",
+          "no": "Norueguês",
+          "pl": "Polonês",
+          "pt": "Português",
+          "fi": "Finlandês",
+          "sv": "Sueco",
+          "tr": "Turco",
+          "ru": "Russo",
+          "sr": "Sérvio",
+          "ko": "Coreano"
+        }
+      }
+    },
+    "about": {
+      "title": "Informações",
+      "version": "Versão",
+      "supportEmail": "E-mail de Suporte",
+      "about": {
+        "label": "Sobre a Klik-Trade",
+        "text": "Saiba mais sobre a Klik-Trade e nossa missão de fornecer serviços inovadores e confiáveis aos nossos usuários.",
+        "link": "Sobre nós"
+      },
+      "terms": {
+        "label": "Termos de Uso",
+        "text": "Revise nossos Termos de Uso para entender as diretrizes e regras que regem o uso de nossa plataforma.",
+        "link": "Saiba mais"
+      },
+      "faq": {
+        "label": "FAQ",
+        "text": "Encontre informações úteis sobre nossos serviços e descubra respostas para perguntas comuns.",
+        "link": "Saiba mais"
+      },
+      "accountRemoval": "Remoção de Conta",
+      "accountRemovalText": "Excluir sua conta significa que você não poderá recuperá-la após realizar esta ação.",
+      "accountRemovalButton": "Excluir Conta"
+    }
+  }
+  

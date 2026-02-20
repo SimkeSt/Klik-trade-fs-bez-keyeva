@@ -1,0 +1,170 @@
+.floating {
+    animation: floating 3s ease infinite;
+    will-change: transform;
+
+    &:hover {
+        animation-play-state: paused;
+    }
+}
+
+.transform-y--hover {
+    transition: transform 250ms ease;
+
+    &:hover {
+        transform: translateY(-0.5rem) !important;
+    }
+}
+
+.fade-away {
+    transition: opacity 0.5s ease;
+    opacity: 0;
+}
+
+.floating-lg {
+    animation: floating-lg 3s ease infinite;
+}
+
+.floating-sm {
+    animation: floating-sm 3s ease infinite;
+}
+
+.animated {
+    animation: fadeIn 400ms ease both;
+
+    &.blurred-left {
+        animation: fadeInLeft 400ms ease both;
+    }
+
+    &.blurred-right {
+        animation: fadeInRight 400ms ease both;
+    }
+}
+
+.transitioned {
+    animation: appear 250ms ease;
+}
+
+.marquee-box {
+    display: flex;
+    align-items: center;
+    height: 50px;
+
+    .marquee-text {
+        display: flex;
+        align-items: center;
+        flex-shrink: 0;
+        width: max-content;
+        transform: translateX(0);
+        white-space: nowrap;
+        font-size: 2.5em;
+        font-weight: 100;
+    }
+
+    .marquee-circle {
+        margin: 0 30px;
+        width: 1rem;
+        height: 1rem;
+        border-radius: 50%;
+        background-color: var(--primary);
+    }
+
+    &.left .marquee-text {
+        animation: left-text-scroll 5s linear infinite;
+    }
+
+    &.right .marquee-text{
+        animation: right-text-scroll 5s linear infinite;
+    }
+}
+
+// Keyframes
+
+@keyframes fadeIn {
+    0% {
+        transform: translateY(-25px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInLeft {
+    0% {
+        transform: translateX(-25%);
+        filter: blur(5px);
+    }
+    100% {
+        transform: translateX(0);
+        filter: blur(0);
+    }
+}
+
+@keyframes fadeInRight {
+    0% {
+        transform: translateX(25%);
+        filter: blur(5px);
+    }
+    100% {
+        transform: translateX(0);
+        filter: blur(0);
+    }
+}
+
+@keyframes appear {
+    0% {
+        opacity: 0;
+        filter: blur(2.5px);
+    }
+    100% {
+        opacity: 1;
+        filter: blur(0);
+    }
+}
+
+@keyframes floating-lg {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(15px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+@keyframes floating {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(10px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+@keyframes floating-sm {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(5px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+@keyframes left-text-scroll {
+    0% { transform: translate3d(-200%, 0, 0); }
+    100% { transform: translate3d(-100%, 0, 0); }
+}
+
+@keyframes right-text-scroll {
+    0% { transform: translate3d(-100%, 0, 0); }
+    100% { transform: translate3d(-200%, 0, 0); }
+}

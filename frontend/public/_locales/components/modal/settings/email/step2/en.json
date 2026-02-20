@@ -1,0 +1,22 @@
+{
+    "header": {
+        "title": "Verify your email address"
+    },
+    "body": {
+        "text": {
+            "beforeInsert": "We have sent an email to ",
+            "afterInsert": " with a 4 digit verification code."
+        },
+        "form": [
+            { 
+                "label": "Verification code",
+                "placeholder": "4-digit code",
+                "wrongCode": "Wrong code"
+            }
+        ]
+    },
+    "footer": {
+        "cancelButton": "Cancel",
+        "actionButton": "Continue"
+    }
+}

@@ -1,0 +1,11 @@
+{
+  "header": {
+    "title": "Erro de rede"
+  },
+  "body": {
+    "text": "Não é possível conectar ao servidor. Por favor, verifique sua conexão com a internet."
+  },
+  "footer": {
+    "actionButton": "OK"
+  }
+}

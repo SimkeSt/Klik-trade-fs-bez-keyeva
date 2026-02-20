@@ -1,0 +1,1 @@
+{"header":{"title":"이메일 주소 확인"},"body":{"text":{"beforeInsert":"우리는 이 주소로 이메일을 보냈습니다: ","afterInsert":" 에 4자리 확인 코드가 포함된 이메일입니다."},"form":[{"label":"확인 코드","placeholder":"4자리 코드","wrongCode":"잘못된 코드"}]},"footer":{"cancelButton":"취소","actionButton":"계속"}}

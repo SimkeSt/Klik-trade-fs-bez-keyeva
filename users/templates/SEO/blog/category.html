@@ -1,0 +1,51 @@
+{% include "SEO/_partials/blog-navbar.html" %}
+<main class="content-min-vh mt-5">
+    <section><div class="mb-5 px-4 d-flex justify-content-center container" style="max-width: 500px;"><div class="row opacity-0"><input type="search" placeholder="Search Klik-Trade Blog" class="text-center fs-5" value="" style="height: 40px; outline: none; border-top: none; border-right: none; border-bottom: 1px solid var(--border-color); border-left: none; border-image: initial; color: var(--title-color); background-color: transparent;"><div style="z-index: 999; height: 3em;"></div></div></div></section>    
+    <section>
+        <div class="p-3 container">
+            <div class="d-flex justify-content-start align-items-center"><h3 class="display-4 opacity-0">{{ category }}</h3></div>
+            {% for post in posts %}
+            <div class="row">
+                <div class="card-mini shadow shadow-sm--hover transform-y--hover d-flex flex-column flex-md-row align-items-center m-0 p-0 mb-5 w-auto overflow-hidden">
+                    {% if post.background_img %}
+                    {% load get_alt_image %}
+                    <a class="w-100" href="/blog/{{ post.slug }}">
+                        <img src="{{ post.background_img|get_alt_image }}" alt="{{ post.title }}" class="w-100" loading="lazy" draggable="false">
+                    </a>
+                    {% endif %}
+                    <div class="d-flex flex-column">
+                        <p class="d-flex flex-row flex-wrap justify-content-start align-items-center row-gap-2 column-gap-4 p-4 pb-0 small text-secondary fw-light">
+                            &nbsp;
+                        </p>
+                        <div class="p-4 text-break">
+                            <a href="/blog/{{ post.slug }}" class="link-primary"><h4 class="display-4">{{ post.title }}</h4></a>
+                            <p class="d-none d-md-block lh-lg">{{ post.description }}</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </section>
+    <script type="application/json" id="ktb-category">
+    {
+        "posts": [
+        {% for post in posts %}
+            {% if not forloop.first %},{% endif %}
+            {
+                "category": "{{ post.category }}",
+                "author": "{{ post.author }}",
+                "date": "{{ post.date|date:'Y-m-d H:i:s.uO' }}",
+                "title": "{{ post.title }}",
+                "description": "{{ post.description|safe|escapejs }}",
+                "content": "{{ post.content|safe|escapejs }}",
+                "slug": "{{ post.slug }}",
+                "background_img": "{{ post.background_img }}"
+            }
+        {% endfor %}
+        ],
+        "total_posts": {{ total_posts }},
+        "posts_per_page": {{ posts_per_page }}
+    }
+    </script>
+</main>

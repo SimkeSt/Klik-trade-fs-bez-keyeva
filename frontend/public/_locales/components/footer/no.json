@@ -1,0 +1,21 @@
+{
+    "ul": {
+        "company": {
+            "title": "Selskap",
+            "li": {
+                "Blogg": "/blog",
+                "FAQ": "/faq",
+                "Karrierer": "/careers"
+            }
+        },
+        "about": {
+            "description": "Analyse av kryptovaluta drevet av ledende kunstig intelligens-teknologi. Klik-Trade tilbyr nøyaktige spådommer og informerte beslutninger i den stadig skiftende kryptomarkedet.",
+            "li": {
+                "Om oss": "/about"
+            }
+        }
+    },
+    "legal": {
+        "Bruksvilkår": "/terms-of-use"
+    }
+}

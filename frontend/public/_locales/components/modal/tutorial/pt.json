@@ -1,0 +1,12 @@
+{
+  "header": {
+    "title": "Bem-vindo a bordo!"
+  },
+  "body": {
+    "text": "Aproveite um momento para se acomodar, gostaríamos de lhe mostrar ao redor. Você verá onde estão as características úteis, para que você comece com o pé direito."
+  },
+  "footer": {
+    "cancelButton": "Não, obrigado",
+    "actionButton": "Vamos lá!"
+  }
+}

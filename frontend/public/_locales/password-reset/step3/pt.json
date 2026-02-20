@@ -1,0 +1,28 @@
+{
+    "subheadline": "Digite sua nova senha",
+    "form": {
+      "newPassword": {
+        "label": "Nova senha",
+        "placeholder": "Digite sua nova senha"
+      },
+      "confirmNewPassword": {
+        "label": "Confirmar nova senha",
+        "placeholder": "Digite novamente sua nova senha"
+      },
+      "doneButton": "Concluído",
+      "tooltip": {
+        "showPassword": "Mostrar senha",
+        "hidePassword": "Ocultar senha"
+      },
+      "errors": {
+        "passwordEmpty": "Por favor, preencha a senha",
+        "passwordNoCharacter": "A senha deve ter pelo menos 8 caracteres",
+        "passwordNoNumber": "A senha deve conter pelo menos um número",
+        "passwordNoSpecialCharacter": "A senha deve conter pelo menos um caractere especial",
+        "confirmPasswordEmpty": "Por favor, digite novamente sua senha",
+        "passwordsNoMatch": "As senhas não coincidem",
+        "network": "Erro de rede"
+      }
+    }
+  }
+  

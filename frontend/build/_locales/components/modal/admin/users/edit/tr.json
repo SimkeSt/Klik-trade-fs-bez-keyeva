@@ -1,0 +1,1 @@
+{"header":{"title":"Kullanıcıyı Düzenle"},"body":{"form":[{"label":"Plan Süresi (aylar)","placeholder":""},{"label":"Ödenen Miktar ($)","placeholder":""},{"label":"İndirim","placeholder":""},{"label":"Cihaz Sınırını Sıfırla","placeholder":""}]},"footer":{"cancelButton":"İptal","actionButton":"Tamamla"}}

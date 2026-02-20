@@ -1,0 +1,10 @@
+{
+    "table": {
+        "title": "Planer",
+        "id": "ID",
+        "duration": "Planens varaktighet (i månader)",
+        "price": "Pris",
+        "actions": "Åtgärder",
+        "createPlanButton": "Skapa plan"
+    }
+}

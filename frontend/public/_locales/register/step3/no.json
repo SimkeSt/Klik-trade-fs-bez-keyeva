@@ -1,0 +1,33 @@
+{
+    "subheadline": {
+        "beforeUsernameInsert": "Nesten ferdig, "
+    },
+    "form": {
+        "password": {
+            "label": "Passord",
+            "placeholder": "Skriv inn passordet ditt"
+        },
+        "confirmPassword": {
+            "label": "Bekreft passord",
+            "placeholder": "Skriv inn passordet på nytt"
+        },
+        "signupButton": "Registrer deg",
+        "tooltip": {
+            "showPassword": "Vis passord",
+            "hidePassword": "Skjul passord"
+        },
+        "errors": {
+            "passwordEmpty": "Vennligst fyll inn passordet",
+            "passwordNoCharacter": "Passordet må inneholde minst 8 tegn",
+            "passwordNoNumber": "Passordet må inneholde minst ett nummer",
+            "passwordNoSpecialCharacter": "Passordet må inneholde minst ett spesialtegn",
+            "confirmPasswordEmpty": "Vennligst skriv inn passordet på nytt",
+            "passwordsNoMatch": "Passordene stemmer ikke overens",
+            "network": "Nettverksfeil"
+        }
+    },
+    "termsOfUse": {
+        "text": "Jeg godtar",
+        "link": "Klik-Trade bruksvilkår"
+    }
+}

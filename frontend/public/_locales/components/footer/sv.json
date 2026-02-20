@@ -1,0 +1,21 @@
+{
+    "ul": {
+        "company": {
+            "title": "Företag",
+            "li": {
+                "Blogg": "/blog",
+                "FAQ": "/faq",
+                "Karriär": "/careers"
+            }
+        },
+        "about": {
+            "description": "Kryptovaluta-insikter drivna av banbrytande AI-teknik. Klik-Trade erbjuder exakta förutsägelser och informerade beslut i den ständigt föränderliga kryptomarknaden.",
+            "li": {
+                "Om oss": "/about"
+            }
+        }
+    },
+    "legal": {
+        "Användarvillkor": "/terms-of-use"
+    }
+}

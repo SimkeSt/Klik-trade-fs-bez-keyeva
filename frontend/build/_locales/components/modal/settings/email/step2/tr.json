@@ -1,0 +1,1 @@
+{"header":{"title":"E-posta adresinizi doğrulayın"},"body":{"text":{"beforeInsert":"E-posta adresinize bir doğrulama kodu içeren bir e-posta gönderdik: ","afterInsert":" lütfen kontrol edin."},"form":[{"label":"Doğrulama Kodu","placeholder":"Dört haneli kod","wrongCode":"Yanlış kod"}]},"footer":{"cancelButton":"Cancel","actionButton":"Devam"}}

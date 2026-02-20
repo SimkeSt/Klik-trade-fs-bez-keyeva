@@ -1,0 +1,111 @@
+{
+    "userSettings": {
+        "title": "Käyttäjäasetukset",
+        "myAccount": {
+            "title": "Oma tili",
+            "username": "Käyttäjänimi",
+            "email": "Sähköposti",
+            "defaultCurrency": "Oletusvaluutta",
+            "dateJoined": "Liittymispäivä"
+        },
+        "subscription": {
+            "title": "Tilaus ja ostokset",
+            "termsOfUse": "Käyttöehdot",
+            "plan": "Tilaussuunnitelma",
+            "freePlan": "Kokeilu",
+            "date": "Tilauspäivä",
+            "end": "Seuraava laskutuspäivä",
+            "updatePlanButton": "Päivitä suunnitelma",
+            "getPremiumButton": "Hanki Premium",
+            "cancelSubscriptionButton": "Peru tilaus"
+        },
+        "transactionHistory": {
+            "title": "Tapahtumahistoria",
+            "table": {
+                "id": "ID",
+                "name": "Nimi",
+                "date": "Päiväys",
+                "amount": "Määrä"
+            },
+            "plans": {
+                "1": "1 kuukauden suunnitelma",
+                "2": "2 kuukauden suunnitelma",
+                "3": "3 kuukauden suunnitelma",
+                "4": "4 kuukauden suunnitelma",
+                "5": "5 kuukauden suunnitelma",
+                "6": "6 kuukauden suunnitelma",
+                "7": "7 kuukauden suunnitelma",
+                "8": "8 kuukauden suunnitelma",
+                "9": "9 kuukauden suunnitelma",
+                "10": "10 kuukauden suunnitelma",
+                "11": "11 kuukauden suunnitelma",
+                "12": "12 kuukauden suunnitelma"
+            },
+            "noTransactions": "Et ole vielä tehnyt yhtään tapahtumaa.",
+            "report": "Raportti",
+            "dates": "Tapahtumapäivät",
+            "totalProcessed": "Yhteensä käsitelty",
+            "reportGenerated": "Raportti luotu"
+        },
+        "security": {
+            "title": "Turvallisuus",
+            "changePasswordButton": "Vaihda salasana"
+        },
+        "editButton": "Muokkaa"
+    },
+    "websiteSettings": {
+        "title": "Verkkosivuston asetukset",
+        "appearance": {
+            "title": "Ulkoasu",
+            "theme": {
+                "title": "Teema",
+                "light": "Vaalea",
+                "dark": "Tumma",
+                "system": "Käytä järjestelmän asetusta"
+            }
+        },
+        "language": {
+            "title": "Kieli",
+            "selectLanguage": {
+                "title": "Valitse kieli",
+                "de": "Saksa",
+                "en": "Englanti",
+                "es": "Espanja",
+                "fr": "Ranska",
+                "it": "Italia",
+                "no": "Norja",
+                "pl": "Puola",
+                "pt": "Portugali",
+                "fi": "Suomi",
+                "sv": "Ruotsi",
+                "tr": "Turkki",
+                "ru": "Venäjä",
+                "sr": "Serbia",
+                "ko": "Korea"
+            }
+        }
+    },
+    "about": {
+        "title": "Tietoa",
+        "version": "Versio",
+        "supportEmail": "Tukisähköposti",
+        "about": {
+            "label": "Tietoa Klik-Trade:sta",
+            "text": "Lue lisää Klik-Tradesta ja tehtävästämme tarjota innovatiivisia ja luotettavia palveluita käyttäjillemme.",
+            "link": "Tietoa meistä"
+        },
+        "terms": {
+            "label": "Käyttöehdot",
+            "text": "Tutustu käyttöehtoihimme ymmärtääksesi alustamme käytön ohjeet ja säännöt.",
+            "link": "Lue lisää"
+        },
+        "faq": {
+            "label": "UKK",
+            "text": "Löydä hyödyllistä tietoa palveluistamme ja löydä vastauksia yleisiin kysymyksiin.",
+            "link": "Lue lisää"
+        },
+        "accountRemoval": "Tilin poisto",
+        "accountRemovalText": "Tilisi poistaminen tarkoittaa, ettei sitä voi palauttaa tämän toimenpiteen jälkeen.",
+        "accountRemovalButton": "Poista tili"
+    }
+}

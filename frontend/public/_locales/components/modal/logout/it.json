@@ -1,0 +1,13 @@
+{
+    "header": {
+      "title": "Disconnessione"
+    },
+    "body": {
+      "text": "Sei sicuro di voler effettuare la disconnessione?"
+    },
+    "footer": {
+      "cancelButton": "Annulla",
+      "actionButton": "Disconnessione"
+    }
+  }
+  

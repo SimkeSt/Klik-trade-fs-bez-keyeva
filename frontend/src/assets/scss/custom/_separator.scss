@@ -1,0 +1,38 @@
+.separator {
+    svg {
+        position: absolute;
+        pointer-events: none;
+        fill: $body-bg;
+    }
+}
+
+.separator-top {
+    top: 0;
+    bottom: auto;
+
+    svg {
+        top: 0;
+    }
+}
+
+.separator-bottom {
+    top: auto;
+    bottom: 0;
+
+    svg {
+        bottom: 0;
+    }
+}
+
+.separator-inverse {
+    transform: rotate(180deg);
+}
+
+// Styles
+
+.separator-skew {
+    height: 80px;
+    @include media-breakpoint-down(md) {
+        z-index: 0;
+    }
+}

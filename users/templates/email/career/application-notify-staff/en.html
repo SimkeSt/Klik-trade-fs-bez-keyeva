@@ -1,0 +1,51 @@
+<tr>
+    <td>
+        <h2>
+            Application for {{ position }}
+        </h2>
+    </td>
+</tr>
+<tr>
+    <td>
+        <p>   
+            Applicant details:
+        </p>
+    </td>
+</tr>
+<tr>
+    <td>
+        <ul>
+            <li>
+                <strong>Full name:</strong> {{ fullname }}
+            </li>
+            <li>
+                <strong>Email:</strong> {{ email }}
+            </li>
+        </ul>
+    </td>
+</tr>
+{% if message %}
+<tr>
+    <td>
+        <p>   
+            Applicant message:
+        </p>
+    </td>
+</tr>
+<tr>
+    <td>
+        <p>
+            <i>
+                {{ message|linebreaks }}
+            </i>
+        </p>
+    </td>
+</tr>
+{% endif %}
+<tr>
+    <td>
+        <p>
+            Number of files attached: {{ file_count }}
+        </p>
+    </td>
+</tr>

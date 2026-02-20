@@ -1,0 +1,22 @@
+{
+    "subheadline": "Bestätigen Sie Ihre E-Mail-Adresse",
+    "text": {
+        "beforeEmailInsert": "Wir haben eine E-Mail an ",
+        "afterEmailInsert": " mit einem 4-stelligen Bestätigungscode gesendet."
+    },
+    "form": {
+        "label": "Code eingeben",
+        "continueButton": "Weiter",
+        "backButton": "Zurück",
+        "errors": {
+            "codeInvalid": "Falscher Code. Bitte versuchen Sie es erneut.",
+            "codeExpired": "Der Bestätigungscode ist abgelaufen.",
+            "network": "Netzwerkfehler"
+        }
+    },
+    "noCode": {
+        "beforeBreak": "Keinen Code erhalten?",
+        "afterBreak": "Bitte überprüfen Sie Ihren Spam-Ordner"
+    },
+    "getNewCode": "Neuen Code erhalten"
+}

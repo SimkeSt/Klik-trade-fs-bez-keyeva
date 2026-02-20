@@ -1,0 +1,25 @@
+{
+    "steps": [
+      {
+        "disableBeacon": true,
+        "target": "#total-earnings",
+        "content": "Sprawdź całkowitą kwotę zarobków, udostępniając swój link partnerski tutaj",
+        "placement": "right"
+      },
+      {
+        "target": "#to-be-paid",
+        "content": "Śledzenie kwoty oczekującej na wypłatę – twoje zarobki w fazie przetwarzania",
+        "placement": "right"
+      },
+      {
+        "target": "#referal-count",
+        "content": "Śledzenie liczby osób, które poleciłeś za pomocą swojego linku partnerskiego",
+        "placement": "right"
+      }
+    ],
+    "buttons": {
+      "next": "Następne",
+      "last": "Zakończono"
+    }
+  }
+  

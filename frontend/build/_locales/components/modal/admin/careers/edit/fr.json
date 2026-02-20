@@ -1,0 +1,1 @@
+{"header":{"title":"Modifier le poste"},"body":{"form":[{"label":"Titre","placeholder":""},{"label":"Description","placeholder":""},{"label":"Emplacement","placeholder":""},{"label":"Date limite","placeholder":""},{"label":"Corps","placeholder":""}]},"footer":{"cancelButton":"Annuler","actionButton":"Terminé"}}

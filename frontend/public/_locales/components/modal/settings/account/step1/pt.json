@@ -1,0 +1,12 @@
+{
+  "header": {
+    "title": "Remoção de Conta"
+  },
+  "body": {
+    "text": "Você tem certeza de que deseja continuar? Essa ação não pode ser desfeita!"
+  },
+  "footer": {
+    "cancelButton": "Cancelar",
+    "actionButton": "Continuar"
+  }
+}

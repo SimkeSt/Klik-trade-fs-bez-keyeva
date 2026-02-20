@@ -1,0 +1,10 @@
+{
+    "table": {
+        "title": "Planer",
+        "id": "ID",
+        "duration": "Abonnementsvarighet (måneder)",
+        "price": "Pris",
+        "actions": "Handlinger",
+        "createPlanButton": "Opprett Plan"
+    }
+}

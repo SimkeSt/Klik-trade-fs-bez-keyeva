@@ -1,0 +1,13 @@
+{
+    "greet": {
+      "morning": "Dzień dobry",
+      "noon": "Dzień dobry",
+      "night": "Dobry wieczór"
+    },
+    "totalEarnings": "Całkowite zarobki",
+    "referalCount": "Polecenia",
+    "toBePaid": "Do wypłaty",
+    "shareLinkText": "Podziel się swoim linkiem partnerskim",
+    "benefit": "Zarabiasz $5 za każdą polecą osobę."
+  }
+  

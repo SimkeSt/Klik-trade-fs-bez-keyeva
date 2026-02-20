@@ -1,0 +1,28 @@
+{
+    "title": "로그인",
+    "headline": "Klik-Trade에 오신 것을 환영합니다",
+    "subheadline": "계정에 로그인하세요",
+    "form": {
+        "username": {
+            "label": "사용자 이름",
+            "placeholder": "사용자 이름을 입력하세요"
+        },
+        "password": {
+            "label": "비밀번호",
+            "placeholder": "비밀번호를 입력하세요"
+        },
+        "loginButton": "로그인",
+        "tooltip": {
+            "showPassword": "비밀번호 표시",
+            "hidePassword": "비밀번호 숨기기"
+        },
+        "errors": {
+            "invalidCredentials": "유효하지 않은 사용자 이름 또는 비밀번호",
+            "network": "네트워크 오류"
+        }
+    },
+    "forgotPassword": "비밀번호를 잊으셨나요?",
+    "noAccount": "계정이 없으신가요?",
+    "signupButton": "가입",
+    "termsOfUse": "이용 약관"
+}

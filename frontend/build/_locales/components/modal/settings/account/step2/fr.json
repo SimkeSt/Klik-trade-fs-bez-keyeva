@@ -1,0 +1,1 @@
+{"header":{"title":"Confirmez votre mot de passe"},"body":{"form":[{"label":"Mot de passe","placeholder":"Saisissez votre mot de passe","wrongPassword":"Mot de passe incorrect"}],"tooltip":{"showPassword":"Afficher le mot de passe","hidePassword":"Masquer le mot de passe"}},"footer":{"cancelButton":"Annuler","actionButton":"Supprimer"}}

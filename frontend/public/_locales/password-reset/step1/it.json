@@ -1,0 +1,16 @@
+{
+    "subheadline": "Inserisci la tua email",
+    "form": {
+        "email": {
+            "label": "Email",
+            "placeholder": "Inserisci l'indirizzo email"
+        },
+        "continueButton": "Continua",
+        "errors": {
+            "invalidEmail": "Inserisci un indirizzo email valido",
+            "emailNotFound": "L'email non esiste",
+            "network": "Errore di rete"
+        }
+    },
+    "loginButton": "Accedi"
+}

@@ -1,0 +1,1 @@
+{"header":{"title":"Edit Plan"},"body":{"form":[{"label":"Price ID","placeholder":""},{"label":"Plan Duration (months)","placeholder":""},{"label":"Price ($)","placeholder":""}]},"footer":{"cancelButton":"Cancel","actionButton":"Done"}}

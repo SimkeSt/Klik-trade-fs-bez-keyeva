@@ -1,0 +1,11 @@
+{
+    "header": {
+        "title": "Dirección de correo electrónico cambiada"
+    },
+    "body": {
+        "text": "La dirección de correo electrónico se ha cambiado exitosamente."
+    },
+    "footer": {
+        "actionButton": "Finalizado"
+    }
+}

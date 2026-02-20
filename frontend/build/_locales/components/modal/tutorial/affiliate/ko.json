@@ -1,0 +1,1 @@
+{"steps":[{"disableBeacon":true,"target":"#total-earnings","content":"여기에서 파트너 링크를 공유하여 얻은 총 수익을 확인하세요.","placement":"right"},{"target":"#to-be-paid","content":"처리 중인 수익 - 지급 대기 중인 수익을 추적합니다.","placement":"right"},{"target":"#referal-count","content":"파트너 링크를 통해 추천한 사람의 수를 추적합니다.","placement":"right"}],"buttons":{"next":"다음","last":"완료"}}

@@ -1,0 +1,1 @@
+{"header":{"title":"Stelle erstellen"},"body":{"form":[{"label":"Titel","placeholder":""},{"label":"Beschreibung","placeholder":""},{"label":"Ort","placeholder":""},{"label":"Frist","placeholder":""},{"label":"Inhalt","placeholder":""}]},"footer":{"cancelButton":"Abbrechen","actionButton":"Erstellen"}}  

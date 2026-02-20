@@ -1,0 +1,27 @@
+{
+    "subheadline": "새로운 비밀번호를 입력하세요",
+    "form": {
+        "newPassword": {
+            "label": "새로운 비밀번호",
+            "placeholder": "새로운 비밀번호를 입력하세요"
+        },
+        "confirmNewPassword": {
+            "label": "새로운 비밀번호 확인",
+            "placeholder": "새로운 비밀번호를 다시 입력하세요"
+        },
+        "doneButton": "완료",
+        "tooltip": {
+            "showPassword": "비밀번호 표시",
+            "hidePassword": "비밀번호 숨김"
+        },   
+        "errors": {
+            "passwordEmpty": "비밀번호를 입력하세요",
+            "passwordNoCharacter": "비밀번호는 최소 8자 이상이어야 합니다",
+            "passwordNoNumber": "비밀번호는 최소 1개의 숫자를 포함해야 합니다",
+            "passwordNoSpecialCharacter": "비밀번호는 최소 1개의 특수문자를 포함해야 합니다",
+            "confirmPasswordEmpty": "비밀번호를 확인하세요",
+            "passwordsNoMatch": "비밀번호가 일치하지 않습니다",
+            "network": "네트워크 오류"
+        }
+    }
+}

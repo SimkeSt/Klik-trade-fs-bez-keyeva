@@ -1,0 +1,37 @@
+{
+    "header": {
+        "title": "Редактировать сообщение"
+    },
+    "body": {
+        "form": [
+            { 
+                "label": "Категория",
+                "placeholder": ""
+            },
+            {
+                "label": "Фоновое изображение",
+                "placeholder": ""
+            },
+            { 
+                "label": "Заголовок",
+                "placeholder": ""
+            },
+            { 
+                "label": "Краткое описание",
+                "placeholder": ""
+            },
+            {
+                "label": "Медиа",
+                "placeholder": ""
+            },
+            {
+                "label": "Содержание",
+                "placeholder": ""
+            }
+        ]
+    },
+    "footer": {
+        "cancelButton": "Отмена",
+        "actionButton": "Готово"
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "header": {
+        "title": "Welcome aboard!"
+    },
+    "body": {
+        "text": "Take a moment to get comfortable, we'd love to show you around. You'll see where useful features are, so you get off to a flying start."
+    },
+    "footer": {
+        "cancelButton": "No thanks",
+        "actionButton": "Let's go!"
+    }
+}

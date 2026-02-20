@@ -1,0 +1,12 @@
+{
+  "header": {
+    "title": "Abbonamento annullato"
+  },
+  "body": {
+    "text": "Abbonamento annullato. Al termine del periodo di abbonamento, non ti verrà addebitato nulla."
+  },
+  "footer": {
+    "actionButton": "Completato"
+  }
+}
+  

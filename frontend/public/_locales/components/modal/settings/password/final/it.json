@@ -1,0 +1,12 @@
+{
+    "header": {
+      "title": "Password modificata"
+    },
+    "body": {
+      "text": "Password modificata con successo.\n È necessario effettuare nuovamente l'accesso."
+    },
+    "footer": {
+      "actionButton": "Accedi"
+    }
+  }
+  

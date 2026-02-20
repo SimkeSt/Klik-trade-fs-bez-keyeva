@@ -1,0 +1,26 @@
+{
+    "steps": [
+        {
+            "disableBeacon": true,
+            "target": "#view-buttons",
+            "content": "Explore forecast with varied perspectives for a comprehensive analysis"
+        },
+        {
+            "target": "#currency-select",
+            "content": "Select your preferred currency for accurate current and predicted prices of cryptocurrencies"
+        },
+        {
+            "target": "#predict-select",
+            "content": "Select the desired forecast period for 1, 2, 3, 7 or 15 days ahead"
+        },
+        {
+            "target": "#predict-select",
+            "content": "Discover more features by upgrading to Klik-Trade Premium",
+            "next": "/affiliate"
+        }
+    ],
+    "buttons": {
+        "next": "Next",
+        "last": "Finish"
+    }
+}

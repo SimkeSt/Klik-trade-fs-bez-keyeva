@@ -1,0 +1,37 @@
+{
+    "header": {
+        "title": "Edytuj post"
+    },
+    "body": {
+        "form": [
+            { 
+                "label": "Kategoria",
+                "placeholder": ""
+            },
+            {
+                "label": "Obraz tła",
+                "placeholder": ""
+            },
+            { 
+                "label": "Tytuł",
+                "placeholder": ""
+            },
+            { 
+                "label": "Krótki opis",
+                "placeholder": ""
+            },
+            {
+                "label": "Media",
+                "placeholder": ""
+            },
+            {
+                "label": "Zawartość",
+                "placeholder": ""
+            }
+        ]
+    },
+    "footer": {
+        "cancelButton": "Anuluj",
+        "actionButton": "Gotowe"
+    }
+}

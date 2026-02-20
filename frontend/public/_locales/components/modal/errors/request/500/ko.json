@@ -1,0 +1,11 @@
+{
+    "header": {
+        "title": "서버 오류"
+    },
+    "body": {
+        "text": "서버 오류가 발생했습니다.\n 계속해서 문제가 발생하면 info@klik-trade.com으로 문의하고이 오류 메시지와 문제를 일으킨 동작을 제공해 주십시오."
+    },
+    "footer": {
+        "actionButton": "확인"
+    }
+}

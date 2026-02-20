@@ -1,0 +1,13 @@
+{
+    "table": {
+      "title": "Позиције",
+      "positionTitle": "Назив",
+      "positionLocation": "Локација",
+      "positionDeadline": "Рок",
+      "totalApplications": "Укупан број пријава",
+      "actions": "Акције",
+      "createPositionButton": "Нова позиција",
+      "noPositions": "Нема отворених позиција."
+    }
+}
+ 

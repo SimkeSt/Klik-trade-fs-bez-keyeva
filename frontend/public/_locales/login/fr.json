@@ -1,0 +1,28 @@
+{
+    "title": "Connexion",
+    "headline": "Bienvenue sur Klik-Trade",
+    "subheadline": "Connectez-vous à votre compte",
+    "form": {
+        "username": {
+            "label": "Nom d'utilisateur",
+            "placeholder": "Entrez votre nom d'utilisateur"
+        },
+        "password": {
+            "label": "Mot de passe",
+            "placeholder": "Entrez votre mot de passe"
+        },
+        "loginButton": "Connexion",
+        "tooltip": {
+            "showPassword": "Afficher le mot de passe",
+            "hidePassword": "Masquer le mot de passe"
+        },
+        "errors": {
+            "invalidCredentials": "Nom d'utilisateur ou mot de passe incorrect",
+            "network": "Erreur réseau"
+        }
+    },
+    "forgotPassword": "Mot de passe oublié ?",
+    "noAccount": "Vous n'avez pas de compte ?",
+    "signupButton": "S'inscrire",
+    "termsOfUse": "Conditions d'utilisation"
+}

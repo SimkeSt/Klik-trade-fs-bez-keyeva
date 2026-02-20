@@ -1,0 +1,25 @@
+{
+  "header": {
+    "title": "Créer un plan"
+  },
+  "body": {
+    "form": [
+      {
+        "label": "ID de prix",
+        "placeholder": ""
+      },    
+      {
+        "label": "Durée du plan (mois)",
+        "placeholder": ""
+      },
+      {
+        "label": "Prix ($)",
+        "placeholder": ""
+      }
+    ]
+  },
+  "footer": {
+    "cancelButton": "Annuler",
+    "actionButton": "Créer"
+  }
+}

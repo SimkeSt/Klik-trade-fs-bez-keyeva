@@ -1,0 +1,58 @@
+<tr>
+    <td>
+        <div style="text-align: center; margin-top: 25px; margin-bottom: 50px">
+            <img 
+                class="logo compact" 
+                src="https://www.klik-trade.com/static/img/success_check2-circle.png" 
+                width="64"
+                height="64"
+                alt="Иконка подтверждения"
+            >
+            <h2 style="color: #0fadcc">
+                Счет за подписку
+            </h2>
+        </div>
+        <p>
+            Привет, {{ username }},
+        </p>
+    </td>
+</tr>
+<tr>
+    <td>
+        <p>
+            Мы рады сообщить вам, что ваша подписка прошла успешно. Вот подробности:
+        </p>
+    </td>
+</tr>
+<tr>
+    <td>
+        <ul>
+            <li>
+                <strong>ID транзакции:</strong> {{ transaction_id }}
+            </li>
+            <li>
+                <strong>План подписки:</strong> {{ transaction_name }}
+            </li>
+            <li>
+                <strong>Сумма:</strong> {{ transaction_amount }}
+            </li>
+        </ul>
+    </td>
+</tr>
+<tr>
+    <td>
+        <p>
+            Вы можете просмотреть детали всех транзакций на странице <a href="https://www.klik-trade.com/settings#transactionHistory" style="color: #0fadcc">История транзакций</a> в настройках.
+        </p>
+        <p>
+            Если у вас есть вопросы или нужна дополнительная помощь, не стесняйтесь обращаться к нашей <a href="mailto:info@klik-trade.com" style="color: #0fadcc">службе поддержки</a>.
+        </p>
+    </td>
+</tr>
+<tr>
+    <td>
+        <p>
+            Спасибо, что продолжаете доверять Klik-Trade!
+        </p>
+    </td>
+</tr>

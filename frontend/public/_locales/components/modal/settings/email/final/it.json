@@ -1,0 +1,12 @@
+{
+    "header": {
+      "title": "Email modificata"
+    },
+    "body": {
+      "text": "L'indirizzo email è stato modificato con successo."
+    },
+    "footer": {
+      "actionButton": "Completato"
+    }
+  }
+  

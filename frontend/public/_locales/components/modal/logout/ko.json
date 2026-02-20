@@ -1,0 +1,12 @@
+{
+    "header": {
+        "title": "로그아웃"
+    },
+    "body": {
+        "text": "로그아웃하시겠습니까?"
+    },
+    "footer": {
+        "cancelButton": "취소",
+        "actionButton": "로그아웃"
+    }
+}

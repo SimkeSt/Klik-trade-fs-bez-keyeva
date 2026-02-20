@@ -1,0 +1,1 @@
+{"subheadline":"Ingresa tu dirección de correo electrónico","form":{"email":{"label":"Correo electrónico","placeholder":"Ingresa tu dirección de correo electrónico"},"continueButton":"Continuar","errors":{"invalidEmail":"Ingresa una dirección de correo electrónico válida","emailNotFound":"El correo electrónico no existe","network":"Error de red"}},"loginButton":"Iniciar sesión"}

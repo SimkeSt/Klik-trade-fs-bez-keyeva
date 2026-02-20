@@ -1,0 +1,14 @@
+{
+    "price": "Prix",
+    "predictions": {
+        "1": "Prédiction de 1 jour",
+        "2": "Prédiction de 2 jours",
+        "3": "Prédiction de 3 jours",
+        "7": "Prédiction de 7 jours",
+        "15": "Prédiction de 15 jours"
+    },
+    "detailsButton": "Détails",
+    "closeButton": "Fermer",
+    "unlockButton": "Déverrouiller",
+    "disclaimer": "Avertissement : Ce contenu est fourni à titre informatif uniquement et ne constitue pas un conseil en investissement. Consultez un professionnel avant de prendre des décisions financières."
+}

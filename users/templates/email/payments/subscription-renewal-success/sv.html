@@ -1,0 +1,58 @@
+<tr>
+    <td>
+        <div style="text-align: center; margin-top: 25px; margin-bottom: 50px">
+            <img 
+                class="logo compact" 
+                src="https://www.klik-trade.com/static/img/success_check2-circle.png" 
+                width="64"
+                height="64"
+                alt="Bekräftelseikon"
+            >
+            <h2 style="color: #0fadcc">
+                Prenumerationsfaktura
+            </h2>
+        </div>
+        <p>
+            Hej {{ username }},
+        </p>
+    </td>
+</tr>
+<tr>
+    <td>
+        <p>
+            Vi är glada att meddela att din prenumeration var framgångsrik. Här är detaljerna:
+        </p>
+    </td>
+</tr>
+<tr>
+    <td>
+        <ul>
+            <li>
+                <strong>Transaktions-ID:</strong> {{ transaction_id }}
+            </li>
+            <li>
+                <strong>Abonnemangsplan:</strong> {{ transaction_name }}
+            </li>
+            <li>
+                <strong>Belopp:</strong> {{ transaction_amount }}
+            </li>
+        </ul>
+    </td>
+</tr>
+<tr>
+    <td>
+        <p>
+            Du kan se detaljerna för alla transaktioner på sidan <a href="https://www.klik-trade.com/settings#transactionHistory" style="color: #0fadcc">Transaktionshistorik</a> under Inställningar.
+        </p>
+        <p>
+            Om du har några frågor eller behöver ytterligare hjälp, tveka inte att kontakta vårt <a href="mailto:info@klik-trade.com" style="color: #0fadcc">supportteam</a>.
+        </p>
+    </td>
+</tr>
+<tr>
+    <td>
+        <p>
+            Tack för att du fortsätter att lita på Klik-Trade!
+        </p>
+    </td>
+</tr>

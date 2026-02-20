@@ -1,0 +1,37 @@
+{
+    "header": {
+        "title": "Modifica post"
+    },
+    "body": {
+        "form": [
+            { 
+                "label": "Categoria",
+                "placeholder": ""
+            },
+            {
+                "label": "Immagine di sfondo",
+                "placeholder": ""
+            },
+            { 
+                "label": "Titolo",
+                "placeholder": ""
+            },
+            { 
+                "label": "Breve descrizione",
+                "placeholder": ""
+            },
+            {
+                "label": "Media",
+                "placeholder": ""
+            },
+            {
+                "label": "Contenuto",
+                "placeholder": ""
+            }
+        ]
+    },
+    "footer": {
+        "cancelButton": "Annulla",
+        "actionButton": "Fatto"
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "subheadline": "Entrez votre e-mail",
+    "form": {
+      "email": {
+        "label": "E-mail",
+        "placeholder": "Saisissez votre adresse e-mail"
+      },
+      "continueButton": "Continuer",
+      "errors": {
+        "invalidEmail": "Veuillez saisir une adresse e-mail valide",
+        "emailNotFound": "L'e-mail n'existe pas",
+        "network": "Erreur réseau"
+      }
+    },
+    "loginButton": "Se connecter"
+  }
+  

@@ -1,0 +1,26 @@
+{
+    "steps": [
+        {
+            "disableBeacon": true,
+            "target": "#view-buttons",
+            "content": "Utforska prognoser från olika perspektiv för en komplett analys"
+        },
+        {
+            "target": "#currency-select",
+            "content": "Välj din föredragna valuta för exakta nuvarande och förutsägda priser för kryptovalutor"
+        },         
+        {
+            "target": "#predict-select",
+            "content": "Välj önskad prognosperiod för 1, 2, 3, 7 eller 15 dagar framåt"
+        },
+        {
+            "target": "#predict-select",
+            "content": "Upptäck fler funktioner genom att uppgradera till Klik-Trade Premium",
+            "next": "/affiliate"
+        }
+    ],
+    "buttons": {
+        "next": "Nästa",
+        "last": "Avslut"
+    }
+}

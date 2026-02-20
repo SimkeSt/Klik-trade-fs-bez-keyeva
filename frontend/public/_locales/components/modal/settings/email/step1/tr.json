@@ -1,0 +1,29 @@
+{
+    "header": {
+        "title": "E-posta Değiştirme"
+    },
+    "body": {
+        "form": [
+            { 
+                "label": "E-posta",
+                "placeholder": "Yeni e-posta adresinizi girin",
+                "invalidEmail": "Geçerli bir e-posta adresi girin",
+                "sameEmail": "Yeni e-posta adresinizi girin",
+                "emailExists": "E-posta zaten mevcut"
+            },
+            {
+                "label": "Şifre",
+                "placeholder": "Şifrenizi girin",
+                "wrongPassword": "Hatalı şifre"
+            }
+        ],
+        "tooltip": {
+            "showPassword": "Şifreyi göster",
+            "hidePassword": "Şifreyi gizle"
+        }
+    },
+    "footer": {
+        "cancelButton": "İptal",
+        "actionButton": "Devam"
+    }
+}

@@ -1,0 +1,34 @@
+{
+    "header": {
+      "title": "Создать позицию"
+    },
+    "body": {
+      "form": [
+        {
+          "label": "Название",
+          "placeholder": ""
+        },
+        {
+          "label": "Описание",
+          "placeholder": ""
+        },
+        {
+          "label": "Местоположение",
+          "placeholder": ""
+        },
+        {
+          "label": "Срок",
+          "placeholder": ""
+        },
+        {
+          "label": "Содержание",
+          "placeholder": ""
+        }
+      ]
+    },
+    "footer": {
+      "cancelButton": "Отмена",
+      "actionButton": "Создать"
+    }
+  }
+  

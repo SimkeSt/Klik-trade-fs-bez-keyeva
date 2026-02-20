@@ -1,0 +1,12 @@
+{
+  "header": {
+      "title": "Elimina Post"
+  },
+  "body": {
+      "text": "Sei sicuro di voler eliminare questo post del blog?"
+  },
+  "footer": {
+      "cancelButton": "Annulla",
+      "actionButton": "Elimina"
+  }
+}

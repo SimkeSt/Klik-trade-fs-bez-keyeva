@@ -1,0 +1,22 @@
+{
+  "header": {
+      "title": "Vahvista sähköpostiosoitteesi"
+  },
+  "body": {
+      "text": {
+          "beforeInsert": "Olemme lähettäneet sähköpostin osoitteeseen ",
+          "afterInsert": " sisältäen 4-numeroisen vahvistuskoodin."
+      },
+      "form": [
+          { 
+              "label": "Vahvistuskoodi",
+              "placeholder": "4-numeroinen koodi",
+              "wrongCode": "Väärä koodi"
+          }
+      ]
+  },
+  "footer": {
+      "cancelButton": "Peruuta",
+      "actionButton": "Jatka"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "header": {
+      "title": "Gönderiyi Sil"
+  },
+  "body": {
+      "text": "Bu blog gönderisini silmek istediğinizden emin misiniz?"
+  },
+  "footer": {
+      "cancelButton": "İptal",
+      "actionButton": "Sil"
+  }
+}

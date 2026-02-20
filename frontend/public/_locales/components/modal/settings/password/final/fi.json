@@ -1,0 +1,12 @@
+{
+  "header": {
+    "title": "Salasana vaihdettu"
+  },
+  "body": {
+    "text": "Salasana on vaihdettu onnistuneesti.\nSinun on kirjauduttava sisään uudelleen."
+  },
+  "footer": {
+    "actionButton": "Kirjaudu sisään"
+}
+
+}

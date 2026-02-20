@@ -1,0 +1,37 @@
+{
+    "name": "Klik-Trade",
+    "short_name": "Klik-Trade",
+    "description": "Klik-Trade is a subscription-based service that provides AI-powered cryptocurrency forecasting and affiliate earning opportunities to users worldwide.",
+    "icons": [
+        {
+            "src": "favicon.ico",
+            "sizes": "48x48",
+            "type": "image/x-icon"
+        },
+        {
+            "src": "/android-chrome-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/android-chrome-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ],
+    "start_url": "/",
+    "background_color": "#ffffff",
+    "theme_color": "#ffffff",
+    "display": "standalone",
+    "orientation": "portrait-primary",
+    "scope": "/",
+    "lang": "en",
+    "dir": "ltr",
+    "prefer_related_applications": false,
+    "related_applications": [
+        {
+            "platform": "web",
+            "url": "https://www.klik-trade.com"
+        }
+    ]
+}

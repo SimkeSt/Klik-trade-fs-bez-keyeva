@@ -1,0 +1,12 @@
+{
+    "header": {
+        "title": "Cerrar sesión"
+    },
+    "body": {
+        "text": "¿Estás seguro de que deseas cerrar sesión?"
+    },
+    "footer": {
+        "cancelButton": "Cancelar",
+        "actionButton": "Cerrar sesión"
+    }
+}

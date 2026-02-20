@@ -1,0 +1,1 @@
+{"header":{"title":"Rediger plan"},"body":{"form":[{"label":"Pris-ID","placeholder":""},{"label":"Plan Varighet (måneder)","placeholder":""},{"label":"Pris ($)","placeholder":""}]},"footer":{"cancelButton":"Avbryt","actionButton":"Ferdig"}}

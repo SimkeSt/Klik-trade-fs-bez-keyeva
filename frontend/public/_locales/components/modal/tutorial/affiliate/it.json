@@ -1,0 +1,25 @@
+{
+    "steps": [
+      {
+        "disableBeacon": true,
+        "target": "#total-earnings",
+        "content": "Visualizza l'importo totale guadagnato condividendo il tuo link partner qui",
+        "placement": "right"
+      },
+      {
+        "target": "#to-be-paid",
+        "content": "Monitora l'importo in attesa di pagamento - i tuoi guadagni in fase di elaborazione",
+        "placement": "right"
+      },
+      {
+        "target": "#referal-count",
+        "content": "Tieni traccia del numero di persone che hai raccomandato attraverso il tuo link partner",
+        "placement": "right"
+      }
+    ],
+    "buttons": {
+      "next": "Avanti",
+      "last": "Fine"
+    }
+  }
+  

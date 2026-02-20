@@ -1,0 +1,9 @@
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 32 32" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Layer-1" vectornator:layerName="Layer 1">
+<g opacity="1" vectornator:layerName="g">
+<path d="M0 16C0 7.16344 7.16344 0 16 0C24.8366 0 32 7.16344 32 16C32 24.8366 24.8366 32 16 32C7.16344 32 0 24.8366 0 16Z" fill="#000000" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="circle"/>
+<path d="M16 6L14.201 7.055L9.3 9.945L7.5 11L7.5 21L9.299 22.055L14.246 24.945L16.045 26L17.844 24.945L22.701 22.055L24.5 21L24.5 11L22.701 9.945L17.799 7.055L16 6ZM11.098 18.89L11.098 13.11L16 10.22L20.902 13.11L20.902 18.89L16 21.78L11.098 18.89Z" fill="#ffffff" fill-rule="nonzero" opacity="0" stroke="none" vectornator:layerName="path"/>
+</g>
+<path d="M16 3.1988L10.009 11.4428L7.5 23.6295L16 28.8012L24.5 23.6295L21.9398 11.3916L16 3.1988ZM8.88253 23.0663L10.7771 13.7982L15.0783 26.8554L8.88253 23.0663ZM11.3916 11.6988L16 5.3494L20.6084 11.6988L16 25.6265L11.3916 11.6988ZM16.8705 26.8554L21.1717 13.7982L23.0663 23.0663L16.8705 26.8554Z" fill="#ffffff" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="path"/>
+</g>
+</svg>

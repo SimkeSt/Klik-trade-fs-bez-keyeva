@@ -1,0 +1,11 @@
+{
+    "header": {
+        "title": "Unbekannter Fehler"
+    },
+    "body": {
+        "text": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
+    },
+    "footer": {
+        "actionButton": "OK"
+    }
+}

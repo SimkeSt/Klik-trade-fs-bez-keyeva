@@ -1,0 +1,8 @@
+{
+    "headline": "Check your email",
+    "text": {
+        "beforeEmailInsert": "We have sent an email to ",
+        "afterEmailInsert": " Please follow the instructions sent in email to reset your password."
+    },
+    "backButton": "Back to Login"
+}

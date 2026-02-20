@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkfrontend=self.webpackChunkfrontend||[]).push([[77563],{77563:(e,n,t)=>{t.r(n),t.d(n,{default:()=>u});var r=t(67294);function u(){return r.createElement("h1",null,"Test")}}}]);

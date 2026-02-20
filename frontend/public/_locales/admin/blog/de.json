@@ -1,0 +1,13 @@
+{
+    "table": {
+        "title": "Beiträge",
+        "subscribers": "Abonnenten:",
+        "postTitle": "Titel",
+        "postAuthor": "Autor",
+        "postCategory": "Kategorie",
+        "postDate": "Datum",
+        "actions": "Aktionen",
+        "createPostButton": "Beitrag erstellen",
+        "noPosts": "Es gibt keine Blogbeiträge."
+    }
+}

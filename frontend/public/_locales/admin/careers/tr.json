@@ -1,0 +1,12 @@
+{
+    "table": {
+      "title": "Pozisyonlar",
+      "positionTitle": "Başlık",
+      "positionLocation": "Konum",
+      "positionDeadline": "Son Tarih",
+      "totalApplications": "Toplam başvuru sayısı",
+      "actions": "İşlemler",
+      "createPositionButton": "Yeni Pozisyon",
+      "noPositions": "Açık pozisyon bulunmamaktadır."
+    }
+}

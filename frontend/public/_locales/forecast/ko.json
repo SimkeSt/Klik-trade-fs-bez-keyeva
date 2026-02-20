@@ -1,0 +1,27 @@
+{
+    "views": {
+        "list": "목록",
+        "graph": "그래프"
+    },
+    "infoLabel": {
+        "title": "최근 업데이트:",
+        "now": "지금"
+    },
+    "select": {
+        "sort": {
+            "placeholder": "정렬",
+            "ascending": "오름차순",
+            "descending": "내림차순"
+        },
+        "days": {
+            "1": "1일",
+            "2": "2일",
+            "3": "3일",
+            "7": "7일",
+            "15": "15일"
+        },
+        "coins": {
+            "all": "모두"
+        }
+    }
+}

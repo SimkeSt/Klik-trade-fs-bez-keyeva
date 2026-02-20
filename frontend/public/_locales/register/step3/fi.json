@@ -1,0 +1,34 @@
+{
+    "subheadline": {
+      "beforeUsernameInsert": "Melkein valmis, "
+    },
+    "form": {
+      "password": {
+        "label": "Salasana",
+        "placeholder": "Kirjoita salasanasi"
+      },
+      "confirmPassword": {
+        "label": "Vahvista salasana",
+        "placeholder": "Kirjoita salasanasi uudelleen"
+      },
+      "signupButton": "Rekisteröidy",
+      "tooltip": {
+        "showPassword": "Näytä salasana",
+        "hidePassword": "Piilota salasana"
+      },
+      "errors": {
+        "passwordEmpty": "Täytä salasanakenttä",
+        "passwordNoCharacter": "Salasanan tulee sisältää vähintään 8 merkkiä",
+        "passwordNoNumber": "Salasanan tulee sisältää vähintään yksi numero",
+        "passwordNoSpecialCharacter": "Salasanan tulee sisältää vähintään yksi erikoismerkki",
+        "confirmPasswordEmpty": "Kirjoita salasanasi uudelleen",
+        "passwordsNoMatch": "Salasanat eivät täsmää",
+        "network": "Verkkovirhe"
+      }
+    },
+    "termsOfUse": {
+      "text": "Hyväksyn",
+      "link": "Klik-Trade:n käyttöehdot"
+    }
+  }
+  

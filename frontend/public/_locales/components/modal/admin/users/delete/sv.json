@@ -1,0 +1,12 @@
+{
+    "header": {
+        "title": "Radera användare"
+    },
+    "body": {
+        "text": "Är du säker på att du vill radera den här användaren?"
+    },
+    "footer": {
+        "cancelButton": "Avbryt",
+        "actionButton": "Radera"
+    }
+}

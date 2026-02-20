@@ -1,0 +1,30 @@
+{
+    "header": {
+      "title": "Zmiana adresu e-mail"
+    },
+    "body": {
+      "form": [
+        {
+          "label": "E-mail",
+          "placeholder": "Wprowadź nowy adres e-mail",
+          "invalidEmail": "Wprowadź poprawny adres e-mail",
+          "sameEmail": "Wprowadź inny adres e-mail",
+          "emailExists": "Adres e-mail już istnieje"
+        },
+        {
+          "label": "Hasło",
+          "placeholder": "Wprowadź swoje hasło",
+          "wrongPassword": "Błędne hasło"
+        }
+      ],
+      "tooltip": {
+        "showPassword": "Pokaż hasło",
+        "hidePassword": "Ukryj hasło"
+      }
+    },
+    "footer": {
+      "cancelButton": "Anuluj",
+      "actionButton": "Kontynuuj"
+    }
+  }
+  

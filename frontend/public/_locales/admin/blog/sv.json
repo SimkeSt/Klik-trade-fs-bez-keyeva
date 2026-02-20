@@ -1,0 +1,13 @@
+{
+    "table": {
+        "title": "Inlägg",
+        "subscribers": "Prenumeranter:",
+        "postTitle": "Rubrik",
+        "postAuthor": "Författare",
+        "postCategory": "Kategori",
+        "postDate": "Datum",
+        "actions": "Åtgärder",
+        "createPostButton": "Skapa inlägg",
+        "noPosts": "Det finns inga blogginlägg."
+    }
+}

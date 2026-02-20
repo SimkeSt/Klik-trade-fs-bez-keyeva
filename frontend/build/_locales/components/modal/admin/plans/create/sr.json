@@ -1,0 +1,1 @@
+{"header":{"title":"Креирање плана"},"body":{"form":[{"label":"ID цене","placeholder":""},{"label":"Трајање плана (у месецима)","placeholder":""},{"label":"Цена ($)","placeholder":""}]},"footer":{"cancelButton":"Откажи","actionButton":"Креирај"}}

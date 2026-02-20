@@ -1,0 +1,28 @@
+{
+    "title": "Logga in",
+    "headline": "Välkommen till Klik-Trade",
+    "subheadline": "Logga in på ditt konto",
+    "form": {
+        "username": {
+            "label": "Användarnamn",
+            "placeholder": "Ange ditt användarnamn"
+        },
+        "password": {
+            "label": "Lösenord",
+            "placeholder": "Ange ditt lösenord"
+        },
+        "loginButton": "Logga in",
+        "tooltip": {
+            "showPassword": "Visa lösenord",
+            "hidePassword": "Dölj lösenord"
+        },
+        "errors": {
+            "invalidCredentials": "Ogiltigt användarnamn eller lösenord",
+            "network": "Nätverksfel"
+        }
+    },
+    "forgotPassword": "Glömt lösenordet?",
+    "noAccount": "Har du inget konto?",
+    "signupButton": "Registrera dig",
+    "termsOfUse": "Användarvillkor"
+}

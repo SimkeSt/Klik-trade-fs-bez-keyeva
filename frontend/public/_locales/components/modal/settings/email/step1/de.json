@@ -1,0 +1,29 @@
+{
+    "header": {
+        "title": "E-Mail ändern"
+    },
+    "body": {
+        "form": [
+            { 
+                "label": "E-Mail",
+                "placeholder": "Geben Sie Ihre neue E-Mail-Adresse ein",
+                "invalidEmail": "Geben Sie eine gültige E-Mail-Adresse ein",
+                "sameEmail": "Geben Sie eine neue E-Mail-Adresse ein",
+                "emailExists": "E-Mail existiert bereits"
+            },
+            { 
+                "label": "Passwort",
+                "placeholder": "Geben Sie Ihr Passwort ein",
+                "wrongPassword": "Falsches Passwort"
+            }
+        ],
+        "tooltip": {
+            "showPassword": "Passwort anzeigen",
+            "hidePassword": "Passwort verbergen"
+        } 
+    },
+    "footer": {
+        "cancelButton": "Abbrechen",
+        "actionButton": "Weiter"
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "subheadline": {
+        "beforeUsernameInsert": "Casi estás allí, "
+    },
+    "form": {
+        "password": {
+            "label": "Contraseña",
+            "placeholder": "Ingresa tu contraseña"
+        },
+        "confirmPassword": {
+            "label": "Confirma la contraseña",
+            "placeholder": "Ingresa nuevamente tu contraseña"
+        },
+        "signupButton": "Regístrate",
+        "tooltip": {
+            "showPassword": "Mostrar contraseña",
+            "hidePassword": "Ocultar contraseña"
+        },
+        "errors": {
+            "passwordEmpty": "Por favor, ingresa tu contraseña",
+            "passwordNoCharacter": "La contraseña debe tener al menos 8 caracteres",
+            "passwordNoNumber": "La contraseña debe contener al menos un número",
+            "passwordNoSpecialCharacter": "La contraseña debe contener al menos un carácter especial",
+            "confirmPasswordEmpty": "Por favor, confirma tu contraseña",
+            "passwordsNoMatch": "Las contraseñas no coinciden",
+            "network": "Error de red"
+        }
+    },
+    "termsOfUse": {
+        "text": "Estoy de acuerdo con los ",
+        "link": "Términos de uso de Klik-Trade"
+    }
+}

@@ -1,0 +1,1 @@
+{"header":{"title":"Подтвердите ваш пароль"},"body":{"form":[{"label":"Пароль","placeholder":"Введите ваш пароль","wrongPassword":"Неверный пароль"}],"tooltip":{"showPassword":"Показать пароль","hidePassword":"Скрыть пароль"}},"footer":{"cancelButton":"Отмена","actionButton":"Удалить"}}

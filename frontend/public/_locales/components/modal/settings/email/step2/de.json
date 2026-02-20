@@ -1,0 +1,22 @@
+{
+    "header": {
+        "title": "Bestätigen Sie Ihre E-Mail-Adresse"
+    },
+    "body": {
+        "text": {
+            "beforeInsert": "Wir haben eine E-Mail an ",
+            "afterInsert": " mit einem 4-stelligen Bestätigungscode gesendet."
+        },
+        "form": [
+            {
+                "label": "Verifizierungscode",
+                "placeholder": "Vierstelliger Code",
+                "wrongCode": "Falscher Code"
+            }
+        ]        
+    },
+    "footer": {
+        "cancelButton": "Cancel",
+        "actionButton": "Weiter"
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "header": {
+        "title": "Cambiar dirección de correo electrónico"
+    },
+    "body": {
+        "form": [
+            { 
+                "label": "Correo electrónico",
+                "placeholder": "Ingrese la nueva dirección de correo electrónico",
+                "invalidEmail": "Ingrese una dirección de correo electrónico válida",
+                "sameEmail": "Ingrese una nueva dirección de correo electrónico",
+                "emailExists": "La dirección de correo electrónico ya existe"
+            },
+            { 
+                "label": "Contraseña",
+                "placeholder": "Ingrese su contraseña",
+                "wrongPassword": "Contraseña incorrecta"
+            }
+        ],
+        "tooltip": {
+            "showPassword": "Mostrar contraseña",
+            "hidePassword": "Ocultar contraseña"
+        }
+    },
+    "footer": {
+        "cancelButton": "Cancelar",
+        "actionButton": "Continuar"
+    }
+}

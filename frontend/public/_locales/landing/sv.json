@@ -1,0 +1,57 @@
+{
+    "title": "Lås upp morgondagens vinster idag med Klik-Trade - Börja gratis idag",
+    "headline": {
+        "text": "Din nyckel till framgång\npå kryptomarknaden!",
+        "highlight": "framgång"
+    },
+    "liveForecast": {
+        "label": "Liveprognos",
+        "daysButtonGroup": {
+            "1": "1 dag",
+            "2": "2 dagar",
+            "3": "3 dagar",
+            "7": "7 dagar",
+            "15": "15 dagar"
+        },
+        "watermark": "Drivs av Klik-Trade AI"
+    },
+    "sections": {
+        "hero": [
+            {
+                "title": {
+                    "text": "Kraftfulla AI-insikter",
+                    "highlight": "Kraftfulla"
+                },
+                "infiniteTextScroll": {
+                    "right": "Exakta förutsägelser",
+                    "left": "Informerade beslut"
+                },
+                "description": "Höj ditt kryptospel med Klik-Trades AI-insikter. Upplev smartare beslut, lägre risker, perfekt timing och sömlös diversifiering med våra avancerade prognoser."
+            },            
+            {
+                "title": "Affiliate Program",
+                "subtitle": "Tjäna medan du hjälper andra att lyckas"
+            }
+        ],
+        "reviews": {
+            "title": "Från våra användare",
+            "comments": {
+                "James D.": "If you need a tool that can give you a reliable advise on your crypto trades, then Klik-trade might just be the one for you. It’s worth a shot especially the upgraded version!",
+                "Natalie D.": "As a newbie, Klik-Trade's insights guided me, ensuring informed decisions. The affiliate program adds extra income—so glad I found this service!",
+                "Juliya P.": "Klik-Trade is the best crypto service I've tried. Accurate predictions, great support, and a seamless affiliate program. I'm thrilled with the results!"
+            }
+        },
+        "benefits": {
+            "title": "Upptäck fördelarna med\nKlik-Trade-kontot",
+            "list": {
+                "faChartLine": "Få tillgång till AI-drivna investeringsinsikter för smartare investeringsbeslut",
+                "faLightbulb": "Utnyttja vår intuitiva och användarvänliga plattform, utformad med dig i åtanke",
+                "faMoneyCheckAlt": "Tjäna passiv inkomst genom\nKlik-Trade affiliate-program"
+            }
+        },
+        "notify": "Dröm stort, börja idag."
+    },
+    "buttons": {
+        "register": "Börja"
+    }
+}

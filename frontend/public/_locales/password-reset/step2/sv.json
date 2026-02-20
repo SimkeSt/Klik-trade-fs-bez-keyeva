@@ -1,0 +1,8 @@
+{
+    "headline": "Kontrollera din e-post",
+    "text": {
+        "beforeEmailInsert": "Vi har skickat ett e-postmeddelande till ",
+        "afterEmailInsert": " Följ instruktionerna i e-postmeddelandet för att återställa ditt lösenord."
+    },
+    "backButton": "Tillbaka till inloggningen"
+}

@@ -1,0 +1,12 @@
+{
+  "header": {
+      "title": "Poista julkaisu"
+  },
+  "body": {
+      "text": "Haluatko varmasti poistaa tämän blogikirjoituksen?"
+  },
+  "footer": {
+      "cancelButton": "Peruuta",
+      "actionButton": "Poista"
+  }
+}

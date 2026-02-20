@@ -1,0 +1,16 @@
+.__floater__ {
+    z-index: 2 !important;
+}
+
+.react-joyride__tooltip {
+    & > * { 
+        color: #263148 !important; 
+    }
+
+    background-color: #ffffff !important;
+    box-shadow: var(--card-box-shadow) !important;
+}
+
+.__floater__arrow > span > svg > polygon {
+    fill: #ffffff !important;
+}

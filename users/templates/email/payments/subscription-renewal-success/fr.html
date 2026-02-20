@@ -1,0 +1,58 @@
+<tr>
+    <td>
+        <div style="text-align: center; margin-top: 25px; margin-bottom: 50px">
+            <img 
+                class="logo compact" 
+                src="https://www.klik-trade.com/static/img/success_check2-circle.png" 
+                width="64"
+                height="64"
+                alt="Icône de Vérification"
+            >
+            <h2 style="color: #0fadcc">
+                Facture d'abonnement
+            </h2>
+        </div>
+        <p>
+            Bonjour {{ username }},
+        </p>
+    </td>
+</tr>
+<tr>
+    <td>
+        <p>
+            Nous sommes heureux de vous informer que votre abonnement a été couronné de succès. Voici les détails :
+        </p>
+    </td>
+</tr>
+<tr>
+    <td>
+        <ul>
+            <li>
+                <strong>ID de la transaction :</strong> {{ transaction_id }}
+            </li>
+            <li>
+                <strong>Plan d'abonnement :</strong> {{ transaction_name }}
+            </li>
+            <li>
+                <strong>Montant :</strong> {{ transaction_amount }}
+            </li>
+        </ul>
+    </td>
+</tr>
+<tr>
+    <td>
+        <p>
+            Vous pouvez consulter les détails de toutes les transactions sur la page <a href="https://www.klik-trade.com/settings#transactionHistory" style="color: #0fadcc">Historique des transactions</a> dans les Paramètres.
+        </p>
+        <p>
+            Si vous avez des questions ou avez besoin d'une assistance supplémentaire, n'hésitez pas à contacter notre <a href="mailto:info@klik-trade.com" style="color: #0fadcc">équipe de support</a>.
+        </p>
+    </td>
+</tr>
+<tr>
+    <td>
+        <p>
+            Merci de continuer à faire confiance à Klik-Trade !
+        </p>
+    </td>
+</tr>

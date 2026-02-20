@@ -1,0 +1,1 @@
+{"header":{"title":"Potwierdź swój adres e-mail"},"body":{"text":{"beforeInsert":"Wysłaliśmy e-mail na adres ","afterInsert":" z 4-cyfrowym kodem weryfikacyjnym."},"form":[{"label":"Kod weryfikacyjny","placeholder":"Czterocyfrowy kod","wrongCode":"Błędny kod"}]},"footer":{"cancelButton":"Anuluj","actionButton":"Kontynuuj"}}  
