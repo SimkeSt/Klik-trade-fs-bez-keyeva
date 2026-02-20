@@ -11,10 +11,10 @@ class MyStripeModel(models.Model):
     stripe_subscription_id = models.CharField(max_length=100)
 
 class djstripe_apikey(models.Model):
-    pk_test_key = models.CharField(max_length=200,default='pk_test_51Mku9EE14Z4Hk4V5BKG2dFwZ8ap0kOynszmdcSK6B3i8eHgJ7k31R2P04FFhf5h81aPcts1HJt8FM72WcbgMxTMK00EqehpYJb')
-    sk_test_key = models.CharField(max_length=200,default='sk_test_51Mku9EE14Z4Hk4V5gJrqBQHa8bpbykOeI5QR6x9NpvCAZy2s0CXhrZSH3SweUt4Cn13we0ruuidqeoQdykonjjUb00II87PiFB')
-    pk_live_key = models.CharField(max_length=200,default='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')
-    sk_live_key = models.CharField(max_length=200,default='pk_live_51Mku9EE14Z4Hk4V5EEXzw7a6RMSOAy9reqcM2bcgoiXCx6c7vKV5J4pdO8m78zKMSTjSz8A75AcaKNBnngNt6NsV00WuOcEhth')
+    pk_test_key = models.CharField(max_length=200,default='')
+    sk_test_key = models.CharField(max_length=200,default='')
+    pk_live_key = models.CharField(max_length=200,default='')
+    sk_live_key = models.CharField(max_length=200,default='')
 
 
 class Profile(models.Model):
